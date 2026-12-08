@@ -4,6 +4,7 @@ library;
 import 'package:drift/drift.dart' show QueryExecutor, LazyDatabase;
 import 'package:drift/wasm.dart' show WasmDatabase;
 import 'package:sqlite3/wasm.dart';
+// ignore: avoid_web_libraries_in_flutter, deprecated_member_use
 import 'dart:html' show Blob, Url;
 import 'package:http/http.dart' as http;
 
