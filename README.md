@@ -4,6 +4,17 @@
 
 **Personal and family data, end-to-end encrypted. Your data, your keys, your control.**
 
+## Screenshots
+
+| | | |
+|---|---|---|
+| ![Ledger overview](screenshots/01-ledger-overview.jpg) | ![Budget](screenshots/02-budget.jpg) | ![Quick add](screenshots/03-quick-add.jpg) |
+| ![Assets](screenshots/04-assets.jpg) | ![Vault](screenshots/05-vault.jpg) | ![Health](screenshots/06-health.jpg) |
+| ![Emergency kit](screenshots/07-emergency-kit.jpg) | ![Today](screenshots/08-today.jpg) | |
+
+*Real device screenshots (Android, English UI) — all data shown is demo data,
+encrypted on-device.*
+
 ## What is Abscondix?
 
 Abscondix is a privacy-first personal data platform that covers the essential

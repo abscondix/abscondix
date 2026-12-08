@@ -70,6 +70,10 @@ class SystemNotifyService implements NotifyService {
     await _plugin.initialize(
       const InitializationSettings(
         android: AndroidInitializationSettings('@drawable/ic_notification'),
+        // 2026-12-08 iOS 修复（白屏日实锚）：缺 iOS 设置=插件初始化直接抛
+        // 「iOS settings must be set」→ 日程通知在 iOS 全灭。request/
+        // schedule 同批补 iOS 分支（铃声/精确调度链仍 Android 专属）。
+        iOS: DarwinInitializationSettings(),
       ),
       // 点通知=停止响铃（2026-09-10 铃声通道联动；打开应用由系统默认行为完成）
       onDidReceiveNotificationResponse: (_) => BellChannel.stop(),
@@ -86,7 +90,16 @@ class SystemNotifyService implements NotifyService {
   Future<bool> requestPermission() async {
     final impl = _plugin.resolvePlatformSpecificImplementation<
         AndroidFlutterLocalNotificationsPlugin>();
-    if (impl == null) return false;
+    if (impl == null) {
+      // 2026-12-08 iOS 修复：Android impl 为 null=非 Android 平台——补
+      // iOS 权限请求（旧实现直接 return false=iOS 永不弹权限框）。
+      final ios = _plugin.resolvePlatformSpecificImplementation<
+          IOSFlutterLocalNotificationsPlugin>();
+      if (ios == null) return false;
+      return await ios.requestPermissions(
+              alert: true, badge: true, sound: true) ??
+          false;
+    }
     final granted = await impl.requestNotificationsPermission() ?? false;
     // 审查 CR-B7-005：alarmClock（精确）在 Android 12+ 需 SCHEDULE_EXACT_ALARM，
     // Android 14 对 target≥33 默认拒绝（旧注释「免权限」不成立——旧实现直接抛
