@@ -10,8 +10,8 @@ import 'dart:convert';
 
 import 'package:crypto/crypto.dart' show sha256;
 
-import 'package:flutter/foundation.dart'
-    show defaultTargetPlatform, kIsWeb, TargetPlatform;
+import 'package:flutter/foundation.dart'    show defaultTargetPlatform, kIsWeb, TargetPlatform;
+import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:http/http.dart' as http;
 
@@ -22,6 +22,7 @@ import '../../core/errors.dart' show AppException, DomainException;
 import '../../core/crypto/master_key.dart';
 import '../../core/crypto/web_dbk.dart' show webDbkOnWipe;
 import '../../core/seed_locale.dart' show seedLang;
+import '../../core/business_data.dart' show kBusinessDataDir;
 import '../../core/redaction/model_gate.dart';
 import '../../data/app_db.dart';
 import '../../data/plaintext_purge.dart' show purgePlaintextBackupForApp;
@@ -400,6 +401,13 @@ Future<void> wipeToFresh(ProviderContainer ref, AppDb db,
   try {
     await seedIfEmpty(db, lang: lang);
     await seedItemsIfEmpty(db, lang: lang);
+    // 2026-12-08 红米实锚：重播种漏 checklists——注销/出厂后预置清单
+    // （旅行/急救/考试/搬家/采购/居家）全丢永不回补（首启 _seedChecklists
+    // 是唯一播种点）。uuid 级保守补种（改名/软删不动）。
+    final clRaw =
+        await rootBundle.loadString('$kBusinessDataDir/checklist_seeds.json');
+    await db.checklistDao
+        .ensurePresets(lang: lang, seeds: jsonDecode(clRaw) as Map<String, dynamic>);
   } catch (e) {
     diagLog.w('wipe', '重播种失败: $e');
   }

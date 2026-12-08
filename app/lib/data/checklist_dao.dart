@@ -277,4 +277,40 @@ class ChecklistDao extends DatabaseAccessor<AppDb> with _$ChecklistDaoMixin {
       });
     }
   }
+
+  /// 预置清单补种（uuid 级保守——2026-12-08 红米实锚：wipeToFresh/
+  /// ensurePresetRows/resetSeedLang 三条补种路径全漏 checklists，注销/出厂
+  /// 后预置清单（旅行/急救/考试/搬家/采购/居家）全丢且永不回补；首启
+  /// `_seedChecklists` 是唯一播种点）。语义与 ensurePresetRows 家族一致：
+  /// 种子 uuid 缺失→补播；已存在（含改名/软删）→一律不动——用户数据。
+  Future<int> ensurePresets({String? lang, Map<String, dynamic>? seeds}) async {
+    final zh = (lang ?? 'zh') == 'zh';
+    final data = seeds ?? const {};
+    final langKey = zh ? 'zh' : 'en';
+    final lists = (data[langKey] as List?) ?? const [];
+    final existing = (await _rs.scan(table))
+        .map((r) => r['uuid'] as String?)
+        .toSet();
+    var added = 0;
+    final now = nowUtcIso();
+    for (var i = 0; i < lists.length && i < presetUuids.length; i++) {
+      if (existing.contains(presetUuids[i])) continue;
+      final cl = lists[i] as Map<String, dynamic>;
+      await _rs.put(table, {
+        'uuid': presetUuids[i],
+        'owner_id': 'me',
+        'created_at': now,
+        'updated_at': now,
+        'deleted': false,
+        'title': cl['title'] as String,
+        'items': [
+          for (final e in (cl['items'] as List))
+            (e as Map<String, dynamic>),
+        ],
+        'preset': true,
+      });
+      added++;
+    }
+    return added;
+  }
 }
