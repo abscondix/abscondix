@@ -26,6 +26,7 @@ import 'dart:convert' show jsonEncode, jsonDecode;
 import '../../core/config.dart';
 import '../../core/env.dart' show isInTestEnv, kScreenshotMode;
 import '../../features/help/consent_gate.dart' show kConsentVersion;
+import '../help/help_pages.dart' show PrivacyPolicyPage, TermsPage;
 import '../../core/crypto/key_vault.dart' show MemoryKeyVault;
 import '../../core/crypto/master_key.dart' show MasterKeyService, MasterKeyException;
 import '../../core/app_info.dart' show normalizeServerUrl, webDefaultServerUrl;
@@ -720,6 +721,27 @@ class _RegisterDialogState extends State<_RegisterDialog> {
                     ],
                   ),
                 ),
+              ),
+              // 2026-12-08 用户批：注册弹窗内直达协议/隐私全文页（同意行引
+              // 用两文档却无入口、仅帮助中心可看——合规体验缺口；链接文案
+              // 复用同意门现成键，13 语言零新增）
+              Padding(
+                padding: EdgeInsets.only(left: rowGap()),
+                child: Row(children: [
+                  TextButton.icon(
+                    icon: const Icon(Icons.article_outlined, size: 16),
+                    label: Text(l10n.consentGateTermsLink),
+                    onPressed: () => Navigator.of(context).push(
+                        MaterialPageRoute(builder: (_) => const TermsPage())),
+                  ),
+                  TextButton.icon(
+                    icon: const Icon(Icons.privacy_tip_outlined, size: 16),
+                    label: Text(l10n.consentGatePrivacyLink),
+                    onPressed: () =>
+                        Navigator.of(context).push(MaterialPageRoute(
+                            builder: (_) => const PrivacyPolicyPage())),
+                  ),
+                ]),
               ),
               if (_error != null) ...[
                 SizedBox(height: formGap()),
