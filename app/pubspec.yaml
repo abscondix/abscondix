@@ -1,0 +1,183 @@
+name: abscondix
+description: "Abscondix - personal life manager: ledger, inventory, health and more, end-to-end encrypted."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# sqlite3 库选择（2026-10-28 iOS at-rest 批）：
+# - source=sqlite3mc：sqlite3 包 hook 下载 SQLite3MultipleCiphers 官方预编译
+#   二进制（iOS/Android/桌面，sha256 校验）——全库加密能力（PRAGMA key）。
+# - 历史：Windows 时代本机 github 不可达 → source=system（PATH sqlite3.dll）；
+#   Mac 时代未改回 → iOS 一直用系统 libsqlite3（无 cipher）=本地明文实锚。
+# - 若 github 抖动导致 hook 下载失败：加 url_pattern 指向镜像，如
+#   url_pattern: 'https://ghproxy.net/https://github.com/simolus3/sqlite3.dart/releases/download/$RELEASE_TAG/$FILENAME'
+hooks:
+  user_defines:
+    sqlite3:
+      # 本地源（2026-11-08 夜批根治；11-09 尾斜杠修正）：sqlite3mc 官方预
+      # 编译件 vendor 入仓 third_party/sqlite3mc/（ops/vendor_sqlite3mc.py
+      # 拉取+sha256 校验）。directory 值**必须尾斜杠**——URI resolve 无尾
+      # 斜杠会替换末段（third_party/sqlite3mc+resolve(文件名)→third_party/
+      # 文件名，全新检出实锚；本地曾被下载缓存命中遮住=假阳性）。
+      # 升级 sqlite3 包：重跑 ops/vendor_sqlite3mc.py（哈希表同步更新）。
+      source: test-sqlite3mc
+      directory: third_party/sqlite3mc/
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.0
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  # 统一数据包容器（2026-11-05 P2 批报备）：zip 打包/解包——原为传递依赖
+  # （flutter 工具链引入），转直接依赖；MIT，登记 docs/brand/asset-licenses.md
+  archive: ^3.6.1
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^2.6.1
+  drift: ^2.34.3
+  drift_flutter: ^0.3.1
+  # at-rest 全库加密（裁决 B，v2）：cipher_migrator 用 sqlite3 包 API 做明文→加密迁移
+  sqlite3: ^3.5.1
+  path_provider: ^2.1.6
+  # 同步 HTTP 客户端：dart:io HttpClient 在 web 不可用，http 为官方双端方案（2026-08-21 报备引入）
+  http: ^1.2.2
+  file_selector: 1.0.3
+  fast_gbk: ^1.0.0
+  cryptography: ^2.9.0
+  flutter_secure_storage: ^9.2.4
+  qr_flutter: ^4.1.0
+  local_auth: ^2.3.0
+  local_auth_android: ^1.0.46
+  local_auth_darwin: ^1.4.0
+  mobile_scanner: ^7.4.0
+  # 帮助中心（2026-09-19 批准）：mailto 反馈 / 更新下载链接拉起外部
+  url_launcher: ^6.3.0
+  flutter_local_notifications: ^19.0.0
+  timezone: ^0.10.0
+  crypto: ^3.0.7
+  # P4 批2（设计稿拍板依赖）：端侧 NER 推理 + HF tokenizer.json 纯 Dart 分词
+  flutter_onnxruntime: ^1.8.5
+  dart_sentencepiece_tokenizer: ^1.4.1
+  async: ^2.11.0  # StreamGroup（dart 官方基础件，drift 传递依赖；行 store watch 合流 2026-09-11）
+  excel: ^4.0.6
+  image: ^4.3.0
+  image_picker: ^1.2.3
+  share_plus: ^12.0.2
+  intl: ^0.20.3
+  record: ^7.1.2
+  open_filex: ^5.0.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^6.0.0
+  drift_dev: ^2.34.5
+  build_runner: ^2.16.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # l10n：arb → AppLocalizations（生成物在 .dart_tool，不入库；
+  # import 'package:flutter_gen/gen_l10n/app_localizations.dart'）
+  generate: true
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the Icons class.
+  uses-material-design: true
+
+  # 中文字体本地化（2026-09-01）：Noto Sans SC 子集（GB2312 全量 7540 字符 + ASCII），
+  # woff2 各约 1MB。根治 CanvasKit 每次加载从 fonts.gstatic.com 拉子集期间的豆腐块闪现，
+  # 并满足离线优先（gstatic 不可达也不影响中文显示）。子集外字符在 web 端不保证显示
+  # （CSP font-src 'self' data: 禁外链字体，隐私/离线优先）——如需扩大覆盖请重新子集化。
+  # 来源：fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700（google 域本机可达）
+  # 子集化：pyftsubset --text-file=<GB2312字符集> --flavor=woff2 --layout-features='*' --no-hinting
+  fonts:
+    - family: NotoSansSC
+      fonts:
+        - asset: assets/fonts/NotoSansSC-Regular-v2.woff2
+          weight: 400
+        - asset: assets/fonts/NotoSansSC-Bold-v2.woff2
+          weight: 700
+    # Roboto 本地副本（2026-09-01 ui_selftest 实锤：CanvasKit 引擎默认字体仍请求 gstatic）。
+    # 注册本地 Roboto 后引擎按名命中，不再外网请求；全离线达成。
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Roboto-Bold.ttf
+          weight: 700
+
+  # 业务参数文件（2026-09-03 负责人参数化要求：数据与代码分离）——
+  # 位置词典种子/分类树种子/账单词表等 JSON，改数据不重编译（仅资源重打包）。
+  assets:
+    - assets/config/
+    # 许可文本随包（OFL 发布义务：NotoSansSC 分发须携 OFL+版权声明）
+    - assets/licenses/
+    # BIP39 恢复码词表（en / zh-Hans；ISC，LICENSE.txt 随包）
+    - assets/bip39/
+
+  # To add assets to your application, add an assets section, like this:
+  # assets:
+  #   - images/a_dot_burr.jpeg
+  #   - images/a_dot_ham.jpeg
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/to/resolution-aware-images
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/to/asset-from-package
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package

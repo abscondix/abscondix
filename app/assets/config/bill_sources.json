@@ -1,0 +1,191 @@
+{
+  "sourceNames": {
+    "alipay": "支付宝",
+    "wechat": "微信",
+    "qianji": "钱迹",
+    "feidee": "随手记",
+    "jdcom": "京东金融",
+    "abscondix": "Abscondix导出"
+  },
+  "skip": {
+    "directionNone": [
+      "不计收支",
+      "/"
+    ],
+    "directionExpense": "支出",
+    "directionIncome": "收入",
+    "statusRefund": [
+      "退款"
+    ],
+    "statusPending": [
+      "待确认",
+      "待付款"
+    ],
+    "statusClosed": [
+      "交易关闭",
+      "失败"
+    ],
+    "jdWhitelist": [
+      "交易成功",
+      "退款成功"
+    ],
+    "qianjiNoCount": [
+      "不计收支",
+      "nc",
+      "nc&"
+    ]
+  },
+  "sources": {
+    "alipay": {
+      "required": [
+        "交易时间",
+        "收/支",
+        "金额",
+        "交易状态",
+        "商品说明"
+      ],
+      "time": "交易时间",
+      "direction": "收/支",
+      "amount": "金额",
+      "status": "交易状态",
+      "note": "备注",
+      "category": "交易分类",
+      "counterparty": "交易对方",
+      "description": "商品说明"
+    },
+    "wechat": {
+      "required": [
+        "交易时间",
+        "交易类型",
+        "收/支",
+        "当前状态"
+      ],
+      "time": "交易时间",
+      "direction": "收/支",
+      "amountCandidates": [
+        "金额(元)",
+        "金额（元）",
+        "金额"
+      ],
+      "status": "当前状态",
+      "note": "备注",
+      "category": "交易类型",
+      "counterparty": "交易对方",
+      "description": "商品"
+    },
+    "qianji": {
+      "required": [
+        "时间",
+        "类型",
+        "金额"
+      ],
+      "time": "时间",
+      "direction": "类型",
+      "amount": "金额",
+      "status": "账单标记",
+      "note": "备注",
+      "category": "二级分类",
+      "topCategory": "分类"
+    },
+    "jdcom": {
+      "required": [
+        "交易时间",
+        "收/支",
+        "金额",
+        "交易状态",
+        "交易说明",
+        "商户名称"
+      ],
+      "time": "交易时间",
+      "direction": "收/支",
+      "amount": "金额",
+      "status": "交易状态",
+      "note": "备注",
+      "category": "交易分类",
+      "counterparty": "商户名称",
+      "description": "交易说明"
+    },
+    "abscondix": {
+      "required": [
+        "交易时间",
+        "收/支",
+        "金额",
+        "交易分类",
+        "交易状态",
+        "数据来源"
+      ],
+      "time": "交易时间",
+      "direction": "收/支",
+      "amount": "金额",
+      "status": "交易状态",
+      "note": "备注",
+      "category": "交易分类"
+    },
+    "feidee": {
+      "required": [
+        "交易类型",
+        "日期",
+        "子类别",
+        "账户",
+        "金额",
+        "关联Id"
+      ],
+      "time": "日期",
+      "direction": "交易类型",
+      "amount": "金额",
+      "note": "备注",
+      "category": "子类别",
+      "topCategory": "类别",
+      "counterparty": "商家"
+    }
+  },
+  "categoryMaps": {
+    "platform": {
+      "餐饮美食": "sc2-e-survival-food",
+      "食品酒水": "sc2-e-survival-food",
+      "交通出行": "sc2-e-survival-commute",
+      "日用百货": "sc2-e-quality-digital",
+      "服饰装扮": "sc2-e-quality-digital",
+      "手机数码": "sc2-e-quality-digital",
+      "数码电器": "sc2-e-quality-digital",
+      "其他购物": "sc2-e-quality-digital",
+      "住房缴费": "sc2-e-survival-housing",
+      "生活服务": "sc2-e-survival-housing",
+      "通讯物流": "sc2-e-survival-housing",
+      "娱乐休闲": "sc2-e-quality-entertainment",
+      "文化休闲": "sc2-e-quality-entertainment",
+      "医疗健康": "sc2-e-health-clinic"
+    },
+    "qianji": {
+      "三餐": "sc2-e-survival-food",
+      "零食": "sc2-e-survival-food",
+      "水果": "sc2-e-survival-food",
+      "交通": "sc2-e-survival-commute",
+      "购物": "sc2-e-quality-digital",
+      "日用品": "sc2-e-quality-digital",
+      "衣服": "sc2-e-quality-digital",
+      "居住": "sc2-e-survival-housing",
+      "生活服务": "sc2-e-survival-housing",
+      "通讯": "sc2-e-survival-housing",
+      "娱乐": "sc2-e-quality-entertainment",
+      "医疗": "sc2-e-health-clinic",
+      "工资": "sc2-i-labor-salary",
+      "理财": "sc2-i-rebate-refund",
+      "兼职": "sc2-i-rebate-refund",
+      "红包": "sc2-i-rebate-refund",
+      "利息": "sc2-i-rebate-refund"
+    },
+    "feidee": {
+      "食品酒水": "sc2-e-survival-food",
+      "行车交通": "sc2-e-survival-commute",
+      "衣物饰品": "sc2-e-quality-digital",
+      "其他杂项": "sc2-e-quality-digital",
+      "居家物业": "sc2-e-survival-housing",
+      "交流通讯": "sc2-e-survival-housing",
+      "休闲娱乐": "sc2-e-quality-entertainment",
+      "医疗保健": "sc2-e-health-clinic",
+      "职业收入": "sc2-i-labor-salary",
+      "其他收入": "sc2-i-rebate-refund"
+    }
+  }
+}

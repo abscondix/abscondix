@@ -1,0 +1,25 @@
+{
+  "rulesVersion": 1,
+  "weights": { "breach": 30, "authorization": 25, "device": 20, "behavior": 25 },
+  "breach": { "perBreach": 15, "perHighRisk": 10 },
+  "authorization": { "perActive": 8, "perZombie": 5 },
+  "device": { "selfCheckLevels": [25, 18, 10, 0] },
+  "behavior": {
+    "items": [
+      { "id": "email2fa", "deduct": 25 },
+      { "id": "passwordManager", "deduct": 25 },
+      { "id": "autolock", "deduct": 20 },
+      { "id": "backupHabit", "deduct": 15 },
+      { "id": "publicWifi", "deduct": 15 }
+    ],
+    "bonusBackupCopy": 5
+  },
+  "grades": [
+    { "min": 80, "grade": "excellent" },
+    { "min": 65, "grade": "good" },
+    { "min": 50, "grade": "pass" }
+  ],
+  "gradeRiskBelow": 50,
+  "missing": "normalize",
+  "note": "常数改动=改本文件不重编译（B1 网页与 App 共用同一规则包）"
+}

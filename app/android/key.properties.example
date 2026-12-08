@@ -1,0 +1,19 @@
+# Android release 签名配置（审查 CR-D2-005，2026-10-05 拍板：自建 keystore）
+#
+# 用法：复制本文件为 app/android/key.properties 并填写四值。
+# 密钥文件与口令**永不入库**（.gitignore 已含 key.properties / *.jks / *.keystore）；
+# 口令也勿写入任何对话/文档/脚本。
+#
+# 一次性生成 keystore（RSA4096，有效期可按需调整；口令自行保管）：
+#   ~/dev/tools 或 brew JDK 的 keytool 均可：
+#   /opt/dev-tools/jdk-21.0.2.jdk/Contents/Home/bin/keytool -genkeypair -v \
+#     -keystore ~/keys/abscondix-release.jks -alias abscondix \
+#     -keyalg RSA -keysize 4096 -validity 10000
+#
+# 填写后 scripts/build_apk.py / flutter build apk --release 自动使用 release 签名；
+# 未配置时构建直接失败（唯一签名制——无 debug 回落分支，防误发调试签名包）。
+
+storeFile=/absolute/path/to/abscondix-release.jks
+storePassword=CHANGE_ME
+keyAlias=abscondix
+keyPassword=CHANGE_ME

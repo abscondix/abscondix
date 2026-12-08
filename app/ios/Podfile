@@ -1,0 +1,67 @@
+# Uncomment this line to define a global platform for your project
+# 16.0 = flutter_onnxruntime(pods 路径) 最低要求（Mac iOS 首建批 2026-09-29，docs/ops/ios-build-log.md）
+platform :ios, '16.0'
+
+# CocoaPods analytics sends network stats synchronously affecting flutter build latency.
+ENV['COCOAPODS_DISABLE_STATS'] = 'true'
+
+project 'Runner', {
+  'Debug' => :debug,
+  'Profile' => :release,
+  'Release' => :release,
+}
+
+def flutter_root
+  generated_xcode_build_settings_path = File.expand_path(File.join('..', 'Flutter', 'Generated.xcconfig'), __FILE__)
+  unless File.exist?(generated_xcode_build_settings_path)
+    raise "#{generated_xcode_build_settings_path} must exist. If you're running pod install manually, make sure flutter pub get is executed first"
+  end
+
+  File.foreach(generated_xcode_build_settings_path) do |line|
+    matches = line.match(/FLUTTER_ROOT\=(.*)/)
+    return matches[1].strip if matches
+  end
+  raise "FLUTTER_ROOT not found in #{generated_xcode_build_settings_path}. Try deleting Generated.xcconfig, then run flutter pub get"
+end
+
+require File.expand_path(File.join('packages', 'flutter_tools', 'bin', 'podhelper'), flutter_root)
+
+flutter_ios_podfile_setup
+
+target 'Runner' do
+  # static 链接：flutter_onnxruntime 的 onnxruntime-c/objc 是静态二进制，动态
+  # use_frameworks! 会触发 verify_no_static_framework_transitive_dependencies 硬错误
+  # （Mac iOS 首建批 2026-09-29，docs/ops/ios-build-log.md）
+  use_frameworks! :linkage => :static
+
+  flutter_install_all_ios_pods File.dirname(File.realpath(__FILE__))
+  target 'RunnerTests' do
+    inherit! :search_paths
+  end
+end
+
+post_install do |installer|
+  installer.pods_project.targets.each do |target|
+    flutter_additional_ios_build_settings(target)
+    # MLKit 系 podspec 带历史遗留的 arm64-sim 排除，但二进制实际含 arm64 切片
+    # （lipo 实证 MLKitCommon/MLKitVision/MLImage = x86_64 arm64）；iOS 26+ 模拟器
+    # 仅跑 arm64，放任排除会级联成 App 只编 x86_64 → 模拟器拒装
+    # （Mac iOS 首建批 2026-09-29，docs/ops/ios-build-log.md）
+    target.build_configurations.each do |config|
+      config.build_settings['EXCLUDED_ARCHS[sdk=iphonesimulator*]'] = 'i386'
+    end
+  end
+  # 聚合 xcconfig（Pods-Runner.*.xcconfig）同样剥 arm64（它喂给 App 侧）；
+  # 属性改写不落盘（文件在更早阶段已生成），直接改写文件本体
+  installer.aggregate_targets.each do |aggregate|
+    aggregate.xcconfigs.each_key do |config_name|
+      path = aggregate.xcconfig_path(config_name)
+      content = File.read(path)
+      stripped = content.gsub(
+        /EXCLUDED_ARCHS\[sdk=iphonesimulator\*\]\s*=\s*.*arm64.*/,
+        'EXCLUDED_ARCHS[sdk=iphonesimulator*] = i386'
+      )
+      File.write(path, stripped) if stripped != content
+    end
+  end
+end

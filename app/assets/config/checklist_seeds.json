@@ -1,0 +1,142 @@
+{
+  "zh": [
+    {
+      "title": "旅行清单",
+      "items": [
+        {"t": "身份证/护照/签证（有效期检查）", "d": "出境游护照有效期建议 6 个月以上"},
+        {"t": "机票/车票/酒店订单", "d": "截图离线保存一份"},
+        {"t": "现金与银行卡", "d": "小额现金+支持境外取现的卡"},
+        {"t": "常用药", "d": "感冒药/肠胃药/创可贴/个人处方药（带处方或包装盒）"},
+        {"t": "衣物（按天数+1 套）", "d": "查目的地天气；雨具"},
+        {"t": "洗漱用品", "d": "牙刷/毛巾（酒店不环保款自备）"},
+        {"t": "充电器/充电宝/转换插头", "d": "充电宝随身携带不托运（≤100Wh）"},
+        {"t": "钥匙/门禁/家门安全", "d": "出门前：关水电燃气、锁门、倒垃圾"}
+      ]
+    },
+    {
+      "title": "医疗急救清单",
+      "items": [
+        {"t": "先判断环境安全，再施救", "d": "车祸/触电/溺水现场：确保自己安全再救人"},
+        {"t": "意识不清/呼吸停止 → 立即拨打 120", "d": "说清地点、伤情、人数；不懂急救可请调度员电话指导"},
+        {"t": "外伤出血：压迫止血", "d": "干净布料直接按压伤口 5-10 分钟不松手；喷溅性大出血按压伤口近心端并立即拨打 120"},
+        {"t": "烫伤：流动冷水冲 15 分钟以上", "d": "水温越早越好；不涂牙膏酱油；不撕粘住的衣服；起泡不挑破"},
+        {"t": "气道异物（噎住）：海姆立克法", "d": "站其身后双手环抱剑突下方向内向上冲击；婴儿用拍背压胸法；肥胖/孕妇用胸部冲击"},
+        {"t": "意识不清但有呼吸：复原卧位", "d": "侧卧保持气道通畅，持续观察呼吸至急救到达"},
+        {"t": "车祸处理顺序", "d": "①开双闪放三角牌（普通路 50m/高速 150m）②救人+120 ③拍照取证（全景+碰撞点+车牌）④挪车/报警 122 ⑤联系保险报案"},
+        {"t": "急救箱物品核对", "d": "碘伏/纱布/绷带/胶布/剪刀/一次性手套/体温计"}
+      ]
+    },
+    {
+      "title": "考试清单",
+      "items": [
+        {"t": "准考证", "d": "纸质+电子各一份；出发前核对照片与信息"},
+        {"t": "身份证", "d": "过期前 3 个月建议提前换证"},
+        {"t": "文具", "d": "按考试规定：黑色签字笔×2、2B 铅笔、橡皮、尺（按准考证要求核对）"},
+        {"t": "手表（无通讯功能）", "d": "考场可能无钟"},
+        {"t": "透明文件袋+水（撕标签）", "d": "多数考场要求透明袋"},
+        {"t": "提前踩点+到场时间", "d": "开考前 30 分钟到场；规划路线留余量"}
+      ]
+    },
+    {
+      "title": "搬家清单",
+      "items": [
+        {"t": "新旧租房合同核对", "d": "退租条件/押金退还时间/物品清单拍照"},
+        {"t": "水电燃气结清+过户", "d": "抄表拍照留证；燃气预约销户/过户"},
+        {"t": "宽带迁移或销户", "d": "提前 1-2 周预约（移机费通常低于重装）"},
+        {"t": "新居钥匙/门禁/车位", "d": "核对数量；换锁芯（可选）"},
+        {"t": "地址变更清单", "d": "银行/电商默认地址/外卖/快递代收/ subscriptions"},
+        {"t": "打包分区+易碎标记", "d": "按房间装箱编号；重下轻上；贵重物随身"},
+        {"t": "搬完后核对", "d": "旧房：水电阀全关/清空/拍照；新房：水电燃气可用/网络开通"}
+      ]
+    },
+    {
+      "title": "购物清单",
+      "items": [
+        {"t": "（示例）本周蔬菜水果", "d": "自建清单可自由增删条目"},
+        {"t": "（示例）家庭常备药补充", "d": "见医疗急救清单的急救箱核对项"},
+        {"t": "（示例）大件比价", "d": "记录型号，多平台比价后再下单"}
+      ]
+    },
+    {
+      "title": "居家事务清单",
+      "items": [
+        {"t": "水电燃气缴费周期", "d": "记录各自缴费方式与扣款日，防欠费"},
+        {"t": "物业费/车位费", "d": "年度缴费优惠通常更大"},
+        {"t": "证件有效期年检", "d": "身份证/护照/驾驶证/行驶证——设日程提醒"},
+        {"t": "保险续期", "d": "医疗/车险/家财险到期前 1 个月比价"},
+        {"t": "家电保养", "d": "空调滤网每季清洗、烟机每年深清、热水器排污"},
+        {"t": "应急物资核对", "d": "手电/备用电池/瓶装水/常用药（半年一查）"}
+      ]
+    }
+  ],
+  "en": [
+    {
+      "title": "Travel checklist",
+      "items": [
+        {"t": "Passport / ID / visa (check validity)", "d": "Passport valid 6+ months for most destinations"},
+        {"t": "Tickets & hotel bookings", "d": "Save offline screenshots"},
+        {"t": "Cash & cards", "d": "Small cash + card with international withdrawal"},
+        {"t": "Medications", "d": "Cold/digestive meds, band-aids, prescriptions (keep packaging)"},
+        {"t": "Clothes (days + 1)", "d": "Check destination weather; rain gear"},
+        {"t": "Toiletries"},
+        {"t": "Chargers / power bank / adapter", "d": "Power bank in carry-on only (≤100Wh)"},
+        {"t": "Keys & home safety", "d": "Before leaving: water/gas off, lock up, trash out"}
+      ]
+    },
+    {
+      "title": "First aid checklist",
+      "items": [
+        {"t": "Check scene safety first", "d": "Crash/electric/drowning: secure your own safety before helping"},
+        {"t": "Unconscious / not breathing → call emergency now", "d": "Location, condition, count; dispatchers can coach CPR"},
+        {"t": "Bleeding: direct pressure", "d": "Clean cloth, press 5-10 min without lifting; spurting bleeding + emergency call"},
+        {"t": "Burn: cool running water 15+ min", "d": "No toothpaste/oil; don't tear stuck clothing; don't pop blisters"},
+        {"t": "Choking: Heimlich maneuver", "d": "Upward abdominal thrusts behind victim; infants: back blows + chest thrusts"},
+        {"t": "Unconscious but breathing: recovery position", "d": "Side-lying, keep airway open, monitor until help arrives"},
+        {"t": "Car accident sequence", "d": "① Hazards + warning triangle (50m road / 150m highway) ② Help + ambulance ③ Photos (wide/impact/plates) ④ Move vehicles / police ⑤ Insurance claim"},
+        {"t": "First aid kit check", "d": "Antiseptic/gauze/bandage/tape/scissors/gloves/thermometer"}
+      ]
+    },
+    {
+      "title": "Exam checklist",
+      "items": [
+        {"t": "Admission ticket", "d": "Paper + digital copy; verify photo & info"},
+        {"t": "Photo ID", "d": "Replace if expiring within 3 months"},
+        {"t": "Stationery per rules", "d": "2 black pens, 2B pencil, eraser, ruler — per ticket requirements"},
+        {"t": "Watch (no comms)", "d": "Hall may lack clocks"},
+        {"t": "Clear pouch + water (label off)"},
+        {"t": "Venue scout + arrival time", "d": "Arrive 30 min early; plan route with buffer"}
+      ]
+    },
+    {
+      "title": "Moving checklist",
+      "items": [
+        {"t": "Review old & new lease terms", "d": "Refund conditions/timing; photo inventory"},
+        {"t": "Settle & transfer utilities", "d": "Meter photos; gas account closure/transfer"},
+        {"t": "Broadband migration", "d": "Book 1-2 weeks ahead (migration < reinstall cost)"},
+        {"t": "New home keys / access / parking"},
+        {"t": "Address change list", "d": "Bank / shopping defaults / deliveries"},
+        {"t": "Packing by room + fragile marks", "d": "Number boxes; heavy below light; valuables with you"},
+        {"t": "Final walkthrough", "d": "Old: valves off, empty, photos. New: utilities on, internet active"}
+      ]
+    },
+    {
+      "title": "Shopping checklist",
+      "items": [
+        {"t": "(Sample) Weekly produce", "d": "Add or remove items freely"},
+        {"t": "(Sample) Medicine restock", "d": "See first aid kit item in first aid checklist"},
+        {"t": "(Sample) Big purchase compare", "d": "Note model numbers, compare before ordering"}
+      ]
+    },
+    {
+      "title": "Home admin checklist",
+      "items": [
+        {"t": "Utility billing cycles", "d": "Track payment method & due dates"},
+        {"t": "Property / parking fees", "d": "Annual prepay usually cheaper"},
+        {"t": "Document validity review", "d": "ID/passport/driver's license — set schedule reminders"},
+        {"t": "Insurance renewals", "d": "Compare quotes 1 month before expiry"},
+        {"t": "Appliance upkeep", "d": "AC filters quarterly; range hood yearly; water heater drain"},
+        {"t": "Emergency supplies check", "d": "Flashlight/batteries/water/meds — every 6 months"}
+      ]
+    }
+  ]
+}

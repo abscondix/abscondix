@@ -1,0 +1,2262 @@
+{
+  "appTitle": "Abscondix",
+  "navLedger": "Catatan",
+  "navItems": "Barang",
+  "vltEmpty": "Belum ada kredensial tersimpan",
+  "vltSharedBadge": "Dibagikan keluarga",
+  "vltSharedReadonly": "Entri yang dibagikan keluarga hanya-baca dan bisa disalin; suntingan dilakukan pemiliknya (kelola di Berbagi Keluarga)",
+  "sharedBadgeN": "{name} +{n}",
+  "sharedBadgeOwner": "oleh ",
+  "loadingCategories": "Memuat kategori…",
+  "shareTreeMemberHint": "Tanda «Dibagikan pemilik» = cakupan milik pemilik grup (berlaku segrup); centang konten Anda sendiri di bawah untuk berbagi",
+  "shareTreeReadOnlyHint": "Anggota hanya-baca: dapat melihat cakupan berbagi tetapi tidak mengubahnya",
+  "shareScopeBulkOnTitle": "Bagikan «{name}»",
+  "shareScopeBulkOnConfirm": "Semua konten yang ada dan akan datang dalam cakupan ini akan dibagikan ke grup dan keluarga. Bagikan?",
+  "shareScopeBulkOffTitle": "Batalkan berbagi «{name}»",
+  "shareScopeBulkOffConfirm": "Semua konten cakupan ini akan dikeluarkan dari grup dan keluarga tidak lagi melihatnya. Batalkan?",
+  "vltAdd": "Tambah",
+  "vltEdit": "Sunting kredensial",
+  "vltSite": "Situs (mis. toko daring)",
+  "vltUsername": "Nama pengguna",
+  "vltPassword": "Kata sandi",
+  "vltTypePassword": "Kata sandi",
+  "vltTypeIdCard": "Dokumen",
+  "vltTypeTotp": "2FA",
+  "vltTypeBankCard": "Kartu bank",
+  "vltTypeSshKey": "Kunci SSH",
+  "vltSiteIdCard": "Nama dokumen (mis. paspor)",
+  "vltSiteTotp": "Layanan",
+  "vltSiteBankCard": "Bank",
+  "vltSiteSshKey": "Tujuan/host",
+  "vltUserHolder": "Nama/pemegang",
+  "vltUserSsh": "Nama pengguna",
+  "vltFieldNumber": "Nomor dokumen",
+  "vltFieldTotpSecret": "Rahasia TOTP (Base32)",
+  "vltFieldCardNo": "Nomor kartu",
+  "vltFieldPrivateKey": "Kunci privat",
+  "vltValidUntil": "Berlaku hingga",
+  "vltIssuer": "Penerbit",
+  "vltCardType": "Jenis kartu (debit/kredit)",
+  "vltUrl": "URL (opsional)",
+  "vltNote": "Catatan (opsional)",
+  "vltGenerate": "Buat",
+  "vltCheckOne": "Periksa kebocoran",
+  "vltCheckAll": "Periksa semua",
+  "vltCheckNone": "Tidak ada entri kata sandi untuk diperiksa",
+  "vltSafe": "Tidak ditemukan dalam kebocoran yang diketahui",
+  "vltCopy": "Salin kata sandi",
+  "vltSaved": "Tersimpan",
+  "vltUpdated": "Diperbarui",
+  "vltLockedHint": "Brankas terkunci — masukkan kata sandi utama",
+  "vltPlainWarning": "E2EE nonaktif: kata sandi tersimpan sebagai teks biasa di perangkat ini. Aktifkan E2EE di Kelola.",
+  "vltPwnedCount": "{n} kata sandi ditemukan dalam kebocoran!",
+  "@vltPwnedCount": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "vltPwned": "Bocor ({n} kemunculan)",
+  "@vltPwned": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "vltCopied": "Tersalin — papan klip terhapus dalam {s} dtk",
+  "@vltCopied": {
+    "placeholders": {
+      "s": {}
+    }
+  },
+  "vltTotpWaitSecret": "Masukkan rahasia yang valid untuk menampilkan kode langsung",
+  "vltTotpCopied": "Tersalin",
+  "vltHealthEntry": "Pemeriksaan kesehatan brankas",
+  "vltHealthProgress": "Memeriksa {n}/{m} …",
+  "@vltHealthProgress": {
+    "placeholders": {
+      "n": {},
+      "m": {}
+    }
+  },
+  "vltCheckNetFail": "{n} pemeriksaan gagal (jaringan)",
+  "@vltCheckNetFail": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "schEmpty": "Belum ada agenda atau tugas",
+  "schAdd": "Tambah",
+  "schEdit": "Sunting agenda",
+  "schTitle": "Judul",
+  "schTitleRequired": "Judul tidak boleh kosong",
+  "schNote": "Catatan (opsional)",
+  "schKind": "Jenis",
+  "schKindTodo": "Tugas",
+  "schKindEvent": "Acara",
+  "schKindAnniversary": "Ulang tahun",
+  "schRepeat": "Ulangi",
+  "schRepeatLabel": "Berulang",
+  "schRepNone": "Tidak pernah",
+  "schRepDaily": "Harian",
+  "schRepWeekly": "Mingguan",
+  "schRepMonthly": "Bulanan",
+  "schRepYearly": "Tahunan",
+  "schRemind": "Pengingat (dalam aplikasi)",
+  "schRemindOff": "Mati",
+  "schRemindAt": "{m} mnt sebelum",
+  "@schRemindAt": {
+    "placeholders": {
+      "m": {}
+    }
+  },
+  "schOverdue": "Terlambat",
+  "schToday": "Hari ini",
+  "schUpcoming": "Mendatang",
+  "schDone": "Selesai",
+  "schAllDay": "Sehari penuh",
+  "schDatePick": "Tanggal {d}",
+  "@schDatePick": {
+    "placeholders": {
+      "d": {}
+    }
+  },
+  "schCountdown": "dalam {d}h {h}j {m}m",
+  "@schCountdown": {
+    "placeholders": {
+      "d": {},
+      "h": {},
+      "m": {}
+    }
+  },
+  "schCountdownHm": "dalam {h}j {m}m",
+  "@schCountdownHm": {
+    "placeholders": {
+      "h": {},
+      "m": {}
+    }
+  },
+  "schCountdownM": "dalam {m}m",
+  "@schCountdownM": {
+    "placeholders": {
+      "m": {}
+    }
+  },
+  "schRemindTooClose": "Waktu pengingat sudah lewat atau terlalu dekat (tunggukan {m} mnt) — pengingat tidak dipasang",
+  "@schRemindTooClose": {
+    "placeholders": {
+      "m": {}
+    }
+  },
+  "schNotifyFail": "Gagal menjadwalkan pengingat (periksa izin notifikasi/alarm)",
+  "monthShort": "{m}",
+  "@monthShort": {
+    "placeholders": {
+      "m": {}
+    }
+  },
+  "schStartsAt": "mulai {time}",
+  "@schStartsAt": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "schStartsAtDay": "{date} (sehari penuh)",
+  "@schStartsAtDay": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "navSchedule": "Agenda",
+  "navVault": "Brankas",
+  "privacyFirstAsk": "Coba periksa privasi satu menit? (Kelola → Pertahanan privasi)",
+  "privacyFirstAskGo": "Mulai",
+  "privacyFirstAskLater": "Nanti",
+  "navManage": "Kelola",
+  "navHealth": "Kesehatan",
+  "navDashboard": "Ikhtisar",
+  "navToday": "Hari ini",
+  "cmdPaletteHint": "Cari catatan… (Ctrl+K)",
+  "cmdActionsHeader": "Perintah",
+  "cmdRecordsHeader": "Catatan",
+  "cmdNoResult": "Tidak ada hasil",
+  "cmdGoPrivacy": "Data & keamanan",
+  "cmdGoSovereignty": "Kedaulatan data (ekspor/transfer/tong sampah)",
+  "cmdGoCategory": "Pusat kategori",
+  "paletteJumpGroup": "Buka",
+  "paletteDomainSub": "domain",
+  "paletteSettingsSub": "pengaturan",
+  "insightEnable": "Kartu wawasan",
+  "insightEnableDesc": "Mesin aturan lokal (data tidak keluar dari perangkat); default nonaktif — saat aktif, temuan tampil di ikhtisar",
+  "insightParamDeficit": "Bulan defisit beruntun",
+  "insightParamShare": "Porsi satu kategori %",
+  "insightParamPile": "Tumpukan agenda terlambat",
+  "insightParamMeds": "Obat berakhir dalam hari",
+  "insightSaved": "Parameter tersimpan dan diterapkan",
+  "insightParamsTitle": "Parameter wawasan",
+  "insRuleDeficit": "{cur} defisit {n} bulan beruntun — periksa struktur pengeluaran",
+  "@insRuleDeficit": {
+    "placeholders": {
+      "n": {},
+      "cur": {}
+    }
+  },
+  "insRuleShare": "「{cat}」mengambil {share}% pengeluaran bulan ini — cukup terpusat",
+  "@insRuleShare": {
+    "placeholders": {
+      "cat": {},
+      "share": {}
+    }
+  },
+  "insRuleWarranty": "{n} barang dengan garansi segera berakhir — rencanakan",
+  "@insRuleWarranty": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "insRuleBorrow": "{n} barang dipinjamkan telah/sudah jatuh tempo pengembalian",
+  "@insRuleBorrow": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "insRulePile": "{n} agenda terlambat — bersihkan atau jadwalkan ulang",
+  "@insRulePile": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "insRuleMeds": "{n} rencana obat berakhir dalam {days} hari",
+  "@insRuleMeds": {
+    "placeholders": {
+      "n": {},
+      "days": {}
+    }
+  },
+  "accountsSectionTitle": "Akun catatan",
+  "sectionBooks": "Buku",
+  "newBook": "Buku baru",
+  "newBookHint": "mis. reimbursement, perjalanan",
+  "sectionCategories": "Kategori",
+  "kindExpense": "Pengeluaran",
+  "kindIncome": "Pemasukan",
+  "categoryWithKind": "{name} ({kind})",
+  "addSubOf": "Tambah subkategori «{name}»",
+  "newSubUnder": "Subkategori baru di bawah «{name}»",
+  "newTopCategory": "Kategori tingkat atas baru",
+  "categoryNameHint": "Nama kategori",
+  "nameHint": "Nama",
+  "renameCategory": "Ganti nama kategori",
+  "rename": "Ganti nama",
+  "externalOnlyLedger": "Sumber eksternal saat ini hanya mendukung tagihan catatan (gunakan cadangan Abscondix untuk barang/akun)",
+  "xlsxLedgerSheetBad": "Lembar catatan tidak dikenali (header tidak lengkap)",
+  "xlsxMergedSummary": "Barang/akun/buku/kategori digabungkan: {merged} ditulis, {skipped} dipertahankan",
+  "@xlsxMergedSummary": {
+    "placeholders": {
+      "merged": {},
+      "skipped": {}
+    }
+  },
+  "fbTitle": "Laporkan bug / masukan",
+  "helpDocs": "Panduan pengguna",
+  "apkDlTitle": "Unduh penginstal (APK)",
+  "apkDlQrHint": "Pindai dengan perangkat lain untuk mengunduh langsung",
+  "helpCheckUpdate": "Pembaruan / unduh penginstal",
+  "helpFeedback": "Laporkan bug / masukan",
+  "helpAbout": "Tentang",
+  "helpPrivacy": "Kebijakan privasi",
+  "termsTitle": "Ketentuan Layanan",
+  "termsSec1Title": "1. Sifat layanan",
+  "termsSec1Body": "Abscondix menyediakan alat pencatatan pribadi dan keluarga untuk pembukuan, inventaris, kesehatan, dan lainnya. Data Anda secara bawaan tersimpan di perangkat; saat Anda mengaktifkan sinkronisasi, data diunggah ke server yang Anda hubungkan dalam bentuk terenkripsi ujung-ke-ujung yang tidak dapat didekripsi server.",
+  "termsSec2Title": "2. Akun dan keamanan",
+  "termsSec2Body": "Akun didaftarkan dengan email. Frasa sandi utama adalah satu-satunya kunci data Anda: tidak pernah keluar dari perangkat dan tidak dapat kami pulihkan. Jika hilang tanpa kode pemulihan yang dapat digunakan, data terenkripsi tidak dapat dipulihkan — ini adalah konsekuensi enkripsi ujung-ke-ujung. Simpan frasa sandi dan kode pemulihan dengan aman.",
+  "termsSec3Title": "3. Perilaku Anda",
+  "termsSec3Body": "Anda berjanji menggunakan layanan secara sah dan tidak menyimpan atau menyebarkan informasi melanggar hukum. Anda bertanggung jawab atas konten yang disimpan dan legalitasnya; aplikasi ini adalah alat pencatatan.",
+  "termsSec4Title": "4. Kekayaan intelektual",
+  "termsSec4Body": "Perangkat lunak dan hak terkait dimiliki pengembang. Bagian open source mengikuti lisensi masing-masing. Konten yang Anda simpan milik Anda; kami tidak mengklaim hak apa pun atasnya.",
+  "termsSec5Title": "5. Data dan cadangan",
+  "termsSec5Body": "Data Anda milik Anda dan dapat diekspor dari aplikasi kapan saja. Cadangan berkala disarankan. Sejauh diizinkan hukum, kami tidak bertanggung jawab atas kehilangan data akibat kehilangan perangkat, kegagalan sistem, atau frasa sandi yang hilang.",
+  "termsSec6Title": "6. Penafian",
+  "termsSec6Body": "Layanan disediakan \"sebagaimana adanya\". Catatan dan pengingat domain kesehatan hanya untuk pengorganisasian informasi dan bukan merupakan nasihat atau diagnosis medis — konsultasikan keputusan kesehatan dengan dokter. Sejauh diizinkan hukum, kami tidak bertanggung jawab atas kerugian tidak langsung.",
+  "termsSec7Title": "7. Perubahan dan penghentian layanan",
+  "termsSec7Body": "Layanan dapat berubah atau berhenti seiring perkembangan. Jika layanan hosting dihentikan, kami akan memberi tahu lebih awal dan menyediakan jalur ekspor; Anda juga dapat bermigrasi ke server yang di-hosting sendiri kapan saja.",
+  "termsSec8Title": "8. Hukum yang berlaku dan kontak",
+  "termsSec8Body": "Ketentuan ini diatur oleh hukum yang berlaku di yurisdiksi Anda. Untuk pertanyaan, hubungi support@abscondix.com.",
+  "helpLicenses": "Lisensi sumber terbuka",
+  "helpChecking": "Memeriksa pembaruan…",
+  "iosUpdateHint": "Pembaruan dalam aplikasi belum tersedia di iOS. Selama pengembangan, pasang ulang dari Mac Anda. Setelah dirilis di App Store, pembaruan datang melalui toko.",
+  "iosUpdateGoStore": "Buka di App Store",
+  "updStart": "Mulai unduh",
+  "updBrowserDownload": "Unduh di peramban",
+  "updLater": "Nanti",
+  "updCancelDl": "Batal",
+  "updDownloading": "Mengunduh",
+  "updVerifying": "Memverifikasi… (SHA256)",
+  "updReady": "Unduhan selesai & terverifikasi, siap dipasang",
+  "updInstall": "Pasang",
+  "updNeedGrant": "Izinkan pemasangan dari aplikasi ini dulu (pengaturan sistem, sekali saja), lalu kembali dan ketuk Pasang",
+  "updGoSettings": "Buka pengaturan",
+  "updVerifyFail": "Checksum paket gagal (SHA256 tidak cocok); berkas dihapus, coba lagi nanti",
+  "updNoSha": "Server tidak menyediakan checksum paket (SHA256); pemasangan ditolak",
+  "updDownloadFail": "Unduhan gagal: {reason}",
+  "@updDownloadFail": {
+    "placeholders": {
+      "reason": {}
+    }
+  },
+  "updWebHint": "Peramban dibuka untuk mengunduh; pasang sendiri setelahnya",
+  "helpUpdateAvailable": "Versi baru {version} tersedia",
+  "@helpUpdateAvailable": {
+    "placeholders": {
+      "version": {}
+    }
+  },
+  "helpUpdateUpToDate": "Anda di versi terbaru ({version})",
+  "@helpUpdateUpToDate": {
+    "placeholders": {
+      "version": {}
+    }
+  },
+  "helpUpdateNotes": "Catatan rilis",
+  "helpUpdateNoInfo": "Info pembaruan belum bisa didapat, coba lagi nanti",
+  "helpUpdateNoServer": "Server belum dikonfigurasi (Kelola → Akun dulu)",
+  "helpUpdateFetchFail": "Info versi tidak bisa diambil dari {base}, coba lagi nanti",
+  "@helpUpdateFetchFail": {
+    "placeholders": {
+      "base": {}
+    }
+  },
+  "helpCurrentVersion": "Versi saat ini: {version}",
+  "@helpCurrentVersion": {
+    "placeholders": {
+      "version": {}
+    }
+  },
+  "helpLatestVersion": "Versi terbaru: {version} (penginstal)",
+  "@helpLatestVersion": {
+    "placeholders": {
+      "version": {}
+    }
+  },
+  "helpApkVersion": "Versi penginstal: {version}",
+  "helpLocalNewer": "Versi saat ini lebih baru dari penginstal (build lokal/beta — tidak perlu unduh)",
+  "aboutTitle": "Tentang",
+  "aboutAppName": "Abscondix",
+  "aboutVersion": "Versi",
+  "aboutBuild": "Build",
+  "aboutServer": "Server",
+  "aboutE2ee": "Enkripsi ujung-ke-ujung",
+  "aboutE2eeOn": "aktif",
+  "aboutE2eeOff": "nonaktif",
+  "helpDocIntroTitle": "Mulai cepat",
+  "helpDocIntroBody": "Langsung bisa dipakai; data secara default hanya di perangkat ini. Tab bawah: Catatan / Barang / Kesehatan / Agenda / Kelola; tombol «＋» kanan bawah mencatat transaksi; lambangnya menambah barang, data kesehatan, dan agenda.",
+  "helpDocLedgerTitle": "Catatan",
+  "helpDocLedgerBody": "Buku berganda, kategori dua tingkat, pemasukan/pengeluaran/transfer/saldo-awal/penyesuaian; impor CSV dari Alipay/WeChat/Qianji/Suishouji/JD; pindai struk lewat OCR. Jumlah presisi hingga satuan terkecil dan riwayat bersifat tambah-saja.",
+  "helpDocItemsTitle": "Barang",
+  "helpDocItemsBody": "Catat barang fisik dan virtual: pohon kategori, kamus lokasi, pengingat garansi & polis, deteksi langganan; foto tersinkron terenkripsi ujung-ke-ujung.",
+  "helpDocHealthTitle": "Rekam medis",
+  "helpDocHealthBody": "Kunjungan, pemeriksaan, obat, indikator; foto dokumen identitas dan tautan jadwal kontrol. Persetujuan diperlukan saat penggunaan pertama.",
+  "helpDocScheduleTitle": "Agenda & pengingat",
+  "helpDocScheduleBody": "Tampilan daftar (terlambat/hari ini/mendatang/selesai), aturan pengulangan, centang selesai, dan notifikasi dorongan (suara opsional).",
+  "helpDocVaultTitle": "Brankas",
+  "helpDocVaultBody": "Simpan kata sandi, dokumen, kode TOTP, kartu bank, kunci SSH; TOTP dihitung sepenuhnya di perangkat dan rahasia tidak pernah keluar.",
+  "helpDocAccountsTitle": "Akun & mata uang",
+  "helpDocAccountsBody": "Kelola banyak akun dan mata uang: transfer, snapshot saldo, konversi kurs; jumlah disimpan dalam satuan mata uang terkecil.",
+  "helpDocSyncTitle": "Sinkron & enkripsi ujung-ke-ujung",
+  "helpDocSyncBody": "Secara default bekerja luring. Dengan E2EE aktif, semua yang diunggah ke server tetap terenkripsi (server tidak melihat teks asli). Simpan kata sandi utama dan kode pemulihan 12 kata dengan aman; kode itu bisa mengatur ulang kata sandi yang hilang.",
+  "helpDocFamilyTitle": "Berbagi keluarga & kedaulatan data",
+  "helpDocFamilyBody": "Buat grup keluarga dan bagikan buku, barang, agenda, serta foto per domain/kategori/entri. Ekspor, impor, tong sampah, dan audit ada di Kelola → Data.",
+  "helpPrivIntroTitle": "Prinsip",
+  "helpPrivIntroBody": "Abscondix mengikuti minimisasi data dan privasi-dahulu: jangan kumpulkan yang tak perlu, proses di perangkat bila memungkinkan.",
+  "helpPrivCollectTitle": "Apa yang kami kumpulkan",
+  "helpPrivCollectBody": "Hanya saat Anda mendaftar dan mengaktifkan sinkronisasi, ciphertext terenkripsi ujung-ke-ujung diunggah ke server resmi; server tidak bisa mendekripsinya. Aplikasi ini tanpa SDK analitik atau iklan pihak ketiga.",
+  "helpPrivLocalTitle": "Data lokal",
+  "e2eePassLabel": "Kata sandi utama (min 8 karakter)",
+  "e2eeNewPassLabel": "Kata sandi baru (min 8 karakter)",
+  "e2eeOldPassLabel": "Kata sandi saat ini",
+  "e2eePassConfirmLabel": "Ulangi untuk konfirmasi",
+  "e2eeEnableDesc": "Setelah aktif, server hanya menyimpan ciphertext dan metadata sinkronisasi (waktu/tanda hapus) — tanpa konten. Kode pemulihan 12 kata dibuat saat diaktifkan; catatlah. Kata sandi yang hilang dapat diatur ulang dengan kode pemulihan.",
+  "syncE2eeKeyMissing": "Kunci E2EE belum tersedia — pulihkan dulu",
+  "syncPlaintextDisabled": "Sinkronisasi teks biasa dinonaktifkan: aktifkan E2EE di bawah dulu, lalu sinkronkan (data akan terenkripsi ujung-ke-ujung)",
+  "bkNeedKeyTitle": "Pulihkan enkripsi",
+  "bkNeedKeyBody": "Mendekripsi cadangan awan memerlukan kata sandi utama (dipakai hanya di perangkat ini, tidak diunggah).",
+  "manageGroupLedger": "Catatan",
+  "dataImportTitle": "Impor",
+  "dataImportTile": "Impor data",
+  "dataImportSub": "Basis data Abscondix (JSON/ZIP/XLSX) — pemulihan cadangan & migrasi",
+  "dataExportTitle": "Ekspor",
+  "accQuotaManage": "Paket & kuota",
+  "accStatusServer": "Server",
+  "accStatusUser": "Pengguna",
+  "accStatusSync": "Sinkronisasi",
+  "accStatusE2ee": "Enkripsi",
+  "accE2eeMismatch": "Sebagian data terenkripsi tidak bisa didekripsi",
+  "accE2eeMismatchHint": "{n} baris di server tidak bisa didekripsi dengan kunci perangkat ini. Dua kemungkinan: ① perangkat baru, atau kata sandi utama diganti di perangkat lain — ketuk «Buka dengan kata sandi utama» di bawah; ② baris lama terenkripsi dengan kata sandi utama sebelumnya — tidak ada kata sandi yang bisa membukanya (data lain tidak terpengaruh); ketuk «Abaikan baris lama».",
+  "@accE2eeMismatchHint": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "accE2eeRecoverBtn": "Buka dengan kata sandi utama",
+  "accE2eeRecoverTitle": "Masukkan kata sandi utama",
+  "accE2eeRecoverHint": "Masukkan kata sandi utama akun ini (yang disaat enkripsi pertama kali diaktifkan). Perangkat akan membuat ulang kunci dekripsi; jika kunci lokal tak bisa dipakai, amplop kunci di server otomatis digunakan.",
+  "accE2eeRecoverDone": "Terbuka, menyinkronkan…",
+  "accStatusTier": "Paket",
+  "accStatusUsage": "Total pemakaian",
+  "accStatusQuota": "Kuota",
+  "entQuotaUnlimited": "Tak terbatas",
+  "entQuotaGb": "{gb} GB",
+  "@entQuotaGb": {
+    "placeholders": {
+      "gb": {}
+    }
+  },
+  "e2eeEnabledToast": "Enkripsi ujung-ke-ujung aktif",
+  "entSection": "Keanggotaan & kuota",
+  "entTierFree": "Gratis",
+  "entTierPro": "Pro",
+  "entTierFounder": "Anggota pendiri",
+  "entQuotaLabel": "Kapasitas penyimpanan: {gb} GB",
+  "@entQuotaLabel": {
+    "placeholders": {
+      "gb": {}
+    }
+  },
+  "entRestore": "Pulihkan pembelian",
+  "entReceiptLabel": "Tanda terima web (tiket base64)",
+  "entRestored": "Dipulihkan",
+  "entEditQuota": "Sesuaikan kuota",
+  "entEditQuotaHint": "Atur batas kapasitas penyimpanan sendiri (GB bulat; kosong untuk batal). Catatan terenkripsi, foto, dan cadangan dihitung gabungan.",
+  "entQuotaGbLabel": "Kuota (GB)",
+  "entQuotaReset": "Kembali ke default",
+  "entPrivacyPromise": "Ekspor, enkripsi, dan penghapusan selalu gratis — esensi privasi tidak pernah dipagar bayaran.",
+  "bkSection": "Cadangan awan (E2EE)",
+  "bkAuto": "Cadangan otomatis (harian, dicek saat peluncuran)",
+  "bkNever": "Belum pernah dibackup",
+  "bkLast": "Backup terakhir: {time}",
+  "@bkLast": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "bkBackupNow": "Backup sekarang",
+  "bkRestore": "Pulihkan dari cadangan…",
+  "bkPrivacyNote": "Cadangan diunggah terenkripsi ujung-ke-ujung; server hanya melihat ciphertext. Pemulihan tidak pernah dibatasi kuota.",
+  "bkDone": "Backup selesai: {kb} KB ({pruned} versi lama dipangkas)",
+  "@bkDone": {
+    "placeholders": {
+      "kb": {},
+      "pruned": {}
+    }
+  },
+  "bkQuotaTitle": "Kapasitas penyimpanan penuh",
+  "bkQuotaBody": "Kuota {quota} GB, terpakai {used} GB (catatan/foto/cadangan digabung). Tingkatkan paket atau sesuaikan batas pribadi di Keanggotaan.",
+  "@bkQuotaBody": {
+    "placeholders": {
+      "quota": {},
+      "used": {}
+    }
+  },
+  "bkQuotaGoEnt": "Ke Keanggotaan",
+  "bkNoVersions": "Belum ada versi cadangan di server",
+  "bkPickVersion": "Pilih versi untuk dipulihkan",
+  "bkRestoreConfirmTitle": "Pulihkan cadangan?",
+  "bkRestoreConfirmBody": "Konten cadangan akan digabungkan ke basis data lokal (tidak ada yang dihapus; baris bernama sama, yang updated_at lebih baru menang).",
+  "bkRestored": "Pemulihan selesai: {n} baris disisipkan/diperbarui",
+  "@bkRestored": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "pvSection": "Pertahanan privasi",
+  "pvBreachTitle": "Cek kebocoran email (HIBP)",
+  "pvBreachDesc": "Pemeriksaan kebocoran langsung ke haveibeenpwned.com (BYOK: API key milik sendiri) — server Abscondix tidak terlibat. Hanya dipicu manual, tanpa pemindaian latar.",
+  "pvKeyOn": "API key terpasang (kueri langsung ke HIBP)",
+  "pvKeyOff": "Tanpa API key HIBP — cek kebocoran tidak tersedia",
+  "pvKeyLabel": "API key HIBP",
+  "pvKeySave": "Simpan",
+  "pvKeyClear": "Hapus",
+  "pvKeyHint": "Dapatkan key di haveibeenpwned.com/API/Key (langganan mulai $3,95/bulan); hanya tersimpan di penyimpanan aman perangkat, permintaan dikirim langsung dari perangkat ke HIBP.",
+  "pvNoKey": "API key HIBP belum dikonfigurasi — isi key Anda di atas dulu (lihat panduan)",
+  "pvBreachMissingNoKey": "Skor mengecualikan dimensi kebocoran (tanpa key HIBP) — pasang key dan periksa untuk memasukkannya.",
+  "pvNotChecked": "Belum diperiksa — ketuk barisnya",
+  "pvBreachCount": "Ditemukan dalam {n} kebocoran data",
+  "@pvBreachCount": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "pvAddEmailLabel": "Tambah email",
+  "pvAdd": "Tambah",
+  "pvCheckAll": "Periksa semua email",
+  "pvCheckFailed": "Pemeriksaan gagal: {msg}",
+  "@pvCheckFailed": {
+    "placeholders": {
+      "msg": {}
+    }
+  },
+  "pvQuizTitle": "Penilaian mandiri",
+  "pvQAuthCount": "Jumlah otorisasi pihak ketiga aktif (aplikasi/situs/perangkat)",
+  "pvQDeviceLevel": "Kebiasaan memeriksa izin perangkat",
+  "pvDevLevel0": "Tidak pernah",
+  "pvDevLevel1": "Kadang-kadang",
+  "pvDevLevel2": "Hanya saat bermasalah",
+  "exportXlsxRangeNote": "Rentang waktu hanya berlaku untuk lembar catatan; lembar lain selalu penuh.",
+  "exportRangePrecisionNote": "Presisi hingga detik, ditafsirkan zona waktu lokal Anda ({tz})",
+  "@exportRangePrecisionNote": {
+    "placeholders": {
+      "tz": {}
+    }
+  },
+  "exportDeleteOne": "Hapus catatan ini",
+  "backupFileLabel": "Berkas cadangan Abscondix (json/xlsx)",
+  "importBackupTab": "Impor cadangan Abscondix",
+  "importExternalTab": "Impor tagihan eksternal",
+  "importZipTitle": "Paket data Abscondix (zip)",
+  "importZipModeFull": "Paket lengkap",
+  "importZipModeDataOnly": "Hanya data",
+  "importZipDomainsN": "{n} domain",
+  "@importZipDomainsN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "importZipFilesN": "{n} lampiran",
+  "@importZipFilesN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "importZipAllNote": "Memulihkan semua domain dalam paket (semantik gabung: hanya sisip atau perbarui, tidak menghapus data lokal).",
+  "pickBackupFile": "Pilih berkas cadangan (.zip / .json / .xlsx)",
+  "pickBackupHint": "Paket data (zip) / JSON / Excel dari Kelola → Ekspor data. Pilih berkas dulu, lalu pilih yang akan dipulihkan.",
+  "importPickDomains": "Pilih yang akan diimpor",
+  "domainLedgerSubJ": "Buku, kategori, semua transaksi (termasuk transfer/penyesuaian)",
+  "domainLedgerSubX": "Buku, kategori + lembar catatan (transaksi lewat pratinjau)",
+  "importApply": "Mulai pulihkan",
+  "importBackupNote": "Semantik gabung: baris bernama sama, yang terbaru menang; tidak ada data yang dihapus.",
+  "helpPrivLocalBody": "Data tersimpan di basis data lokal; ditulis terenkripsi saat enkripsi basis data penuh aktif. Anda bisa ekspor atau hapus kapan pun di Data.",
+  "helpPrivCloudTitle": "Cloud & akun",
+  "helpPrivCloudBody": "Token akun dan kata sandi utama mengidentifikasi akun dan mendekripsi data; kata sandi utama tidak pernah keluar dari perangkat (kunci diturunkan secara lokal). Umpan balik dalam aplikasi (teks + tangkapan layar) dikirim ke administrator server Anda hanya saat Anda mengirimkannya — tanpa melibatkan surel pihak ketiga. Email umpan balik hanya diterima kotak dukungan saat Anda mengirimkannya sendiri — tidak melalui server sinkronisasi.",
+  "helpPrivThirdTitle": "Pihak ketiga & berbagi",
+  "helpPrivThirdBody": "Kami tidak pernah menjual atau membagikan data Anda ke pihak ketiga; berbagi keluarga hanya terlihat oleh anggota grup yang Anda ikuti.",
+  "helpPrivOcrTitle": "Umpan balik kualitas pengenalan",
+  "helpPrivOcrBody": "Pengenalan foto berjalan di perangkat Anda; konten hasil pengenalan tidak pernah diunggah otomatis. Jika Anda secara aktif mengirim email umpan balik melalui \"Tidak akurat? Bantu kami memperbaiki\", isi email (termasuk foto dokumen yang dilampirkan) dibaca hanya untuk memperbaiki algoritma pengenalan. Anda dapat meninjau atau menghapus lampiran sebelum mengirim.",
+  "helpPrivRightsTitle": "Hak Anda",
+  "helpPrivRightsBody": "Anda kapan pun bisa mengekspor, mengubah, atau menghapus data, atau menghapus akun (data server juga dihapus).",
+  "helpPrivContactTitle": "Hubungi kami",
+  "helpPrivContactBody": "Untuk pertanyaan privasi, hubungi kami lewat menu Umpan Balik.",
+  "exportRun": "Ekspor",
+  "exportReadyHint": "Klik Ekspor untuk membuat berkas lokal",
+  "exportDone": "Ekspor selesai",
+  "exportFileName": "Nama berkas",
+  "exportFileSize": "Ukuran",
+  "exportRowCount": "Baris",
+  "exportSavedTo": "Tersimpan di",
+  "exportJsonNote": "Paket data adalah cadangan penuh: semua field dan catatan terhapus-lembut; bisa dilihat setelah diekstrak atau dipulihkan kapan pun lewat halaman Impor.",
+  "exportCsvNote": "CSV portabel: hanya baris pemasukan/pengeluaran yang bisa dibaca ulang; baris transfer/penyesuaian hanya untuk tinjauan. Untuk cadangan penuh gunakan JSON.",
+  "exportAuditNote": "Ekspor ini tercatat di log audit lokal (Kelola → Audit ekspor).",
+  "exportAuditTitle": "Audit ekspor",
+  "exportAuditEmpty": "Belum ada catatan outlet data",
+  "exportClearAudit": "Hapus semua catatan",
+  "exportClearConfirm": "Hapus semua catatan audit ekspor?",
+  "e2eeOn": "aktif",
+  "e2eeEnableBtn": "Atur kata sandi utama & aktifkan",
+  "e2eeChangePassBtn": "Ganti kata sandi",
+  "accRecoveryEntry": "Kode pemulihan",
+  "accNewDeviceLogin": "Masuk di perangkat baru",
+  "accRecoveryStatus": "Kode pemulihan",
+  "accRecoveryOn": "sudah dibuat",
+  "accRecoveryOnHint": "Sudah dibuat, tidak bisa dilihat; ketuk untuk buat ulang",
+  "accRecoveryCannotView": "Kode pemulihan hanya ditampilkan sekali saat dibuat. Server hanya menyimpan amplop terenkripsi, jadi tidak ada perangkat — termasuk yang membuatnya — bisa menampilkan kata-kata itu lagi.",
+  "accRecoveryOff": "belum dibuat",
+  "accRecoveryOffHint": "Belum ada kode pemulihan. Kata sandi utama yang hilang tidak bisa dipulihkan — buat sekarang.",
+  "accRecoveryGenerate": "Buat kode pemulihan",
+  "accRecoveryRegenerate": "Buat ulang kode pemulihan",
+  "accRecoveryRegenConfirm": "Membuat ulang langsung membatalkan kode lama. Lanjut?",
+  "accRecoveryTitle": "Kode pemulihan (catat)",
+  "accRecoveryHint": "Kode hanya ditampilkan sekali — catat dan simpan dengan aman; bisa memulihkan data jika kata sandi utama hilang.",
+  "accRecoveryCopy": "Salin",
+  "accRecoveryCopied": "Tersalin",
+  "accRecoveryDone": "Sudah saya catat",
+  "accRecoveryVerify": "Verifikasi catatan",
+  "accRecoveryVerifyTitle": "Verifikasi kode pemulihan",
+  "accRecoveryVerifyHint": "Masukkan ulang 12 kata berurutan; opsional, hanya untuk memastikan catatan benar.",
+  "accRecoveryVerifyOk": "Kode pemulihan terverifikasi",
+  "accRecoveryVerifyFail": "Kode tidak cocok — periksa dan coba lagi",
+  "accRecoveryUse": "Pulihkan dengan kode",
+  "accRecoveryUseHint": "Masukkan 12 kata, lalu atur kata sandi utama baru.",
+  "accRecoveryCodeLabel": "Kode pemulihan (12 kata)",
+  "accRecoveryNewPass": "Kata sandi utama baru (min 8 karakter)",
+  "accRecoveryNewPassConfirm": "Konfirmasi kata sandi utama baru",
+  "accRecoveryPassMismatch": "Dua kata sandi tidak sama",
+  "accRecoveryRestored": "Berhasil dipulihkan — kata sandi utama baru terpasang",
+  "accRecoveryNeedPass": "Masukkan kata sandi utama saat ini untuk membuat kode pemulihan",
+  "accRecoveryUploadWarn": "Kode pemulihan gagal diunggah ke server; coba lagi dari halaman Akun.",
+  "pvDevLevel3": "Memeriksa secara rutin",
+  "pvQEmail2fa": "Email utama memakai 2FA",
+  "pvQPasswordManager": "Memakai pengelola kata sandi",
+  "pvRDevice": "Kebiasaan memeriksa izin kurang",
+  "pvShareHint": "Cuplik layar & bagikan skor privasi Anda",
+  "importBill": "Impor tagihan (Alipay/WeChat CSV)",
+  "language": "Bahasa",
+  "layoutLockedItem": "Wajib",
+  "bellPreview": "Pratinjau",
+  "signOutTitle": "Keluar",
+  "signOutConfirm": "Keluar dulu mengonfirmasi status sinkronisasi dengan server: jika tersinkron, semua data lokal dihapus (salinan server dipertahankan); jika belum, Anda bisa mengunci atau tetap keluar (kehilangan data yang belum tersinkron).",
+  "signOutSyncChecking": "Mengonfirmasi status sinkronisasi dengan server…",
+  "signOutWipeConfirm": "Data Anda tersinkron ke server. Keluar akan menghapus SEMUA data lokal di perangkat ini (salinan server dipertahankan). Untuk memakai perangkat ini lagi, masuk dan sinkronkan. Keluar?",
+  "signOutUnsyncedBody": "Ada data yang belum tersinkron ke server (sinkronisasi gagal atau foto belum selesai diunggah). Keluar sekarang akan kehilangan data itu secara permanen. Anda bisa mengunci dulu dan keluar setelah sinkron selesai.",
+  "signOutNoServerBody": "Server sinkronisasi belum dikonfigurasi; data lokal tanpa salinan awan. Keluar sekarang akan kehilangan SEMUA data secara permanen. Anda bisa mengunci dulu, mengatur sinkronisasi, lalu keluar nanti.",
+  "signOutLockBtn": "Kunci saja (pertahankan data)",
+  "signOutLockedToast": "Terkunci; data dipertahankan. Keluar lagi setelah sinkron berhasil",
+  "signOutExitAnywayBtn": "Tetap keluar (kehilangan data belum sinkron)",
+  "signOutLoseConfirm": "Data yang belum tersinkron akan hilang permanen dan tidak bisa dipulihkan. Tetap keluar?",
+  "gateRecoverWithCode": "Pulihkan dengan kode pemulihan (lupa kata sandi)",
+  "accRecoveryVerifyFailRetryTitle": "Verifikasi gagal",
+  "accRecoveryVerifyFailRetry": "Kode tidak cocok — mungkin salah salin. Tampilkan lagi untuk dicek?",
+  "accRecoveryVerifyReshow": "Tampilkan lagi",
+  "screenshotAllowTitle": "Izinkan tangkapan layar",
+  "screenshotAllowSub": "Default mati: Android memblokir tangkapan layar/perekaman; iOS menampilkan masker saat merekam. Saat aktif, konten bisa ditangkap (brankas tetap memaksa proteksi saat teks aslinya terlihat).",
+  "accSwitchUseRecovery": "Lupa kata sandi? Pulihkan dengan kode",
+  "accSwitchNeedUrlToken": "Jalur pemulihan butuh alamat server dan token akun dulu",
+  "accSwitchRecovered": "Dipulihkan dengan kode; kata sandi utama baru terpasang",
+  "screenCaptureMask": "Perekaman layar terdeteksi — konten disembunyikan sampai perekaman berhenti",
+  "wipeLocalTitle": "Reset pabrik",
+  "wipeLocalDone": "Kembali ke kondisi pemasangan baru",
+  "wipeInProgress": "Membersihkan data lokal, mohon tunggu…",
+  "wipeFailed": "Pembersihan gagal: {e}\nSilakan coba lagi (tidak ada keadaan parsial)",
+  "@wipeFailed": {
+    "placeholders": {
+      "e": {}
+    }
+  },
+  "wipeLocalFailed": "Reset pabrik gagal: {err}",
+  "@wipeLocalFailed": {
+    "placeholders": {
+      "err": {}
+    }
+  },
+  "regPartialTitle": "Akun dibuat, enkripsi belum aktif",
+  "regPartialBody": "Pendaftaran belum lengkap: {err}\n\nAkun Anda sudah dibuat (token tersimpan), tetapi kunci enkripsi belum aktif. Ketuk «Atur kata sandi & aktifkan» di manajemen akun; kode QR migrasi perangkat belum tersedia sampai selesai.",
+  "@regPartialBody": {
+    "placeholders": {
+      "err": {}
+    }
+  },
+  "cfgQrNeedE2ee": "QR migrasi belum tersedia sampai enkripsi aktif — gunakan «Atur kata sandi & aktifkan» dulu",
+  "layoutUseDefault": "Tata letak default",
+  "catTabExamKinds": "Jenis pemeriksaan",
+  "catTabMetricKinds": "Jenis indikator",
+  "kindListAdd": "Tambah jenis",
+  "kindRemoveTitle": "Hapus jenis",
+  "kindDeleteAction": "Hapus",
+  "kindRemoveConfirm": "Jenis yang dihapus tak muncul lagi di dropdown; riwayat tetap menampilkan nilai lama. Hapus?",
+  "kindListHint": "Kamus jenis (tersinkron): jenis yang ditambahkan muncul di dropdown formulir terkait.",
+  "kindIdSubtitle": "id {id} (mengganti nama tidak memengaruhi catatan tersimpan)",
+  "kindNewNameLabel": "Nama baru",
+  "catTabLocations": "Lokasi",
+  "locAddRoom": "Ruangan baru",
+  "locAddSpot": "Tambah saran penyimpanan",
+  "locAddSpotOf": "Tambah saran di bawah «{room}»",
+  "locRemoveRoom": "Hapus ruangan",
+  "locRemoveRoomConfirm": "Menghapus ruangan «{room}» juga menghapus saran penyimpanannya (nilai lokasi barang tersimpan tidak terpengaruh). Hapus?",
+  "locRemoveSpot": "Hapus saran penyimpanan",
+  "locRemoveSpotConfirm": "Hapus saran penyimpanan «{spot}»? (nilai lokasi barang tersimpan tidak terpengaruh)",
+  "locDictHint": "Kamus lokasi (saran dua tingkat): hanya untuk saran formulir; menghapus tidak memengaruhi barang tersimpan.",
+  "appLockedHint": "Terkunci — masukkan kata sandi utama untuk membuka semua data",
+  "appUnlock": "Buka",
+  "newCategoryInline": "Kategori baru",
+  "themeTitle": "Tema",
+  "themeAuto": "Ikuti sistem",
+  "themeClassic": "Gelap klasik",
+  "themeLight": "Terang",
+  "themeInk": "Tinta",
+  "themeCeladon": "Seladon",
+  "bellSwitchTitle": "Bel pengingat",
+  "bellSwitchSubtitle": "Berbunyi saat waktu pengingat; ketuk notifikasi atau buka aplikasi untuk berhenti (aliran audio alarm sistem)",
+  "followSystem": "Ikuti sistem",
+  "notTranslated": "Belum diterjemahkan",
+  "sectionAccounts": "Akun",
+  "accountNew": "Akun baru",
+  "accountEdit": "Sunting akun",
+  "accountName": "Nama akun",
+  "kindSavings": "Tabungan",
+  "kindCredit": "Kartu kredit",
+  "kindVirtualWallet": "Dompet virtual",
+  "accountCurrency": "Mata uang",
+  "accountInstitution": "Institusi (opsional)",
+  "initialBalance": "Saldo awal (CNY, boleh negatif)",
+  "targetBalance": "Saldo target (selisih dicatat sebagai penyesuaian)",
+  "accBalanceInvalid": "Format saldo tidak valid (negatif boleh, maks 2 desimal)",
+  "accountDeleteTitle": "Hapus akun",
+  "accountDeleteConfirm": "Hapus «{name}»?\nTransaksinya tetap ada (kolom akun dikosongkan); baris saldo-awal juga dihapus.",
+  "exportDomainAccounts": "Akun",
+  "exportDomainSchedule": "Agenda",
+  "exportDomainHealth": "Kesehatan",
+  "exportDomainVault": "Brankas",
+  "exportDomainVaultSub": "Kredensial sensitif: diekspor sebagai teks biasa, amankan berkasnya",
+  "exportDomainChecklists": "Daftar tugas",
+  "exportDomainPlaceFavs": "Tempat favorit",
+  "exportDomainNotes": "Catatan cepat",
+  "exportDomainAlbum": "Album",
+  "exportPackModeTitle": "Isi paket",
+  "exportPackModeFull": "Paket lengkap (disarankan)",
+  "exportPackModeFullSub": "Data + berkas foto/lampiran, dengan laporan yang bisa dibaca luring di dalam zip",
+  "exportPackModeDataOnly": "Hanya data",
+  "exportPackModeDataOnlySub": "Hanya baris data, tanpa berkas foto/lampiran (lebih kecil)",
+  "exportVaultConfirmTitle": "Ekspor brankas?",
+  "exportVaultConfirmBody": "Kredensial brankas dalam ekspor berupa teks biasa — siapa pun yang punya berkas bisa membacanya. Sertakan?",
+  "exportXlsxDomainNote": "Excel hanya mendukung domain catatan dan barang; domain lain dilewati",
+  "exportXlsxNoDomain": "Excel hanya untuk catatan dan barang — pilih minimal satu",
+  "exportTimeRange": "Rentang waktu",
+  "exportAllTime": "Semua waktu",
+  "exportCustomRange": "Rentang kustom",
+  "exportRangeLedgerOnly": "Filter waktu hanya berlaku pada transaksi catatan",
+  "exportRangeRequired": "Pilih tanggal mulai dan akhir dulu",
+  "exportFrom": "Dari tanggal",
+  "exportTo": "Sampai tanggal",
+  "exportStepFormat": "2. Format",
+  "exportFormatJson": "Paket data (cadangan penuh zip)",
+  "exportFormatJsonSub": "Data + berkas foto/lampiran dan laporan terbaca; dapat dipulihkan penuh di halaman Impor",
+  "exportFormatCsv": "CSV (catatan portabel)",
+  "exportFormatCsvSub": "Baris pemasukan/pengeluaran; bisa dibaca ulang oleh pengimpor tagihan",
+  "exportCsvLedgerOnly": "CSV hanya mengekspor domain catatan (transfer/penyesuaian sebagai baris non-hitung)",
+  "exportFormatXlsx": "Excel penuh (.xlsx)",
+  "exportFormatXlsxSub": "Satu berkas, banyak lembar: catatan/buku/kategori/akun/barang — terbaca & bisa diimpor ulang",
+  "pvQAutolock": "Kunci otomatis aktif di perangkat",
+  "pvQBackupHabit": "Kebiasaan backup rutin",
+  "pvQPublicWifi": "Berhati-hati dengan operasi sensitif di Wi-Fi publik",
+  "pvQBonus": "Memiliki cadangan data di luar aplikasi (+5)",
+  "pvCompute": "Hitung skor privasi",
+  "pvGradeExcellent": "Sangat baik",
+  "pvGradeGood": "Baik",
+  "pvGradePass": "Lulus",
+  "pvGradeRisk": "Berisiko",
+  "pvCompare": "Sebelumnya {last} → sekarang {now}",
+  "@pvCompare": {
+    "placeholders": {
+      "last": {},
+      "now": {}
+    }
+  },
+  "pvMissing": "Tidak diukur: {dims} (dimensi lain dinormalisasi)",
+  "@pvMissing": {
+    "placeholders": {
+      "dims": {}
+    }
+  },
+  "pvDimBreach": "Kebocoran",
+  "pvDimAuth": "Otorisasi",
+  "pvDimDevice": "Perangkat",
+  "pvDimBehavior": "Perilaku",
+  "pvRBreaches": "Email muncul dalam korpus kebocoran",
+  "pvRHighRisk": "Ada kebocoran platform berisiko tinggi",
+  "pvRAuth": "Terlalu banyak otorisasi aktif",
+  "toastAccountNameRequired": "Nama akun wajib diisi",
+  "setInitialBalance": "Saldo awal",
+  "accountPicker": "Akun",
+  "uncategorizedFunds": "Tanpa kategori",
+  "transferTab": "Transfer",
+  "transferFromAmount": "Jumlah ({symbol}) *",
+  "@transferFromAmount": {
+    "placeholders": {
+      "symbol": {}
+    }
+  },
+  "initialBalanceRow": "Saldo awal",
+  "balanceAdjustRow": "Penyesuaian saldo",
+  "balanceInline": "Saldo {amount}",
+  "@balanceInline": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "transferToLine": "Transfer ke {name}",
+  "rateInvalid": "Kurs tidak valid (harus positif)",
+  "transferRateLabel": "Kurs (1 {from} = {to})",
+  "transferRateHint": "Terisi otomatis dengan kurs hari ini bila tersedia; bisa disesuaikan",
+  "transferReceiveEstimate": "Diterima ≈ {symbol}{amount}",
+  "transferFrom": "Dari akun",
+  "transferTo": "Ke akun",
+  "transferSameAccount": "Akun asal dan tujuan tidak boleh sama",
+  "transferDone": "Paket terenkripsi dibuat: {filename}",
+  "emptyMonth": "Belum ada catatan bulan ini. Ketuk + untuk menambah",
+  "amountInvalid": "Jumlah tidak valid (maks 2 desimal)",
+  "pickCategoryFirst": "Pilih kategori dulu",
+  "amountLabel": "Jumlah (CNY)",
+  "noteOptional": "Catatan (opsional)",
+  "today": "Hari ini",
+  "save": "Simpan",
+  "yearLabel": "{year}",
+  "balance": "Saldo",
+  "ledgerSummaryIncome": "Pemasukan",
+  "ledgerSummaryExpense": "Pengeluaran",
+  "ledgerHeroSub": "{month} · {book} · {count} buku",
+  "ledgerDomainSettings": "Pengaturan catatan",
+  "ledgerBookAll": "Semua",
+  "ledgerDomainBooks": "Buku · akun · kategori",
+  "ledgerDomainBooksSub": "Kelola buku, akun, dan kategori",
+  "itemsSegVault": "Brankas {n}",
+  "@itemsSegVault": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "itemsDomainSettings": "Pengaturan barang",
+  "itemsDomainCats": "Kategori & tempat barang",
+  "itemsDomainCatsSub": "Kelola kategori barang dan kamus tempat",
+  "todayHeroTitle": "Hari ini",
+  "todayHeroSub": "{date} · {n} tugas · {m} tindak lanjut",
+  "@todayHeroSub": {
+    "placeholders": {
+      "date": {},
+      "n": {},
+      "m": {}
+    }
+  },
+  "todayDigestExpense": "Pengeluaran bulan ini: {amount}",
+  "@todayDigestExpense": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "todayTodoSummary": "{n} tugas hari ini ({m} terlambat)",
+  "@todayTodoSummary": {
+    "placeholders": {
+      "n": {
+        "type": "num"
+      },
+      "m": {
+        "type": "num"
+      }
+    }
+  },
+  "todayViewAll": "Lihat semua (Agenda)",
+  "todayDigestRemind": "{n} pengingat barang",
+  "@todayDigestRemind": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "segChecklist": "Daftar",
+  "segForget": "Catatan",
+  "paletteSearchBtn": "Cari",
+  "paletteRecordGroup": "Data",
+  "paletteRecordSub": "catatan",
+  "setGroupAccountData": "Akun & data",
+  "setGroupMe": "Akun",
+  "setGroupMyData": "Data",
+  "accDangerZone": "Zona berbahaya",
+  "autoLockTitle": "Kunci otomatis",
+  "autoLockEnable": "Kunci otomatis",
+  "autoLockOnPause": "Kunci saat keluar aplikasi",
+  "autoLockOnSystemLock": "Kunci saat layar terkunci",
+  "autoLockIdleLabel": "Kunci saat idle (aplikasi di depan tapi lama tak dipakai)",
+  "autoLockIdleNever": "Tidak pernah",
+  "autoLockIdleMinutes": "{n} mnt",
+  "@autoLockIdleMinutes": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "autoLockIdleCustom": "Kustom",
+  "autoLockIdleMinUnit": "mnt",
+  "bioUnlockTitle": "Buka cepat biometrik",
+  "bioUnlockSub": "Pakai sidik jari/wajah alih-alih kata sandi utama (hanya kunci pembuka yang disimpan, bukan kata sandinya)",
+  "bioUnlockNoLockHint": "Tidak ada kunci otomatis aktif (tidak pernah terkunci), pembukaan cepat tidak diperlukan",  "bioUnlockEnableTitle": "Aktifkan buka biometrik",
+  "categoryPickerTitle": "Pilih kategori",
+  "memberPicker": "Anggota",
+  "memberPickerNone": "Tidak ditentukan",
+  "memberNameLabel": "Nama anggota",  "bioUnlockEnableBody": "Untuk mengaktifkan, masukkan kata sandi utama untuk verifikasi — penyimpanan aman hanya menyimpan kunci pembuka (bukan kata sandinya), dipakai untuk buka cepat setelah cek biometrik.",
+  "seedResetTitle": "Bangun ulang data preset",
+  "seedResetSub": "Bangun ulang buku/kategori/anggota preset dalam bahasa saat ini (data sendiri tidak terpengaruh)",
+  "seedResetConfirm": "Preset akan direset ke nama bahasa saat ini (preset yang diganti nama dan data sendiri tetap). Lanjut?",
+  "seedResetDone": "{n} baris preset dibangun ulang",
+  "@seedResetDone": {
+    "placeholders": {
+      "n": {}
+    }
+  },  "bioUnlockAuthReason": "Verifikasi biometrik untuk mengaktifkan buka cepat",
+  "bioUnlockOn": "Buka biometrik aktif",
+  "bioUnlockBtn": "Buka dengan biometrik",
+  "bioUnlockNotAvail": "Biometrik tidak tersedia di perangkat ini",
+  "cancel": "Batal",
+  "confirm": "OK",
+  "done": "Selesai",
+  "next": "Berikutnya",
+  "retry": "Coba lagi",
+  "exportTitle": "Ekspor data",
+  "exportEntry": "Ekspor data",
+  "exportEntrySub": "Cadangan penuh JSON / CSV catatan, sepenuhnya luring",
+  "exportAuditEntry": "Audit ekspor",
+  "exportAuditEntrySub": "Jejak data keluar dari perangkat ini: bisa dilihat dan dihapus",
+  "exportStepRange": "1. Cakupan",
+  "exportDomainLedger": "Catatan",
+  "exportDomainLedgerSub": "Buku, kategori, akun, semua transaksi (termasuk transfer/penyesuaian)",
+  "exportDomainItems": "Barang",
+  "exportDomainItemsSub": "Barang, peristiwa, kategori barang",
+  "itemsSegVaultPlain": "Brankas",
+  "setGroupSafety": "Keamanan",
+  "setGroupLook": "Personalisasi",
+  "setGroupAbout": "Pusat bantuan",
+  "setGroupSecurity": "Keamanan & Perilaku",
+  "setGroupSmart": "Pintar",
+  "setGroupSub": "Langganan",
+  "setFabPos": "Posisi tombol tambah",
+  "setFabLeft": "Kiri bawah",
+  "setFabLeftHint": "Pindahkan tombol «Tambah» ke kiri bawah (untuk kidal)",
+  "privacySectionName": "Privasi",
+  "healthDomainCats": "Jenis kesehatan",
+  "itemStatusInPlace": "Tersedia",
+  "itemStatusField": "Status",
+  "itemStatusLentOut": "Dipinjamkan",
+  "itemStatusTransferred": "Dialihkan",
+  "itemStatusConfiscated": "Disita",
+  "itemStatusLost": "Hilang",
+  "itemStatusDiscarded": "Dibuang",
+  "itemStatusConsumed": "Terpakai",
+  "itemStatusSold": "Terjual",
+  "itemEventLend": "Pinjamkan",
+  "itemEventReturn": "Kembalikan",
+  "itemEventTransfer": "Alihkan",
+  "itemEventConfiscate": "Penyitaan",
+  "itemEventLose": "Kehilangan",
+  "itemEventDiscard": "Pembuangan",
+  "itemEventConsume": "Pemakaian",
+  "itemEventSell": "Penjualan",
+  "itemEventNote": "Catatan",
+  "reminderWarranty": "Garansi",
+  "reminderValid": "Masa berlaku",
+  "reminderReturnDue": "Jatuh tempo pengembalian",
+  "reminderTrial": "Akhir masa uji",
+  "reminderPremium": "Perpanjangan otomatis",
+  "reminderGrace": "Kedaluwarsa — konfirmasi pembayaran",
+  "reminderClaim": "Batas klaim asuransi",
+  "warrantyFilterLabel": "Garansi",
+  "warrantyAll": "Semua barang",
+  "warrantyIn": "Dalam garansi",
+  "warrantyExpiring": "Segera berakhir",
+  "warrantyExpired": "Garansi habis",
+  "warrantyLeft": "Sisa {n} hari",
+  "warrantyExpiredAgo": "Berakhir {n} hari lalu",
+  "subTitle": "Langganan",
+  "subMonthlyTotal": "Total bulanan",
+  "subYearlyTotal": "Total tahunan",
+  "subCycleMonthly": "Bulanan",
+  "subCycleQuarterly": "Kuartalan",
+  "subCycleYearly": "Tahunan",
+  "subLastCharge": "Terakhir {date}",
+  "subNextExpected": "Berikutnya ~{date}",
+  "subChargeCount": "{n} tagihan",
+  "subEmpty": "Belum ada tagihan berulang terdeteksi",
+  "subEmptyHint": "Terdeteksi bila catatan + jumlah sama muncul minimal 2 kali dengan interval stabil. Tulis merchant di catatan (mis. 'langganan video') agar lebih akurat.",
+  "subToItem": "Buat sebagai barang",
+  "subIgnore": "Abaikan",
+  "subCreated": "Barang langganan dibuat (pengingat perpanjangan aktif)",
+  "subEntryTooltip": "Langganan",
+  "kindPhysical": "Fisik",
+  "kindVirtual": "Virtual",
+  "itemsTitle": "Barang",
+  "filterAll": "Semua",
+  "showTerminal": "Tampilkan teralihkan (dialihkan/dibuang dll.)",
+  "hideTerminal": "Sembunyikan teralihkan",
+  "itemsEmpty": "Belum ada barang. Ketuk + untuk menambah",
+  "filterCategory": "Kategori",
+  "filterAllCategories": "Semua kategori",
+  "filterStatus": "Status",
+  "filterAllStatuses": "Semua status",
+  "menuReturn": "Kembalikan",
+  "menuGiveAway": "Hadiahkan",
+  "menuReportLost": "Laporkan hilang",
+  "menuDiscard": "Buang",
+  "menuRestore": "Pulihkan ke daftar",
+  "menuAddNote": "Tambah catatan",
+  "menuHistory": "Riwayat peristiwa",
+  "restoreConfirm": "«{name}» saat ini {status}. Pulihkan ke daftar utama? Riwayat asli dipertahankan dan catatan pemulihan otomatis ditambahkan.",
+  "restoreDone": "Dipulihkan",
+  "daysOverdue": "Terlambat {n} hari",
+  "dueToday": "Jatuh tempo hari ini",
+  "daysLeft": "Sisa {n} hari",
+  "itemNew": "Barang baru",
+  "itemEdit": "Sunting barang",
+  "kindHint": "Buat jenis baru dulu di Kelola → Kategori Barang",
+  "fieldName": "Nama",
+  "fieldCategory": "Kategori",
+  "fieldQuantity": "Jumlah",
+  "fieldPrice": "Harga (CNY)",
+  "fieldReturnDays": "Uji coba (hari)",
+  "fieldAcquiredDate": "Tanggal perolehan",
+  "fieldLocationRoom": "Lokasi · Di mana",
+  "fieldLocationSpot": "Lokasi · Detail",
+  "suggestionsHint": "Ketuk untuk isi · tekan lama untuk hapus",
+  "noMatchHint": "Tidak ada preset yang cocok. Tulis bebas (diingat saat disimpan)",
+  "removeRoomConfirm": "Hapus saran «{name}»?",
+  "removeRoomImpact": "Saran «detail» terkait juga dihapus. Hanya memengaruhi saran, bukan barang tersimpan.",
+  "removeSpotConfirm": "Hapus saran «{name}»?",
+  "removeSpotImpact": "Hanya memengaruhi saran di bawah «{room}», bukan barang tersimpan.",
+  "pickRoomFirst": "Pilih «Di mana» di kiri dulu; «Detail» mengikutinya",
+  "fieldWarranty": "Garansi hingga",
+  "photoSectionTitle": "Foto",
+  "photoAdd": "Tambah",
+  "photoMissing": "Foto tidak di perangkat ini",
+  "photoMissingHint": "Foto tersinkron terenkripsi ujung-ke-ujung; yang ini belum tiba — sinkronkan di perangkat penambahnya lalu coba lagi",
+  "photoPreviewTitle": "Foto",
+  "photoDelete": "Hapus foto",
+  "photoDeleteTitle": "Hapus foto",
+  "photoDeleteConfirm": "Hapus foto ini? Thumbnail entri ikut hilang.",
+  "photoFileMissing": "Foto tidak di perangkat dan tidak ditemukan di kanal awan terenkripsi (penarikan sudah dicoba; sinkronkan perangkat penambahnya lalu coba lagi)",
+  "fieldIssuer": "Penerbit",
+  "fieldValidUntil": "Berlaku hingga",
+  "unlimited": "Tanpa batas",
+  "unlimitedLabel": "Tanpa kedaluwarsa (jangka panjang)",
+  "unset": "Belum diatur",
+  "fieldWebsite": "Situs",
+  "websiteHint": "mis. www.iqiyi.com",
+  "fieldAccountRef": "Akun terkait",
+  "accountRefHint": "Nama pengguna/telepon/email (jangan simpan kata sandi; pakai pengelola kata sandi)",
+  "fieldBalance": "Nominal/saldo (CNY)",
+  "autoRenew": "Perpanjangan otomatis",
+  "toastNameRequired": "Nama wajib diisi",
+  "toastCategoryRequired": "Pilih kategori",
+  "toastPriceInvalid": "Harga tidak valid (maks 2 desimal)",
+  "toastBalanceInvalid": "Saldo tidak valid",
+  "btnUpdate": "Perbarui",
+  "deleteItem": "Hapus",
+  "deleteItemTitle": "Hapus barang",
+  "deleteItemConfirm": "Hapus «{name}»?\nHilang dari daftar (riwayat peristiwa tetap di basis data).",
+  "recordEventTitle": "{name} · Catat Peristiwa",
+  "eventTypeLabel": "Jenis peristiwa",
+  "eventOther": "Lainnya (kustom)",
+  "cfgQrHint": "Pindai kode (atau ketik kode pemasangan 8 digit di bawah), lalu masukkan kata sandi utama di perangkat baru. Kode sekali pakai dan berlaku 10 menit.",
+  "cfgQrInvalid": "Bukan kode konfigurasi yang valid",
+  "cfgQrExpiry": "Berlaku hingga {t} (sekali pakai; buat ulang setelah lewat)",
+  "@cfgQrExpiry": {
+    "placeholders": {
+      "t": {}
+    }
+  },
+  "cfgQrLegacyHint": "Kode konfigurasi lama (berisi kredensial) telah diimpor — lebih baik pakai kode pemasangan baru untuk migrasi (perangkat tetap teridentifikasi terpisah).",
+  "cfgQrImported": "Terisi — periksa lalu ketuk Simpan",
+  "cfgQrScanHint": "Arahkan ke QR konfigurasi yang tampil di perangkat lain",
+  "scanCameraFailed": "Inisialisasi kamera gagal: {detail}",
+  "@scanCameraFailed": {
+    "placeholders": {
+      "detail": {}
+    }
+  },
+  "syncSaved": "Tersimpan",
+  "syncUnsaved": "Belum tersimpan",
+  "syncNow": "Sinkronkan sekarang",
+  "syncNever": "Belum pernah tersinkron",
+  "syncSyncing": "Menyinkronkan…",
+  "syncNotConfigured": "Server belum dikonfigurasi",
+  "syncOk": "OK: dorong {pushed} / tarik {pulled}",
+  "syncFailed": "Gagal: {error}",
+  "importTitle": "Impor tagihan",
+  "csvFileLabel": "Tagihan CSV",
+  "pickCsv": "Pilih berkas tagihan CSV",
+  "repick": "Pilih ulang berkas",
+  "importHint": "Mendukung CSV dari Alipay / WeChat / Qianji / SuiShouJi / JD Finance (GBK & UTF-8).\nRefund, tertunda, transfer, dan baris dikecualikan otomatis dilewati; impor ulang berkas yang sama melaporkan 0 baru.",
+  "importUnrecognized": "Format tagihan tidak dikenali: header sumber yang didukung tidak ditemukan.\nYang didukung: Alipay / WeChat / Qianji / SuiShouJi / JD Finance.\nPastikan Anda mengekspor CSV asli (bukan disimpan ulang lewat Excel).",
+  "readFileFailed": "Gagal membaca berkas: {e}",
+  "noBook": "Belum ada buku. Buat dulu di halaman Kelola",
+  "missingCategory": "{n} baris tanpa kategori (pemetaan default meleset). Pilih satu per satu atau pakai kategori lain.",
+  "confirmImport": "Impor",
+  "importDone": "Selesai: ditambah {added}, duplikat dilewati {dup}, tak valid dilewati {invalid}",
+  "summarySource": "Sumber: {src}",
+  "summaryImportable": "{n} bisa diimpor",
+  "summaryDup": "{n} duplikat",
+  "summaryNoMap": "{n} perlu kategori",
+  "summarySkipped": "{n} otomatis dilewati (refund/tertunda/dikecualikan dll.)",
+  "noCategoryLabel": "Tanpa kategori",
+  "skipPrefix": "Lewati: {reason}",
+  "dupRow": "Duplikat (catatan dengan sidik jari sama sudah ada)",
+  "suspectedDup": "Duplikat terindikasi: waktu & jumlah sama dengan catatan yang ada (catatan beda) — batalkan impor bila itu sama",
+  "txnDetailTitle": "Detail transaksi",
+  "detailKind": "Jenis",
+  "detailCategory": "Kategori",
+  "detailAmount": "Jumlah",
+  "detailAccount": "Akun",
+  "detailBalanceAfter": "Saldo setelahnya",
+  "detailTransferTo": "Ke akun",
+  "detailReceived": "Diterima",
+  "detailRate": "Kurs",
+  "rateOneTo": "1 {from} = {rate} {to}",
+  "detailCurrency": "Mata uang",
+  "detailNote": "Catatan",
+  "detailTags": "Tag",
+  "detailOccurredAt": "Waktu kejadian",
+  "detailCreatedAt": "Waktu dicatat",
+  "detailUuid": "ID",
+  "noNote": "Tanpa catatan",
+  "kindTransferRow": "Transfer",
+  "detailDelete": "Hapus transaksi ini",
+  "currentBalanceLabel": "Saldo saat ini",
+  "accountTxns": "Transaksi",
+  "accountTxnsEmpty": "Belum ada transaksi",
+  "fromAccountLine": "Dari {name}",
+  "trashTitle": "Tong sampah",
+  "trashScopeLedger": "Tong sampah catatan",
+  "trashScopeItems": "Tong sampah barang",
+  "trashScopeHealth": "Tong sampah kesehatan",
+  "trashScopeToday": "Tong sampah agenda",
+  "trashEmpty": "Tong sampah kosong",
+  "addFirstTxn": "Catat entri pertama",
+  "trashCount": "{n} catatan terhapus",
+  "trashSub": "Catatan terhapus tersimpan di sini dan bisa dipulihkan kapan saja",
+  "restore": "Pulihkan",
+  "movedToTrash": "Dipindahkan ke tong sampah",
+  "selectionCount": "{n} dipilih",
+  "@selectionCount": {
+    "placeholders": {
+      "n": {
+        "type": "num"
+      }
+    }
+  },
+  "selectionAll": "Pilih semua",
+  "deletedAtLine": "Dihapus {time}",
+  "trashTabDeleted": "Terhapus",
+  "trashTabConflicts": "Riwayat konflik",
+  "conflictEmpty": "Belum ada snapshot konflik",
+  "conflictSub": "Versi yang ditimpa konflik sinkronisasi disimpan 30 hari dan bisa dipulihkan",
+  "conflictLine": "Versi {loser} · ditimpa {winner}",
+  "healthEmpty": "Belum ada catatan kunjungan",
+  "healthAdd": "Tambah kunjungan",
+  "healthEdit": "Sunting kunjungan",
+  "healthDatePick": "Tanggal kunjungan {date}",
+  "@healthDatePick": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "healthOrg": "Fasilitas",
+  "healthDepartment": "Departemen",
+  "healthDoctor": "Dokter",
+  "healthChiefComplaint": "Keluhan utama",
+  "healthDiagnosis": "Diagnosis (sesuai dokter, diinput manual)",
+  "healthTreatment": "Penanganan & resep",
+  "healthFollowupPick": "Tanggal kontrol (opsional)",
+  "healthFollowupOn": "Kontrol {date}",
+  "@healthFollowupOn": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "healthFollowupClear": "Hapus tanggal kontrol",
+  "healthNote": "Catatan",
+  "healthVisitFallback": "Kunjungan",
+  "healthFollowupGen": "Buat jadwal kontrol",
+  "healthFollowupDone": "Jadwal kontrol dibuat",
+  "healthFollowupSchTitle": "Kontrol: {where}",
+  "@healthFollowupSchTitle": {
+    "placeholders": {
+      "where": {}
+    }
+  },
+  "healthYearLabel": "{y}",
+  "@healthYearLabel": {
+    "placeholders": {
+      "y": {}
+    }
+  },
+  "healthConsentTitle": "Aktifkan rekam medis",
+  "healthConsentAgree": "Setuju & aktifkan",
+  "healthConsentLater": "Jangan sekarang",
+  "healthConsentP1": "Yang disimpan: catatan kunjungan, rencana obat, dan indikator kesehatan, semua diinput manual oleh Anda.",
+  "healthConsentP2": "Tempat penyimpanan: hanya di perangkat ini (terenkripsi lokal); sinkronisasi awan data kesehatan selalu wajib enkripsi ujung-ke-ujung.",
+  "healthConsentP3": "Masa simpan: sepenuhnya kendali Anda — hapus catatan satu per satu atau bersihkan semua data kesehatan kapan pun.",
+  "healthConsentP4": "Abscondix tidak memberi saran, diagnosis, atau perawatan medis — fitur ini hanya untuk pencatatan dan pengingat.",
+  "healthTabVisits": "Kunjungan",
+  "healthTabMetrics": "Indikator",
+  "metricEmpty": "Belum ada indikator — tambahkan untuk menyaring per jenis",
+  "metricAdd": "Tambah indikator",
+  "metricTrendTitle": "Ringkasan tren",
+  "metricEdit": "Sunting indikator",
+  "metricDatePick": "Diukur {date}",
+  "@metricDatePick": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "metricTypeLabel": "Jenis indikator",
+  "metricTypeBp": "Tekanan darah",
+  "metricTypeGlucose": "Gula darah",
+  "metricTypeWeight": "Berat badan",
+  "metricTypeHeight": "Tinggi badan",
+  "metricTypeHr": "Denyut jantung",
+  "metricTypeTemp": "Suhu",
+  "metricUnitBp": "mmHg",
+  "metricUnitGlucose": "mmol/L",
+  "metricUnitWeight": "kg",
+  "metricUnitHeight": "cm",
+  "syncWarnGatedStalePush": "Rute baru (agenda/brankas/kesehatan) gagal didorong — pulih otomatis setelah server ditingkatkan, tanpa tindakan",
+  "syncWarnGatedStalePull": "Rute baru (agenda/brankas/kesehatan) gagal ditarik — pulih otomatis setelah server ditingkatkan, tanpa tindakan",
+  "syncWarnPhotoBlobFailed": "Kanal foto gagal: {detail}",
+  "@syncWarnPhotoBlobFailed": {
+    "placeholders": {
+      "detail": {}
+    }
+  },
+  "syncWarnPhotoBlobDropped": "Kanal foto membuang {n} blob yang gagal verifikasi hash",
+  "@syncWarnPhotoBlobDropped": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "healthTabMeds": "Obat",
+  "medEmpty": "Belum ada rencana obat",
+  "medAdd": "Tambah obat",
+  "medEdit": "Sunting obat",
+  "medName": "Nama obat",
+  "medDosage": "Dosis (mis. 1 tablet 250mg)",
+  "medTimes": "Waktu harian",
+  "medAddTime": "Tambah waktu",
+  "medStartPick": "Mulai {date}",
+  "@medStartPick": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "medEndPick": "Tanggal akhir (kosong = berlanjut)",
+  "medEndsOn": "hingga {date}",
+  "@medEndsOn": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "medEndClear": "Hapus tanggal akhir",
+  "medOngoing": "Berlanjut",
+  "medRemind": "Ingatkan saat waktunya",
+  "medRemindOn": "Pengingat aktif",
+  "healthTabExams": "Pemeriksaan",
+  "examEmpty": "Belum ada catatan pemeriksaan",
+  "examAdd": "Tambah pemeriksaan",
+  "examEdit": "Sunting pemeriksaan",
+  "examDatePick": "Tanggal pemeriksaan {date}",
+  "@examDatePick": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "examKind": "Jenis pemeriksaan",
+  "examKindExam": "Checkup",
+  "examKindBlood": "Tes darah",
+  "examKindImaging": "Pencitraan",
+  "examKindOther": "Lainnya",
+  "examOrg": "Fasilitas",
+  "examItems": "Item & hasil (satu per baris, mis: darah lengkap normal)",
+  "examConclusion": "Kesimpulan",
+  "examPhotoN": "{n} foto",
+  "@examPhotoN": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "exportRowsN": "{n} baris",
+  "photoImageFilter": "Gambar",
+  "photoSourceTakeCamera": "Ambil foto",
+  "photoSourceFromGallery": "Pilih dari galeri",
+  "photoSourceTitle": "Tambah foto",
+  "kitTitle": "Paket darurat",
+  "kitIntro": "Paketkan data penting terlebih dahulu untuk kontak tepercaya, bila suatu kecelakaan membuat Anda tak bisa mengakses akun. Permintaan memicu masa tunggu; Anda bisa memveto kapan saja, dan pemakaian normal otomatis menunda penyerahan. Paket terenkripsi ujung-ke-ujung — server tidak bisa membacanya.",
+  "kitWaitDays": "Masa tunggu",
+  "kitWaitDaysCustom": "Hari kustom",
+  "kitWaitDaysInvalid": "Masa tunggu kustom harus {min}-{max} hari",
+  "@kitWaitDaysInvalid": {
+    "placeholders": {
+      "min": {},
+      "max": {}
+    }
+  },
+  "kitMaterialBody": "Materi pengambilan Paket Darurat Abscondix\nTautan: {url}\nKode: {code}\nBuka tautan dan masukkan kodenya (setelah masa tunggu).",
+  "@kitMaterialBody": {
+    "placeholders": {
+      "url": {},
+      "code": {}
+    }
+  },
+  "kitWaitDaysHint": "Kontak harus menunggu N hari setelah meminta; setiap kali Anda membuka aplikasi menundanya.",
+  "kitDaysUnit": "hari",
+  "kitDomains": "Cakupan paket",
+  "kitVaultPick": "Entri brankas (default tidak; kontak akan memegang kredensial itu sebagai teks biasa secara permanen)",
+  "kitVaultEmpty": "Belum ada entri brankas",
+  "kitNote": "Pesan",
+  "kitNoteHint": "Catatan untuk kontak Anda (opsional)",
+  "kitContacts": "Kontak (1-3, masing-masing dengan tingkatnya)",
+  "kitAddContact": "Tambah kontak",
+  "kitClaimCode": "Kode pengambilan",
+  "kitRegenerate": "Buat ulang",
+  "kitSave": "Paketkan & simpan",
+  "kitSavedTitle": "Terpaket — serahkan materi pengambilan sekarang",
+  "kitClaimMaterialHint": "Serahkan materi (tautan + kode) secara带外 ke kontak; cukup buka tautan dan masukkan kode (setelah masa tunggu). Kode bisa dibuat ulang saat menyunting kontak — simpan materi terbaru dengan aman.",
+  "kitSlotLabel": "Slot",
+  "kitMaterialCopied": "Terserahikan, tutup",
+  "kitErrNoContact": "Tambahkan minimal satu kontak",
+  "kitErrNoContent": "Pilih minimal satu cakupan atau entri brankas",
+  "kitStatusTitle": "Status paket",
+  "kitBlobSize": "Ukuran paket",
+  "kitUpdatedAt": "Diperbarui",
+  "kitRequests": "Permintaan akses",
+  "kitNoRequests": "Tidak ada permintaan berjalan",
+  "kitRequestedAt": "Diminta",
+  "kitReadyAt": "Dirilis",
+  "kitVeto": "Veto",
+  "kitVetoDone": "Permintaan diveto",
+  "kitVetoFail": "Veto gagal, coba lagi",
+  "kitClaimMaterialTitle": "Materi pengambilan",
+  "kitMaterialsLocked": "Brankas terkunci — materi tidak tersedia",
+  "kitLoadFail": "Gagal memuat data paket darurat (jaringan/server tak tersedia)",
+  "kitRepack": "Paketkan ulang",
+  "kitDelete": "Hapus paket",
+  "kitConfirmDelete": "Kontak tak lagi bisa mengambil (konten yang sudah diklaim tak bisa ditarik). Hapus?",
+  "kitDeleted": "Paket dihapus",
+  "kitDeleteFail": "Penghapusan gagal, coba lagi",
+  "kitShareButton": "Bagikan / simpan gambar",
+  "kitCopyButton": "Salin teks",
+  "kitCopiedDone": "Materi tersalin",
+  "kitShareUnsupported": "Berbagi sistem tak tersedia di sini — pakai Salin teks",
+  "kitContentTitle": "Isi paket",
+  "kitRowsUnit": "baris",
+  "kitVaultPickShort": "Brankas",
+  "kitFilesSection": "Berkas paket (dipakai bersama semua paket)",
+  "kitFilesEmpty": "Lampirkan berkas apa pun seperti wasiat atau kontrak — tersimpan terenkripsi; penerima mendapat aslinya di files/ setelah membuka paket",
+  "kitFilesAdd": "Tambah berkas",
+  "kitContentHint": "Statistik pustaka Anda secara langsung; repack otomatis menjaga paket tetap sinkron (ganti nama/tambah/hapus/foto semuanya memicu).",
+  "kitAddNew": "Paket darurat baru",
+  "visitEmptyLight": "Belum ada kunjungan (catatan pemeriksaan di bawah)",
+  "kitEmptyHint": "Belum ada paket darurat — ketuk + di kanan bawah untuk membuat pertama",
+  "kitLimitHint": "Batas jumlah paket darurat tercapai",
+  "kitContactsUnit": "kontak",
+  "kitPendingN": "{n} permintaan berjalan (paling awal {date})",
+  "@kitPendingN": {
+    "placeholders": {
+      "n": {},
+      "date": {}
+    }
+  },
+  "kitConfigure": "Atur paket darurat",
+  "kitEdit": "Sunting",
+  "kitRepacked": "Terpaketkan ulang",
+  "kitUnlockToView": "Buka untuk lihat",
+  "kitUnlockPassphraseLabel": "Kata sandi utama",
+  "kitUnlocked": "Terbuka",
+  "kitUnlockFail": "Kata sandi salah atau buka gagal",
+  "kitClaimedOn": "diklaim pada",
+  "kitVetoedOn": "diveto pada",
+  "receiptScanTooltip": "Pindai struk untuk catat transaksi",
+  "receiptScanBtn": "Pindai struk",
+  "regNickLabel": "Nama panggilan",
+  "regAvatarLabel": "Avatar",
+  "loadFailed": "Gagal memuat: {e}",
+  "expectedReturnOn": "Kembalikan {date}",
+  "cfgShowQr": "QR migrasi perangkat",
+  "cfgQrNeedSaved": "Isi URL server & token dulu",
+  "metricUnitHr": "bpm",
+  "metricUnitTemp": "°C",
+  "metricValueLabel": "Nilai",
+  "metricValueRequired": "Nilai wajib diisi",
+  "metricValueHint": "mis. 120/80 atau 65.5",
+  "metricAll": "Semua",
+  "metricLatest": "Terbaru",
+  "metricEarliest": "Terlama",
+  "metricCount": "Jumlah",
+  "metricCountN": "{n} entri",
+  "@metricCountN": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "syncWarnBadCipherSkip": "{n} baris dilewati karena dienkripsi kunci lama (data sebelum pergantian kunci di server; tak terbaca kunci perangkat ini, diabaikan)",
+  "@syncWarnBadCipherSkip": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "accProfileEntry": "Nama panggilan & avatar",
+  "accProfileRefreshServer": "Muat ulang profil dari server",
+  "accProfileRefreshConfirm": "Hanya menghapus cache profil lokal dan menarik ulang nama/avatar dari server. Data lain tidak tersentuh. Lanjut?",
+  "accProfileRefreshDone": "Profil dimuat ulang dari server",
+  "accProfileRefreshMissing": "Belum ada profil di server; simpan dulu di perangkat lain",
+  "accProfileSaved": "Profil diperbarui",
+  "accProfileNeedName": "Nama panggilan wajib diisi",
+  "layoutEditEntry": "Sunting tata letak",
+  "avatarNotImage": "Bukan gambar yang valid, pilih ulang",
+  "storageUsageTitle": "Penyimpanan (perangkat / cloud)",
+  "storageLabelRecords": "Catatan terenkripsi",
+  "storageLabelFiles": "Berkas",
+  "storageLabelBackup": "Cadangan",
+  "storageLabelSpace": "Terpakai",
+  "storagePieTitle": "Rincian penyimpanan cloud",
+  "storageCountHint": "Hitungan termasuk tong sampah; total cloud se-level akun (semua perangkat)",
+  "noteTitle": "Catatan cepat",
+  "noteFieldTitle": "Judul (opsional)",
+  "noteFieldContent": "Isi",
+  "noteEmpty": "Belum ada catatan — ketuk + di kanan bawah",
+  "dataAddMedia": "Foto / video / audio / berkas",
+  "dataAddVault": "Kata sandi / dokumen / kartu bank…",
+  "dataAddPlace": "Tempat",
+  "dataCatPhoto": "Foto",
+  "dataCatVideo": "Video",
+  "dataCatAudio": "Audio",
+  "dataCatFile": "Berkas",
+  "dataCatPlace": "Tempat",
+  "dataCatAdd": "Tambah",
+  "dataCatOrderEdit": "Urutan kategori pustaka",
+  "vaultBoxEmpty": "Penyimpanan brankas kosong — pilih entri dari tab untuk memindahkannya ke sini",
+  "vaultBoxMoveOut": "Keluarkan dari brankas",
+  "vaultBoxPickTitle": "Pilih entri untuk dipindahkan ke brankas",
+  "dataEmptyTitle": "Pustaka Anda masih kosong",
+  "dataEmptyHint": "Foto, kata sandi, dokumen, kartu, tempat, catatan… simpan di sini; pindahkan ke brankas untuk perlindungan ekstra.",
+  "singleTabTitle": "Sudah terbuka di tab lain",
+  "singleTabBody": "Demi keamanan data, hanya satu tab per peramban. Kembali ke tab yang terbuka; setelah menutupnya, muat ulang halaman ini.",
+  "storageTotalUsed": "Total terpakai",
+  "storageUnlimited": "tak terbatas",
+  "storageCloudUnavailable": "Pemakaian cloud perlu akun masuk (server lama tidak didukung)",
+  "receiptScanEmpty": "Teks struk tidak dikenali",
+  "receiptScanNoAmount": "Jumlah tidak dikenali, isi manual",
+  "bellStyleTitle": "Gaya bel",
+  "bellStyleMarimba": "Marimba (default)",
+  "bellStyleAlarm": "Alarm crescendo",
+  "bellStyleAscending": "Naik ceria",
+  "bellStyleBouncy": "Staccato riang",
+  "bellStyleDuet": "Duet marimba",
+  "bellStyleLullaby": "Kalimba lembut",
+  "ocrTurnToText": "Jadikan teks",
+  "ocrResultTitle": "Teks terkenali",
+  "ocrWriteIn": "Tulis ke catatan",
+  "ocrCopy": "Salin",
+  "ocrEmpty": "Tidak ada teks terkenali",
+  "ocrFailed": "Pengenalan gagal; coba lagi atau ketik manual",
+  "ocrNotSupported": "Pengenalan teks tidak didukung di perangkat ini",
+  "ocrFbLink": "Tidak akurat? Bantu kami memperbaiki",
+  "ocrFbDialogTitle": "Bantu perbaiki pengenalan",
+  "ocrFbDialogBody": "Email umpan balik dibaca oleh tim dukungan kami; foto struk terlampir hanya digunakan untuk memperbaiki algoritma pengenalan. Anda dapat meninjau atau menghapus lampiran di aplikasi email sebelum mengirim. Konten hasil pengenalan tidak pernah diunggah otomatis — hanya email yang Anda kirim sendiri yang keluar dari perangkat.",
+  "ocrFbGo": "Lanjut",
+  "ocrFbMailSubject": "[OCR] Umpan balik kualitas pengenalan",
+  "ocrFbMailBody": "Jelaskan masalah pengenalan (jenis dokumen, apa yang salah):\n\n\nLampirkan foto dokumen asli (tambahkan di aplikasi email Anda) — hanya untuk memperbaiki algoritma pengenalan.\n\n—\nVersi aplikasi: {version}\nPlatform: {platform}",
+  "groupSectionTitle": "Berbagi keluarga",
+  "groupPageTitle": "Berbagi keluarga",
+  "groupEmpty": "Belum ada grup keluarga",
+  "groupCreate": "Buat grup keluarga",
+  "groupCreateHint": "Nama grup (mis. Rumah kami)",
+  "groupJoin": "Gabung grup keluarga",
+  "groupJoinHint": "Masukkan kode undangan",
+  "groupRoleReadwrite": "Baca & tulis",
+  "groupRoleReadonly": "Hanya baca",
+  "groupMembersTitle": "Anggota",
+  "groupInvite": "Undang anggota",
+  "groupInviteTitle": "Undang anggota",
+  "groupInviteHint": "Kirim kode atau QR ini ke keluarga. Sekali pakai, berlaku 7 hari.",
+  "groupInviteRoleLabel": "Izin anggota baru",
+  "groupCopyCode": "Salin kode",
+  "groupCopied": "Tersalin",
+  "groupCreated": "Grup keluarga dibuat",
+  "groupJoined": "Berhasil bergabung",
+  "groupLeave": "Keluar grup",
+  "groupLeaveConfirm": "Anda tak lagi melihat data bersama grup ini.",
+  "groupDissolve": "Bubarkan grup",
+  "groupDissolveConfirm": "Semua anggota kehilangan akses data bersama, permanen.",
+  "groupRemoveMember": "Keluarkan anggota",
+  "groupRemoveConfirm": "Anggota tak lagi melihat data bersama.",
+  "groupMakeReadwrite": "Jadikan baca & tulis",
+  "groupMakeReadonly": "Jadikan hanya baca",
+  "groupMeSuffix": " (saya)",
+  "groupOwnerBadge": "Pembuat",
+  "bookShare": "Bagikan ke grup keluarga",
+  "bookSharedTooltip": "Sedang dibagikan keluarga",
+  "ledgerPickBook": "Pilih buku",
+  "ledgerMyBooks": "Buku saya",
+  "ledgerFamilyBooks": "Buku keluarga",
+  "groupInvitesManage": "Kelola undangan",
+  "groupInviteRevoke": "Cabut",
+  "groupInviteRevokeConfirm": "Kode undangan langsung tidak valid.",
+  "groupInviteNone": "Tidak ada undangan aktif",
+  "groupInviteUsed": "Terpakai {used}/{max}",
+  "@groupInviteUsed": {
+    "placeholders": {
+      "used": {},
+      "max": {}
+    }
+  },
+  "groupRotating": "Memutar kunci bersama…",
+  "groupRotatedDone": "Kunci bersama diputar",
+  "groupRotateFailed": "Rotasi kunci gagal: {error}",
+  "@groupRotateFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "groupShareScope": "Cakupan berbagi",
+  "shareTreeEmpty": "Belum ada konten",
+  "shareRowInheritedTooltip": "Ditutupi cakupan induk (domain/kategori) — batalkan induknya dulu untuk mengatur entri ini",
+  "shareTreeRecentLimit": "Hanya menampilkan 50 entri terbaru",
+  "groupJoinOpenTitle": "Izinkan anggota baru bergabung",
+  "groupJoinOpenSub": "Saat mati, semua kode undangan ditangguhkan; anggota yang sudah masuk tidak terpengaruh",
+  "inviteStatusActive": "Aktif",
+  "inviteStatusUsed": "Terpakai habis",
+  "inviteStatusExpired": "Kedaluwarsa",
+  "inviteStatusRevoked": "Dicabut",
+  "groupRoleReadwriteSub": "Bisa mencatat, menyunting, dan berbagi kontennya sendiri",
+  "groupRoleReadonlySub": "Hanya melihat konten bersama",
+  "groupScanJoin": "Pindai untuk gabung",
+  "accSwitchTokenHint": "Token akun: ditampilkan sekali saat pendaftaran, dapat disalin lewat «Pengaturan kode pemasangan» di perangkat lama, atau dibawa lewat QR migrasinya",
+  "accSwitchPassHint": "Kata sandi utama akun tersebut",
+  "accSwitchDone": "Akun diganti dan enkripsi dipulihkan",
+  "accDelete": "Hapus akun",
+  "accDeletePassHint": "Masukkan kata sandi utama akun saat ini untuk verifikasi",
+  "accDeleteWrongPass": "Kata sandi utama salah",
+  "accDeleteWarning": "PERINGATAN: ① SEMUA data akun di server (sinkron/foto/cadangan/grup) dihapus permanen; ② hak yang dibeli (paket, masa) di-nol-kan tanpa pemulihan; ③ data & konfigurasi lokal juga dibersihkan. Hapus?",
+  "accDeleteNoConfig": "Tidak ada akun terkonfigurasi di perangkat ini",
+  "accDeleteDone": "Akun dihapus; perangkat kembali ke kondisi awal",
+  "accLock": "Kunci",
+  "accSignOutDone": "Anda keluar: data lokal perangkat ini telah dibersihkan",
+  "wipeLocalConfirmNew": "Membersihkan SEMUA data dan konfigurasi lokal, kembali ke kondisi pemasangan baru. Data server tidak tersentuh. Lanjut?",
+  "gateSwitchRecover": "Pulihkan dengan token akun (ganti akun)",
+  "gateSwitchRecoverHint": "Punya token akun & kata sandi utama? Pulihkan perangkat ini langsung dari server — tanpa reset.",
+  "gateNoRecoveryHint": "Tidak ada kunci yang bisa dipulihkan di perangkat ini (amplop lokal dan konfigurasi server keduanya hilang); kata sandi tidak bisa membuka.",
+  "gateResetTitle": "Reset perangkat",
+  "gateResetBody": "Membersihkan semua data & konfigurasi lokal ke kondisi pemasangan baru (server tak tersentuh). Ini satu-satunya jalan keluar. Reset?",
+  "subCloudBackup": "Cadangan Awan",
+  "accBadToken": "Token tidak valid atau server tak terjangkau; periksa URL server dan token akun",
+  "accAdminTokenRejected": "Itu token admin (SYNC_TOKEN) dan tidak bisa dipakai masuk sebagai akun — gunakan token pengguna (dari konsol/pendaftaran)",
+  "quickCaptureTxn": "Catat",
+  "quickCaptureItem": "Barang",
+  "quickCaptureVault": "Entri brankas",
+  "placeFavAdd": "Tambah tempat",
+  "clNew": "Daftar baru",
+  "shareTreeOwnerScoped": "Dibagikan pemilik",
+  "quickCaptureSchedule": "Agenda",
+  "quickCaptureHealthVisit": "Kunjungan",
+  "quickCaptureHealthMetric": "Indikator",
+  "quickCaptureHealthMed": "Obat",
+  "quickCaptureHealthExam": "Pemeriksaan",
+  "segBasic": "Dasar",
+  "segDetail": "Detail",
+  "segExtra": "Tambahan",
+  "segLink": "Terkait & pengingat",
+  "emptyTasksHint": "Kart tugas ini hilang setelah catatan pertama Anda",
+  "importBillTask": "Impor tagihan",
+  "accStatusTitle": "Status akun",
+  "accAccountManage": "Manajemen akun",
+  "errAccNameEmpty": "Nama akun wajib diisi",
+  "errAccKindUnknown": "Jenis akun tidak dikenal",
+  "errAccCurrencyUnknown": "Mata uang tidak dikenal (set umum)",
+  "errAccNotFound": "Akun tidak ditemukan atau terhapus",
+  "errAccTransferSame": "Akun transfer harus berbeda",
+  "errAccAmountPositive": "Jumlah harus positif",
+  "errAccToAmountPositive": "Jumlah diterima harus positif",
+  "errTxnKindInvalid": "Jenis harus expense|income",
+  "errTxnAmountPositiveInt": "Jumlah harus bilangan bulat positif (sen)",
+  "errTxnRefMissing": "Buku/kategori wajib",
+  "errBookNameEmpty": "Nama buku wajib diisi",
+  "errCatNameEmpty": "Nama kategori wajib diisi",
+  "errCatKindInvalid": "Jenis kategori harus expense|income",
+  "errShareConflictAncestor": "Item ditutupi cakupan berbagi tingkat atas (domain/kategori) — hapus dulu cakupan atasnya",
+  "errHibpKeyInvalid": "API key HIBP tidak valid (cek langganan dan key)",
+  "errHibpRateLimited": "HIBP dibatasi — coba lagi nanti",
+  "errHibpQueryFailed": "Pencarian kebocoran gagal (HTTP {status})",
+  "@errHibpQueryFailed": {
+    "placeholders": {
+      "status": {}
+    }
+  },
+  "errHibpPasswordCheckFailed": "Pemeriksaan kata sandi gagal (HTTP {status})",
+  "@errHibpPasswordCheckFailed": {
+    "placeholders": {
+      "status": {}
+    }
+  },
+  "errHibpEmailInvalid": "Format email tidak valid",
+  "errKitContactsRange": "Kontak harus antara 1 dan {max}",
+  "@errKitContactsRange": {
+    "placeholders": {
+      "max": {}
+    }
+  },
+  "errKitSlotDuplicate": "Slot kontak duplikat — sesuaikan dan coba lagi",
+  "errKitConfigUnavailable": "Konfigurasi lokal tidak tersedia (kunci terkunci atau belum diatur)",
+  "errFcDirectionUnknown": "Arah harus expense|income",
+  "errFcAmountPositive": "Jumlah harus bilangan bulat positif (sen)",
+  "errFcDateFormat": "Tanggal harus yyyy-MM-dd",
+  "errFcRepeatUnknown": "Pengulangan tidak dikenal",
+  "errFcUntilFormat": "Sampai pengulangan harus yyyy-MM-dd",
+  "errFcUntilBeforeDate": "Sampai pengulangan tak boleh lebih awal dari tanggal",
+  "errFcCertaintyUnknown": "Tingkat kepastian tidak dikenal",
+  "trashDomainForecast": "Anggaran",
+  "ledgerSegBudget": "Anggaran",
+  "quickCaptureForecast": "Anggaran",
+  "fcHint": "Anggaran hanya estimasi dan bisa berbeda dari hasil aktual; tidak pernah otomatis dicatat sebagai transaksi.",
+  "fcPeriodTitle": "Diharapkan periode ini",
+  "fcExpectedNet": "Arus bersih harapan",
+  "fcProjectionTitle": "Proyeksi saldo",
+  "fcScenarioConservative": "Konservatif",
+  "fcScenarioNeutral": "Netral",
+  "fcScenarioOptimistic": "Optimis",
+  "fcLowestAt": "Terendah {date} · {amount}",
+  "@fcLowestAt": {
+    "placeholders": {
+      "date": {},
+      "amount": {}
+    }
+  },
+  "fcShortfall": "Proyeksi defisit {amount} pada {date} — arus keluar tetap bisa melampaui saldo, atur lebih awal",
+  "@fcShortfall": {
+    "placeholders": {
+      "date": {},
+      "amount": {}
+    }
+  },
+  "fcHorizonDays": "{n} hari ke depan",
+  "@fcHorizonDays": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "fcGroupExpired": "Lewat",
+  "fcGroupSoonDays": "{n} hari ke depan",
+  "@fcGroupSoonDays": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "fcGroupPeriod": "Periode ini",
+  "fcGroupLater": "Lebih jauh",
+  "fcCertaintyCommitted": "Tetap",
+  "fcCertaintyLikely": "Kemungkinan besar",
+  "fcCertaintyPossible": "Mungkin",
+  "fcRepeatNone": "Sekali",
+  "fcRepeatWeekly": "Mingguan",
+  "fcRepeatMonthly": "Bulanan",
+  "fcRepeatQuarterly": "Kuartalan",
+  "fcRepeatYearly": "Tahunan",
+  "fcFormNew": "Anggaran baru",
+  "fcFormEdit": "Sunting anggaran",
+  "fcFieldAmount": "Jumlah (yuan)",
+  "fcFieldCategory": "Kategori",
+  "accRecoverSendCode": "Kirim kode",
+  "accRecoverCodeHint": "Masukkan kode 6 digit dari email Anda",
+  "accRecoverCodeSent": "Kode terkirim (jika email itu punya akun)",
+  "accRecoverSubmit": "Verifikasi & terbitkan ulang",
+  "accRecoverDone": "Token baru terbit — masukkan kata sandi utama di langkah berikutnya",
+  "accEmailLoginWrongPass": "Kata sandi salah, coba lagi",
+  "accEmailLoginTitle": "Masuk via email",
+  "accEmailLoginSend": "Kirim kode pemasangan",
+  "accEmailLoginBody": "Masukkan email terikat; kode pemasangan akan dikirim (berlaku 10 menit)",
+  "accEmailLoginCodeSent": "Kode terkirim ke email; periksa kotak masuk",
+  "accEmailLoginCodeHint": "Kode dari email (berlaku 10 menit)",
+  "accEmailLoginStep2Body": "Masukkan kode dari email dan kata sandi utama",
+  "accLoginDone": "Berhasil masuk",
+  "accRecoverEntry": "Pulihkan token",
+  "accSwitchBody": "Data lokal akun saat ini akan dibersihkan (server tak tersentuh); lalu akun baru dikonfigurasi, kuncinya dipulihkan dengan kata sandi utama, dan data ditarik lewat sinkronisasi.",
+  "fcCategoryUnset": "Tanpa kategori",
+  "fcFieldExpectedDate": "Tanggal harapan",
+  "fcFieldRepeat": "Ulangi",
+  "fcFieldRepeatUntil": "Ulangi hingga",
+  "fcRepeatUntilUnset": "Tanpa akhir",
+  "fcFieldCertainty": "Kepastian",
+  "fcFieldAccount": "Akun",
+  "fcAccountUnset": "Tak ditentukan",
+  "fcFieldNote": "Catatan",
+  "fcAmountInvalid": "Jumlah harus positif",
+  "fcFixedHint": "Pengeluaran tetap biasanya bulanan — ulangi bulanan paling cocok",
+  "fcDeleteTitle": "Hapus anggaran",
+  "fcDeleteConfirm": "Dipindahkan ke tong sampah dan bisa dipulihkan kapan saja.",
+  "fcDetailTitle": "Detail anggaran",
+  "fcNextOccurrence": "Kejadian berikutnya",
+  "fcRecordNow": "Catat sekarang",
+  "fcRecordHint": "Mengisi formulir transaksi — tidak ada yang dicatat sampai Anda konfirmasi.",
+  "fcEmpty": "Belum ada anggaran. Ketuk + untuk menambah sewa, gaji, bonus, dan lainnya.",
+  "fcPurge": "Bersihkan yang lewat",
+  "fcPurgeDone": "{n} dibersihkan",
+  "@fcPurgeDone": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "fcPurgeNone": "Tidak ada yang lewat",
+  "fcExpiredTag": "Lewat (belum dicatat)",
+  "errVisitDateFormat": "Tanggal kunjungan harus yyyy-MM-dd",
+  "errVisitFollowupDateFormat": "Tanggal kontrol harus yyyy-MM-dd",
+  "errMetricDateFormat": "Tanggal ukur harus yyyy-MM-dd",
+  "errMetricTypeEmpty": "Jenis indikator wajib",
+  "errMetricValueEmpty": "Nilai wajib diisi",
+  "errMedTimesCount": "Waktu harian harus 1~{max}",
+  "errMedTimeFormat": "Waktu harus HH:mm",
+  "errMedStartDateFormat": "Tanggal mulai harus yyyy-MM-dd",
+  "errMedEndDateFormat": "Tanggal akhir harus yyyy-MM-dd",
+  "errMedEndBeforeStart": "Tanggal akhir tak boleh sebelum mulai",
+  "errExamDateFormat": "Tanggal pemeriksaan harus yyyy-MM-dd",
+  "errExamKindEmpty": "Jenis pemeriksaan wajib",
+  "errItemKindEmpty": "Jenis wajib",
+  "errItemRefEmpty": "Barang wajib",
+  "errItemNameEmpty": "Nama barang wajib",
+  "errItemCategoryEmpty": "Kategori wajib",
+  "errItemQuantityMin": "Jumlah harus ≥ 1",
+  "errItemReturnDaysMin": "Hari uji harus ≥ 1",
+  "errItemStatusEmpty": "Status wajib",
+  "errItemNotFound": "Barang tidak ditemukan atau terhapus",
+  "errEventTypeEmpty": "Jenis peristiwa wajib",
+  "errEventDateFormat": "Tanggal harus yyyy-MM-dd",
+  "errEventReturnDateFormat": "Tanggal pengembalian harus yyyy-MM-dd",
+  "errIcatNameEmpty": "Nama kategori wajib",
+  "errIcatKindEmpty": "Jenis wajib",
+  "errSchTitleEmpty": "Judul wajib",
+  "errSchDateFormat": "Tanggal harus yyyy-MM-dd",
+  "errSchTimeFormat": "Waktu harus HH:mm",
+  "errSchKindUnknown": "Jenis tidak dikenal",
+  "errSchRepeatUnknown": "Pengulangan tidak dikenal",
+  "errVltSiteEmpty": "Nama wajib",
+  "errVltUserEmpty": "Akun wajib",
+  "errVltSecretEmpty": "Rahasia/nomor wajib",
+  "errVltTypeUnknown": "Jenis entri tidak dikenal",
+  "errVltTotpBase32": "Rahasia TOTP harus Base32",
+  "errMkPassSet": "Kata sandi utama sudah diatur (gunakan Ganti kata sandi)",
+  "errMkPassUnset": "Kata sandi utama belum diatur",
+  "errMkUnavailable": "Enkripsi belum siap — pulihkan dengan kata sandi utama",
+  "errGkInviteBad": "Kode undangan salah atau amplop rusak",
+  "errGkEnvelopeBad": "Amplop grup gagal dibuka (kunci tak cocok atau bukan penerima)",
+  "errGkContentBad": "Isi amplop grup tidak sah",
+  "errCbKeyUnavailable": "Enkripsi belum siap (pulihkan dengan kata sandi dulu)",
+  "errCbFormatBad": "Format konten cadangan tidak cocok",
+  "errNetUnreachable": "Tidak dapat menghubungi server. Periksa koneksi jaringan dan alamat server. Jika tetap gagal baru saja setelah memasang aplikasi, izinkan akses jaringan di pengaturan sistem (Data nirkabel / Jaringan lokal) lalu coba lagi.",  "errMedNameEmpty": "Nama obat wajib",
+  "errMemberNameEmpty": "Nama anggota tidak boleh kosong",  "errGkPhotoFekFail": "Kunci foto gagal dibongkar (kunci tak cocok) — pulihkan kunci dulu sebelum berbagi",
+  "errSyncNotConfigured": "Konfigurasikan dulu alamat server dan token",
+  "errE2eeAlreadyEnabled": "E2EE sudah aktif di server — ketuk \"Buka dengan frasa utama\" dan masukkan frasa asli. Mengaktifkan ulang akan membuat kunci baru dan data lama tak terbaca",
+  "errE2eeLocalDataNoEnvelope": "Perangkat ini memuat data terenkripsi dengan kunci lama, tetapi server tidak punya amplop kunci terkait. Mengaktifkan ulang membuat data itu permanen tak terbaca. Sambungkan ke server asal (ganti akun + frasa asli) atau pilih \"Hapus data lokal\"",
+  "errE2eeOtherDeviceEnabled": "Perangkat lain mengaktifkan E2EE lebih dulu. Ketuk \"Buka dengan frasa utama\" dan gunakan frasa asli — mengaktifkan ulang membuat data lama tak terbaca",
+  "errE2eeEnvelopeMissing": "Tidak ada amplop kunci di server (aktifkan dulu di perangkat asli)",
+  "errE2eeEnvelopeIncomplete": "Amplop kunci server tidak lengkap (wrapped_dek hilang)",
+  "errE2eeRecoveryUnsupported": "Versi server tidak mendukung kode pemulihan — perbarui server dulu",
+  "errE2eeRecoveryEnvelopeMissing": "Tidak ada amplop kode pemulihan di server (buat dulu di perangkat asli)",
+  "errE2eeRecoveryEnvelopeIncomplete": "Amplop pemulihan server tidak lengkap (wrapped_dek hilang)",
+  "errE2eeNoLocalRecoveryEnvelope": "Tidak ada amplop pemulihan di perangkat ini",
+  "errE2eeKeyMismatchServer": "Kunci lokal tidak cocok dengan amplop server dan frasa tidak dapat mendekripsinya. Kunci lokal lama dinonaktifkan; buka dengan frasa utama server saat ini atau gunakan kode pemulihan",
+  "errE2eePassWrong": "Frasa salah (amplop server juga dicoba). Jika baru mengubahnya di perangkat lain, masukkan yang terbaru; jika gagal, periksa jaringan dan coba lagi",
+  "errE2eeLockedHint": "Terkunci — masukkan frasa utama untuk membuka dan sinkron otomatis",
+  "errE2eeDecryptMismatch": "Dekripsi gagal: kunci lokal tidak cocok dengan ciphertext server — di perangkat baru/setelah instal ulang, gunakan \"Buka dengan frasa utama\"",
+  "errGroupKeyEnvelopeMissing": "Perangkat ini kehilangan amplop kunci grup — gabung ulang dengan kode undangan",
+  "errGroupMemberKeysMissing": "Kunci publik identitas anggota hilang ({count}) — rotasi dibatalkan",
+  "errGroupMemberKeysUnavailable": "Tidak dapat mengambil kunci publik anggota — rotasi tidak tersedia",
+  "errGroupInviteEnvelopeMissing": "Undangan kehilangan amplop kuncinya",
+  "errGroupKeyNotReady": "Sudah bergabung, tetapi kunci grup belum siap",
+  "errGroupKeyUnavailable": "Kunci grup tidak tersedia — masuk ulang ke grup",
+  "errSubCategoryCreateFailed": "Gagal membuat kategori",
+  "errGkInviteNoEnvelope": "Undangan tanpa amplop kunci — minta pemilik grup membuat kode baru",
+  "errGkJoinKeysPending": "Sudah bergabung, tetapi kunci grup belum siap — coba sinkron ulang, atau minta pemilik memutar dan mengundang ulang",
+  "errGkRotateMembersMissing": "Sebagian anggota tanpa kunci publik identitas; rotasi dibatalkan — minta mereka menyelesaikan setup kunci dulu",
+  "forgetTitle": "Catatan kilat",
+  "forgetLocalOnly": "Hanya perangkat ini",
+  "forgetHint": "Tulis sebaris — terbakar saat waktunya…",
+  "forgetAdd": "Catat (TTL default)",
+  "forgetOptions": "Opsi catatan",
+  "forgetDirectionLabel": "Arah",
+  "forgetDirNone": "Tidak ada",
+  "forgetDirOut": "Dipinjamkan",
+  "forgetDirIn": "Dipinjam",
+  "forgetAmountLabel": "Jumlah (opsional)",
+  "forgetAmountInvalid": "Format jumlah tidak valid",
+  "forgetNeedContent": "Tulis sesuatu dulu",
+  "forgetSave": "Simpan",
+  "forgetTtlLabel": "Simpan selama",
+  "forgetTtlDays": "{days} hr",
+  "@forgetTtlDays": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "forgetTtlCustom": "Kustom",
+  "forgetTtlCustomLabel": "Hari (1-{max})",
+  "@forgetTtlCustomLabel": {
+    "placeholders": {
+      "max": {}
+    }
+  },
+  "forgetTtlInvalid": "Hari harus dalam 1-{max}",
+  "@forgetTtlInvalid": {
+    "placeholders": {
+      "max": {}
+    }
+  },
+  "forgetSaveOptions": "Opsi simpan",
+  "forgetEmpty": "Belum ada — tulis sebaris; terbakar saat waktunya",
+  "forgetBurnToday": "Terbakar hari ini",
+  "forgetBurnTomorrow": "Terbakar besok",
+  "forgetBurnInDays": "Sisa {days} hr",
+  "@forgetBurnInDays": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "forgetBurnNow": "Terbakar",
+  "forgetSettleTooltip": "Selesaikan (bakar sekarang)",
+  "forgetBurned": "Terbakar",
+  "forgetAdded": "Tercatat — terbakar dalam {days} hr",
+  "@forgetAdded": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "helpPermPhotosP": "Dipakai saat menambah lampiran foto — hanya foto yang Anda pilih, tanpa pemindaian menyeluruh.",
+  "helpPermNotif": "Notifikasi (agenda/pengingat obat)",
+  "helpPermNotifP": "Pengingat lokal yang dipicu di perangkat — tanpa komunikasi jaringan.",
+  "helpPermNetwork": "Jaringan (sinkronisasi data)",
+  "helpPermNetworkP": "Berkomunikasi dengan server sinkronisasi cloud — untuk sinkronisasi dan cadangan terenkripsi ujung-ke-ujung.",
+  "helpPermBiometric": "Biometrik (Face ID / sidik jari)",
+  "helpPermBiometricP": "Hanya memanggil prompt biometrik sistem — aplikasi tidak pernah mengumpulkan atau menyimpan data sidik jari/wajah dan hanya menerima hasil lolos/tidak; kredensial pembuka tersimpan di penyimpanan aman sistem.",
+  "helpPermFooter": "Itu seluruh izin sistem yang diminta aplikasi ini. Kami tidak pernah meminta: kontak, lokasi latar belakang, atau akses papan klip di latar belakang.",
+  "helpDiscHealth": "Catatan kesehatan",
+  "helpDiscHealthP": "Fitur kesehatan hanya mencatat, mengingatkan, dan mengarsipkan kunjungan, obat, dan hasil pemeriksaan Anda. Tidak memberi saran, diagnosis, atau perawatan medis. Konsultasikan ke dokter berlisensi untuk masalah kesehatan.",
+  "helpDiscSecurity": "Keamanan data",
+  "helpDiscSecurityP": "Data Anda dilindungi enkripsi ujung-ke-ujung. Simpan kata sandi utama dan kode pemulihan dengan aman — bila hilang, data sisi server tak bisa dipulihkan. Ekspor cadangan rutin ke penyimpanan lokal aman.",
+  "helpDiscAvail": "Ketersediaan layanan",
+  "helpDiscAvailP": "Data secara default ada di perangkat Anda; gangguan cloud tidak memengaruhi pencatatan dan penampilan di perangkat ini. Tanggung jawab atas downtime dibatasi biaya yang Anda bayar dalam 12 bulan sebelumnya.",
+  "helpDiscUser": "Tanggung jawab pengguna",
+  "helpDiscUserP": "Anda bertanggung jawab atas akurasi data yang dimasukkan. Jangan memakai aplikasi ini untuk menyimpan konten ilegal.",
+  "helpDiscScope": "Cakupan penafian",
+  "helpDiscScopeP": "Sejauh diizinkan hukum, kami tidak bertanggung jawab atas kerugian tidak langsung atau kehilangan keuntungan. Kehilangan data akibat kata sandi yang hilang adalah sifat desain enkripsi ujung-ke-ujung dan tidak dapat diganti.",
+  "helpDocBackupTitle": "Cadangan & ekspor",
+  "helpDocBackupBody": "Semua data bisa diekspor kapan pun sebagai JSON/CSV di perangkat Anda. Data cloud terenkripsi ujung-ke-ujung dan tak terbaca server; berkas ekspor tidak terenkripsi — simpan di tempat aman.",
+  "helpDocSubTitle": "Langganan & kuota",
+  "helpDocSubBody": "Semua data secara default di perangkat — aplikasi langsung bisa dipakai; sinkronisasi dan cadangan cloud hadir dengan langganan hosting, dengan tingkat penyimpanan berbeda. Cek paket dan pemakaian di Kelola → Langganan.",
+  "storageRowsCountN": "{n} catatan",
+  "consentGateTitle": "Selamat datang di Abscondix",
+  "consentGatePrivacy": "Poin Kebijakan Privasi",
+  "consentGateP1": "Kami hanya mengumpulkan email (untuk pendaftaran) dan metadata penggunaan — konten data Anda terenkripsi di perangkat, tak terbaca server",
+  "consentGateP2": "Tanpa iklan, tanpa pelacakan, tanpa analitik pihak ketiga, tanpa menjual data",
+  "consentGateP3": "Aplikasi ini memuat catatan kesehatan (data pribadi sensitif, persetujuan terpisah saat penggunaan pertama)",
+  "consentGateWarn": "Pemberitahuan penting",
+  "consentGateWarnBody": "Kata sandi utama dan kode pemulihan 12 kata hanya ada di perangkat Anda — bila hilang, data cloud tak bisa dipulihkan (sifat enkripsi ujung-ke-ujung). Pastikan mencadangkan kode pemulihannya.",
+  "consentGatePrivacyLink": "Kebijakan Privasi lengkap",
+  "consentGateTermsLink": "Ketentuan Layanan",
+  "consentGateAgree": "Setuju & lanjutkan",
+  "consentGateDisagree": "Tidak setuju",
+  "consentGateDisagreeTitle": "Persetujuan diperlukan",
+  "consentGateDisagreeBody": "Abscondix memerlukan pemahaman dan persetujuan Anda atas Kebijakan Privasi dan Ketentuan Layanan. Anda bisa meninjaunya kapan pun di Pusat Bantuan.",
+  "consentGateDisagreeRetry": "Tinjau lagi",
+  "consentGateExit": "Keluar aplikasi",
+  "regConsentLabel": "Saya telah membaca dan menyetujui Ketentuan Layanan dan Kebijakan Privasi, serta memahami bahwa enkripsi ujung-ke-ujung berarti kata sandi hilang = data cloud tak bisa dipulihkan",
+  "healthConsentBarHint": "Data kesehatan adalah informasi pribadi sensitif, terenkripsi ujung-ke-ujung hanya di perangkat dan cloud terenkripsi Anda. Anda bisa menghapus semua catatan kesehatan kapan pun.",
+  "healthConsentBarExpand": "Lihat penjelasan lengkap",
+  "regConsentRequired": "Centang kotak persetujuan untuk melanjutkan",
+  "fbEmailIntro": "Ada masalah atau saran? Kirimi kami email. Email tidak bergantung pada server kami dan tetap terkirim saat gangguan.",
+  "@fbEmailIntro": {
+    "type": "text"
+  },
+  "fbOpenMail": "Buka aplikasi surel",
+  "@fbOpenMail": {
+    "type": "text"
+  },
+  "fbCopyAddress": "Salin alamat email",
+  "@fbCopyAddress": {
+    "type": "text"
+  },
+  "fbCopied": "Tersalin — tempel di aplikasi surel Anda",
+  "@fbCopied": {
+    "type": "text"
+  },
+  "fbEmailNote": "Surel Anda tidak melewati server kami. Lampirkan tangkapan layar langsung di aplikasi surel bila perlu.",
+  "@fbEmailNote": {
+    "type": "text"
+  },
+  "fbMailSubject": "Umpan balik Abscondix",
+  "diagLogTile": "Ekspor log diagnostik",
+  "diagLogIntro": "Log diagnostik hanya berisi info teknis (kesalahan, stack trace, nama modul, dan stempel waktu) — bukan data Anda. Disimpan lokal selama 30 hari. Lampirkan file yang diekspor ke email umpan balik untuk membantu mendiagnosis masalah.",
+  "diagLogConfirm": "Ekspor",
+  "diagLogEmpty": "Belum ada log untuk diekspor",
+  "diagLogDone": "Log diagnostik diekspor: {where}",
+  "diagLogWhereShared": "panel bagikan (lokasi yang Anda pilih saat menyimpan ke File di iOS)",
+  "diagLogWhereDownload": "unduhan peramban (folder Unduhan bawaan)",
+  "diagLogFailed": "Ekspor gagal: {error}",
+  "@fbMailSubject": {
+    "type": "text"
+  },
+  "fbMailBody": "Jelaskan masalah atau saran Anda:\n\n\n—\nVersi aplikasi: {version}\nPlatform: {platform}\nBahasa: {language}",
+  "@fbMailBody": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      },
+      "platform": {
+        "type": "String"
+      },
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "entValidityLabel": "Masa berlaku: {value}",
+  "@entValidityLabel": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "entValidityPermanent": "Permanen",
+  "@entValidityPermanent": {
+    "type": "text"
+  },
+  "entValidityUntil": "Hingga {date}",
+  "@entValidityUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "deviceRevoked": "Perangkat dicabut",
+  "deviceRevokeCurrentDone": "Perangkat ini dicabut — data lokal akan dibersihkan saat berikutnya daring; pasangkan ulang untuk memakainya",
+  "syncLocked": "Terkunci — masukkan kata sandi utama untuk membuka dan sinkron otomatis",
+  "syncSessionRevoked": "Sesi perangkat ini dicabut dari jauh — data lokal telah dibersihkan; pasangkan ulang atau masuk",
+  "accRecoverTitle": "Pulihkan token sinkronisasi",
+  "accRecoverBody": "Dapatkan kode pemasangan lewat email terikat, lalu masukkan kode itu dan kata sandi utama (token lama hangus; data tetap butuh kata sandi utama, tak terpengaruh)",
+  "vltTypePasskey": "Passkey",
+  "vltSitePasskey": "Situs atau layanan",
+  "vltFieldRecovery": "Kode pemulihan (opsional)",
+  "vltAuthenticator": "Kunci tersimpan di",
+  "vltAuthIcloud": "Keychain iCloud",
+  "vltAuthBrowser": "Peramban atau ponsel",
+  "vltAuthHardware": "Kunci keamanan perangkat",
+  "vltAuthManager": "Pengelola kata sandi",
+  "vltAuthOther": "Lainnya",
+  "accE2eeIgnoreBtn": "Abaikan baris lama (jangan tampilkan lagi)",
+  "placeKindName": "Tempat",
+  "placeAddAction": "Tambah tempat",
+  "placeEmpty": "Belum ada tempat favorit — restoran, tempat rahasia, langanan rutin, kumpulkan",
+  "placeGroupUngrouped": "Tanpa grup",
+  "placeFormAdd": "Tambah tempat",
+  "placeFormEdit": "Sunting tempat",
+  "placeFieldName": "Nama tempat",
+  "placeFieldNote": "Catatan (opsional)",
+  "placeFieldGroup": "Grup (opsional)",
+  "placeAdded": "Tersimpan sebagai favorit",
+  "placeUpdated": "Diperbarui",
+  "placeDeleted": "Dihapus",
+  "placeDeleteConfirm": "Hapus favorit «{name}»?",
+  "@placeDeleteConfirm": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "placeDeleteImpact": "Hanya menghapus bookmark ini, data lain tidak terpengaruh.",
+  "clPageTitle": "Daftar tugas",
+  "clCreate": "Buat daftar",
+  "clPresetSection": "Daftar preset",
+  "clMySection": "Daftar saya",
+  "clMyEmpty": "Belum ada daftar buatan sendiri — persiapan perjalanan, ceklis proyek… ketuk + di kanan bawah",
+  "clSubtitle": "{n} item",
+  "@clSubtitle": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "clSubtitleRich": "{n} item · dengan instruksi",
+  "@clSubtitleRich": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "clCreateTitle": "Buat daftar baru",
+  "clEditTitle": "Sunting «{t}»",
+  "@clEditTitle": {
+    "placeholders": {
+      "t": {}
+    }
+  },
+  "clFieldTitle": "Judul daftar",
+  "clFieldItem": "Item",
+  "clFieldDetail": "Instruksi (opsional — cara/narakati)",
+  "clAddItem": "Tambah item",
+  "clEdit": "Sunting daftar",
+  "clResetChecks": "Reset centang",
+  "clResetDone": "Direset — bisa dicek ulang",
+  "clCreated": "Daftar dibuat",
+  "clSaved": "Daftar tersimpan",
+  "clGone": "Daftar tidak ada (mungkin dihapus)",
+  "clErrTitleEmpty": "Judul daftar wajib",
+  "clErrNoItems": "Minimal satu item",
+  "placeFieldAddress": "Alamat (opsional)",
+  "placeFieldAddressHint": "mis. Jalan Zhongshan 88 (klik untuk navigasi)",
+  "placeFieldCoord": "Koordinat (opsional)",
+  "placeFieldCoordHint": "Tempel tautan bagikan peta atau koordinat, mis. -6.2, 106.8",
+  "albumTitle": "Materi",
+  "albumEmpty": "Belum ada konten — ketuk + di kanan bawah (foto/video/audio/berkas, terenkripsi ujung-ke-ujung)",
+  "albumAddPhoto": "Tambah ke koleksi",
+  "albumRecStart": "Mulai merekam",
+  "albumRecRunning": "Merekam… ketuk «Berhenti» untuk menyimpan",
+  "albumRecHint": "Rekaman disimpan terenkripsi di koleksi (hanya terlihat di perangkat ini dan yang tersinkron)",
+  "albumFormatsHint": "Berkas: PDF/Word/Excel/PPT/TXT/Markdown/CSV/JSON/ZIP; media: MP3/M4A/WAV/MP4/MOV dll.; batas 128MB per berkas, terenkripsi ujung-ke-ujung",
+  "attachSectionTitle": "Lampiran (enkripsi ujung-ke-ujung)",
+  "attachOcrHint": "Ketuk foto untuk pratinjau — pengenalan teks tersedia di pratinjau",
+  "attachAddPhoto": "Foto",
+  "attachAddVideo": "Video",
+  "attachAddRec": "Rekaman suara",
+  "attachAddFile": "Berkas",
+  "attachAdd": "Tambah lampiran",
+  "attachOpen": "Buka",
+  "attachBadType": "Tipe .{ext} tidak didukung (PDF/Office/TXT/ZIP dll.)",
+  "attachRec": "Rekam",
+  "attachRecStop": "Berhenti",
+  "attachMicDenied": "Izin mikrofon ditolak (izinkan di pengaturan sistem lalu coba lagi)",
+  "attachVideo": "Video",
+  "attachTooLarge": "Berkas melebihi batas 128MB (pilih potongan lebih pendek atau kompres)",
+  "videoSourceTitle": "Sumber video",
+  "videoSourceRecord": "Rekam",
+  "videoSourceFromGallery": "Dari galeri",
+  "videoSourceFilter": "Berkas video",
+  "mapOpenIn": "Buka «{a}» di peta",
+  "@mapOpenIn": {
+    "placeholders": {
+      "a": {}
+    }
+  },
+  "mapOpenFailed": "Gagal membuka peta (aplikasi peta belum terpasang?)",
+  "mapAmap": "Amap",
+  "mapBaidu": "Baidu Maps",
+  "mapApple": "Apple Maps",
+  "mapGoogle": "Google Maps",
+  "notifyTapStopBell": "Ketuk notifikasi ini untuk menghentikan bel",
+  "@notifyTapStopBell": {},
+  "rebootHintTitle": "Tentang pengingat setelah ponsel dinyalakan ulang",
+  "rebootHintBody": "Beberapa sistem (mis. Xiaomi/Redmi) membatasi aplikasi berjalan otomatis saat boot — setelah ponsel restart, pengingat mungkin tanpa notifikasi/bunyi. Izinkan jalur otomatis di pengaturan untuk memulihkannya. Tanpa itu pun tetap normal selama ponsel tidak direstart. Keputusan di tangan Anda.",
+  "clCopy": "Salin daftar",
+  "clCopied": "Tersalin ke «Daftar saya» — bisa diganti nama",
+  "clCopySuffix": "(salinan)",
+  "clExpandAll": "Buka semua",
+  "clCollapseAll": "Tutup semua",
+  "clResetPreset": "Reset ke preset",
+  "clResetPresetConfirm": "Hanya me-reset daftar ini: judul dan item kembali ke preset, centangan dan suntingan Anda dibuang.",
+  "overviewIncomeStructure": "Struktur pemasukan",
+  "overviewExpenseLayers": "Lapisan pengeluaran",
+  "overviewFixedExpense": "Pengeluaran tetap",
+  "overviewVariableExpense": "Pengeluaran variabel",
+  "overviewFixedTag": "tetap",
+  "overviewTrend": "Tren",
+  "overviewCashFlow": "Arus kas",
+  "overviewNetWorth": "Kekayaan bersih",
+  "accountsAssets": "Aset",
+  "accountsLiabilities": "Liabilitas",
+  "kindCounterparty": "Lawan",
+  "ledgerSegOverview": "Ringkasan",
+  "ledgerSegDetail": "Detail",
+  "ledgerSegAccounts": "Akun",
+  "filterBooks": "Buku",
+  "filterAccounts": "Akun",
+  "filterPeriodWeek": "Minggu",
+  "filterPeriodMonth": "Bulan",
+  "filterPeriodQuarter": "Kuartal",
+  "filterPeriodYear": "Tahun",
+  "bookHidden": "disembunyikan",
+  "bookShow": "Tampilkan",
+  "bookHide": "Sembunyikan",
+  "accHidden": "disembunyikan",
+  "accShow": "Tampilkan",
+  "accHide": "Sembunyikan",
+  "bookClosed": "ditutup",
+  "prefWeekStart": "Awal pekan",
+  "prefWeekStartMon": "Senin",
+  "prefWeekStartSun": "Minggu",
+  "admCancel": "Batal",
+  "admCopy": "Salin",
+  "admOk": "OK",
+  "admUserEmail": "Email",
+  "formDiscardChangesHint": "Isi formulir belum disimpan; menutup akan kehilangan perubahan. Buang perubahan ini?",
+  "@formDiscardChangesHint": {
+    "type": "text"
+  },
+  "formDiscardChangesConfirm": "Buang perubahan",
+  "@formDiscardChangesConfirm": {
+    "type": "text"
+  },
+  "categoryTier1": "Kategori",
+  "hierarchyCardTitle": "Distribusi kebutuhan",  "@categoryTier1": {
+    "type": "text"
+  },
+  "categoryTier2": "Subkategori (opsional)",
+  "@categoryTier2": {
+    "type": "text"
+  },
+  "categoryTier2None": "Hanya tingkat 1",
+  "@categoryTier2None": {
+    "type": "text"
+  },
+  "regConfiguring": "Mengonfigurasi enkripsi ujung-ke-ujung…",
+  "accStatusTierExpiry": "Masa berlaku",
+  "entTierNoExpiry": "Tanpa masa berlaku",
+  "loginProgress": "Masuk…",
+  "syncProgressBanner": "Menyinkronkan data… (menarik {count} baris)",
+  "@syncProgressBanner": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "helpDataCollectionTitle": "Daftar informasi yang dikumpulkan",
+  "helpDataSharingTitle": "Daftar berbagi ke pihak ketiga",
+  "helpPermissionsTitle": "Izin sistem",
+  "helpDisclaimerTitle": "Penafian",
+  "helpDcCollectGroup": "Informasi yang kami kumpulkan",
+  "helpDcNotCollectGroup": "Yang tidak kami kumpulkan",
+  "helpDcLogsGroup": "Log (disimpan 30 hari)",
+  "helpDcRowEmail": "Alamat email",
+  "helpDcRowEmailP": "Pendaftaran, verifikasi masuk, pemulihan akun, notifikasi",
+  "helpDcRowUsage": "Pemakaian (byte/baris)",
+  "helpDcRowUsageP": "Manajemen kuota dan tampilan pemakaian",
+  "helpDcRowActive": "Waktu aktif terakhir",
+  "helpDcRowActiveP": "Operasi layanan, perhitungan masa tunggu",
+  "helpDcRowDevice": "Platform dan nama perangkat",
+  "helpDcRowDeviceP": "Manajemen perangkat (daftar «Perangkat Saya»)",
+  "helpDcRowProfile": "Nama panggilan & avatar",
+  "helpDcRowProfileP": "Saling mengenali di berbagi keluarga (tersimpan terenkripsi)",
+  "helpDcRowOcr": "Umpan balik kualitas pengenalan",
+  "helpDcRowOcrP": "Hanya saat Anda mengirim email umpan balik secara aktif — dokumen terlampir hanya untuk memperbaiki pengenalan",
+  "helpDcNoContent": "Isi data",
+  "helpDcNoContentP": "Enkripsi ujung-ke-ujung — server secara teknis tak bisa membaca",
+  "helpDcNoContacts": "Kontak / lokasi / info foto",
+  "helpDcNoContactsP": "Tidak dikumpulkan, tidak diunggah",
+  "helpDcNoTrackers": "ID iklan / ID perangkat",
+  "helpDcNoTrackersP": "Tidak dikumpulkan",
+  "helpDcNoBehavior": "Perilaku / aliran klik",
+  "helpDcNoBehaviorP": "Tidak dikumpulkan; tanpa analitik pihak ketiga",
+  "helpDcRowLog": "Alamat IP & jalur permintaan",
+  "helpDcRowLogP": "Hanya untuk keamanan/pemecahan masalah; terhapus otomatis setelah 30 hari",
+  "helpDcRequired": "diperlukan",
+  "helpDcOptional": "opsional",
+  "helpDcFooter": "Daftar ini disusun sesuai Pasal 17 PIPL Tiongkok; detailnya lihat «Kebijakan Privasi».",
+  "helpDsIntro": "Kecuali kasus berikut, kami tidak memberikan informasi pribadi Anda ke pihak ketiga mana pun.",
+  "helpDsMail": "Layanan surel (Alibaba Cloud)",
+  "helpDsMailP": "Mengirim kode verifikasi dan notifikasi; yang dibagikan hanya alamat penerima. Kami memakai Alibaba Cloud DirectMail.",
+  "helpDsPay": "Penyedia pembayaran (Apple / Google / Paddle)",
+  "helpDsPayP": "Memproses pembayaran langganan; yang dibagikan info pesanan (tanpa isi data). Pembayaran diproses langsung penyedia; kami tidak menyimpan kredensial pembayaran.",
+  "helpDsNoSell": "Tidak dijual ke pihak ketiga",
+  "helpDsNoSellP": "Kami tidak menjual atau memperdagangkan informasi pribadi Anda.",
+  "helpDsNoAds": "Bukan untuk iklan",
+  "helpDsNoAdsP": "Tanpa iklan, analitik pihak ketiga, atau pelacakan perilaku.",
+  "helpDsNoTrain": "Bukan untuk pelatihan AI",
+  "helpDsNoTrainP": "Isi data terenkripsi — secara teknis tak bisa kami akses, apalagi dipakai melatih model.",
+  "helpPermCamera": "Kamera (foto)",
+  "helpPermCameraP": "Untuk mengambil lampiran foto saat Anda meminta; tidak diakses di latar belakang.",
+  "helpPermPhotos": "Galeri foto (memilih)",
+  "bookDeleteEntry": "Hapus buku",
+  "bookDeleteConfirm": "Hapus buku ini? Transaksinya tetap ada (tetap terlihat di «Semua»); buku bisa dipulihkan dari tong sampah.",
+  "disableKeepHistory": "Nonaktifkan (riwayat dipertahankan)",
+  "customTypeLabel": "Jenis kustom",
+  "customTypeHint": "mis. Perbaikan / Laundry",
+  "eventDateLabel": "Tanggal peristiwa",
+  "counterpartyLabel": "Pihak terkait",
+  "counterpartyRequired": "Pihak terkait",
+  "counterpartyHint": "kepada siapa / dari siapa / disita siapa",
+  "expectedReturnLabel": "Tanggal pengembalian",
+  "toastTypeRequired": "Pilih atau tulis jenis peristiwa",
+  "toastCounterpartyRequired": "Isi pihak terkait (kepada/dari/disita siapa)",
+  "toastReturnDateRequired": "Pilih tanggal pengembalian",
+  "btnRecord": "Catat",
+  "noteLabel": "Catatan",
+  "itemCategoriesTitle": "Kategori barang",
+  "newKind": "Jenis baru",
+  "categoryWithCount": "{name} ({n})",
+  "newTopCategoryKind": "Kategori tingkat atas baru ({kind})",
+  "newKindTitle": "Nama jenis baru",
+  "disableKeepHistoryItems": "Nonaktifkan (barang dipertahankan)",
+  "defaultCategoryName": "Lainnya",
+  "eventsHistoryTitle": "Riwayat peristiwa · {name}",
+  "noEvents": "Belum ada peristiwa",
+  "inviteShowQr": "Tampilkan kode QR",
+  "groupMembersLoadError": "Gagal memuat anggota — bila Anda dikeluarkan, salinan lokal hanya sebagai referensi (bersihkan di manajemen data)",
+  "regModeInvite": "Kode undangan",
+  "regEmail": "Email",
+  "regSendCode": "Kirim kode",
+  "regModeOpen": "Pendaftaran terbuka",
+  "regVCodeLabel": "Kode email",
+  "regOpenModeHint": "Kode terkirim. Isi kode yang Anda terima di halaman pendaftaran; kegagalan menampilkan alasan server (jendela tertutup/kuota penuh).",
+  "accRegisterBody": "Tiga langkah: URL server + kode undangan (sekali pakai dari admin) + kata sandi utama. Sinkron dan enkripsi otomatis terkonfigurasi.",
+  "regSubmit": "Daftar",
+  "regDoneTitle": "Terdaftar — sinkron terkonfigurasi",
+  "regDoneUser": "ID pengguna: {id}",
+  "@regDoneUser": {
+    "placeholders": {
+      "id": {}
+    }
+  },
+  "regDoneNext": "Token tersimpan otomatis. Enkripsi aktif, sinkronisasi pertama selesai — tak ada lagi yang perlu dilakukan.",
+  "regDoneNextV2": "Kata sandi terpasang, enkripsi aktif, sinkronisasi pertama selesai.\n\nUntuk masuk di perangkat lain, buat kode pemasangan di «Perangkat Saya».",
+  "regSwitchTitle": "Ganti akun? Ada data lokal",
+  "regSwitchBody": "Perangkat masih menyimpan data dan kunci akun saat ini. Berganti sekarang akan mendorong data itu ke akun baru saat sinkron berikutnya. Disarankan «Bersihkan & ganti»: data lokal dibersihkan (salinan server akun lama tak tersentuh), lalu atur kata sandi baru dan sinkronkan.",
+  "regSwitchWipe": "Bersihkan & ganti",
+  "accRegister": "Daftar akun baru",
+  "accCodeHint": "Kode undangan sekali pakai dari admin di konsol — dipakai membuat akun baru",
+  "accNewPassHint": "Minimal 8 karakter; mengenkripsi data Anda — atur ulang dengan kode pemulihan bila hilang",
+  "accFieldUrl": "URL server",
+  "accFieldInviteCode": "Kode undangan",
+  "accFieldToken": "Token akun",
+  "accFieldMasterPass": "Kata sandi utama",
+  "accScanLogin": "Masuk dengan pindai",
+  "accPairGenerate": "Masuk di Web (kode pemasangan)",
+  "accPairLoginWeb": "Masuk dengan kode",
+  "accPairCodeLogin": "Masuk",
+  "accPairCodeLabel": "Kode pemasangan",
+  "accPairCodeHint": "Buat kode 8 digit di ponsel yang sudah masuk. Berlaku 10 menit, sekali pakai.",
+  "accPairLoginBody": "Masukkan kode dari ponsel dan kata sandi utama. Kode hanya ditukar token; data tetap butuh kata sandi utama. Data lokal akun lama dibersihkan (server tak tersentuh), lalu akun dipulihkan.",
+  "accPairCodeTitle": "Kode pemasangan Web",
+  "accPairCodeExpires": "Berlaku hingga {time}",
+  "@accPairCodeExpires": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "accPairCodeCopy": "Salin",
+  "accPairCodeCopied": "Kode tersalin",
+  "accPairCodeRefresh": "Segarkan kode",
+  "accPairCodeInvalid": "Kode tidak valid; buat ulang",
+  "accPairCodeExpired": "Kode kedaluwarsa; segarkan lalu coba lagi",
+  "accPairLocked": "Terlalu banyak percobaan. Coba lagi dalam 15 menit.",
+  "accNeedFields": "Lengkapi semua kolom (kata sandi ≥ 8 karakter)",
+  "accLoginTitle": "Masuk",
+  "accLoginNeedFields": "Lengkapi semua kolom",
+  "accLoginBody": "Masukkan kata sandi utama untuk masuk (kredensial dari QR)",
+  "accResendIn": "Kirim ulang dalam {s} dtk",
+  "@accResendIn": {
+    "placeholders": {
+      "s": {
+        "type": "Object"
+      }
+    }
+  },
+  "accCodeSent": "Kode terkirim ({delivery})",
+  "@accCodeSent": {
+    "placeholders": {
+      "delivery": {
+        "type": "Object"
+      }
+    }
+  },
+  "accSwitch": "Ganti akun",
+  "devicesPairCodeExpires": "Berlaku hingga",
+  "accAddDevice": "Tambah perangkat",
+  "devicesTitle": "Perangkat saya",
+  "devicesEmpty": "Belum ada perangkat terpasangkan (perangkat ini belum masuk via kode, atau server lama)",
+  "devicesLoadFail": "Gagal memuat: {e}",
+  "@devicesLoadFail": {
+    "placeholders": {
+      "e": {}
+    }
+  },
+  "devicesUnsupported": "Versi server terlalu lama; manajemen perangkat tidak didukung",
+  "deviceCurrent": "Saat ini",
+  "deviceLastUsed": "Terakhir aktif: {t}",
+  "@deviceLastUsed": {
+    "placeholders": {
+      "t": {}
+    }
+  },
+  "deviceRevoke": "Cabut",
+  "deviceRevokeTitle": "Cabut sesi perangkat",
+  "deviceRevokeBody": "Setelah dicabut, sinkron perangkat berhenti langsung; data lokalnya (foto dan kunci termasuk) otomatis terhapus saat berikutnya daring, permanen. Perangkat harus daring agar penghapusan berjalan.",
+  "deviceRevokeCurrentBody": "Ini perangkat SAAT INI! Setelah dicabut, sinkron berhenti dan SEMUA data lokal (foto dan kunci termasuk) otomatis terhapus saat berikutnya daring, permanen. Pastikan tidak ada data lokal yang masih diperlukan.",
+  "e2eePassChanged": "Kata sandi diubah (data tidak dienkripsi ulang; amplop dibungkus ulang)"
+}

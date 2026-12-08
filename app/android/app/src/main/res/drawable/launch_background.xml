@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 启动闪屏品牌化（2026-11-13 二修：首版引 @mipmap/ic_launcher 在
+     Android 8+ 解析到 anydpi-v26 的 adaptive-icon XML——<bitmap> 渲染
+     不了 adaptive 图标=黑屏实锚；改引专用位图 drawable-nodpi/launch_icon
+     （qlmanage 从 design/brand_icon.svg 母本渲染，含墨青底白线）。
+     再生成：qlmanage -t -s 288 + 拷贝（gen_icons.py 同款链路）。 -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/launch_bg" />
+    <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@drawable/launch_icon" />
+    </item>
+</layer-list>

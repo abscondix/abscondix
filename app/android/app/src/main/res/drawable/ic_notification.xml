@@ -1,0 +1,17 @@
+<!-- 通知小图标（2026-11-08 窄双菱；坐标脚本重生成）：纯 alpha 单色
+     （系统染色）。造型=双凹钳口+窄双菱实形剪影（p24 = 12+(p-100)*20/109.43544）。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M5.1212 2 L18.8788 2 L18.8788 10.1726 L15.224 10.1726 L15.224 5.6548 L8.776 5.6548 L8.776 10.1726 L5.1212 10.1726 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M5.1212 22 L5.1212 13.8274 L8.776 13.8274 L8.776 18.3452 L15.224 18.3452 L15.224 13.8274 L18.8788 13.8274 L18.8788 22 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12 10.7687 L13.9924 11.3843 L12 12 L10.0076 11.3843 Z M12 12 L13.9924 12.6157 L12 13.2313 L10.0076 12.6157 Z" />
+</vector>

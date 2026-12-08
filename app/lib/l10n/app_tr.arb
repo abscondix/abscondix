@@ -1,0 +1,2262 @@
+{
+  "appTitle": "Abscondix",
+  "navLedger": "Kayıtlar",
+  "navItems": "Eşyalar",
+  "vltEmpty": "Henüz kayıtlı kimlik bilgisi yok",
+  "vltSharedBadge": "Aile paylaşımlı",
+  "vltSharedReadonly": "Aile ile paylaşılan kayıtlar salt-okunur ve kopyalanabilir; düzenlemeyi sahibi yapar (Aile Paylaşımı'nda yönetin)",
+  "sharedBadgeN": "{name} +{n}",
+  "sharedBadgeOwner": "tarafından ",
+  "loadingCategories": "Kategoriler yükleniyor…",
+  "shareTreeMemberHint": "«Sahibi tarafından paylaşılan» işareti = grup sahibinin paylaşım kapsamı (grubu kapsar); kendi içeriğinizi paylaşmak için aşağıda işaretleyin",
+  "shareTreeReadOnlyHint": "Salt-okunur üye: paylaşım kapsamlarını görebilir ama değiştiremez",
+  "shareScopeBulkOnTitle": "«{name}» paylaş",
+  "shareScopeBulkOnConfirm": "Bu kapsamdaki tüm mevcut ve gelecekteki içerik gruba paylaşılacak ve aile üyeleri görebilecek. Paylaşılsın mı?",
+  "shareScopeBulkOffTitle": "«{name}» paylaşımını kaldır",
+  "shareScopeBulkOffConfirm": "Bu kapsamdaki tüm içerik gruptan çıkarılacak ve aile artık görmeyecek. Kaldırılsın mı?",
+  "vltAdd": "Ekle",
+  "vltEdit": "Kimlik bilgisini düzenle",
+  "vltSite": "Site (örn. bir alışveriş sitesi)",
+  "vltUsername": "Kullanıcı adı",
+  "vltPassword": "Şifre",
+  "vltTypePassword": "Şifre",
+  "vltTypeIdCard": "Kimlik belgesi",
+  "vltTypeTotp": "2FA",
+  "vltTypeBankCard": "Banka kartı",
+  "vltTypeSshKey": "SSH anahtarı",
+  "vltSiteIdCard": "Belge adı (örn. kimlik)",
+  "vltSiteTotp": "Hizmet",
+  "vltSiteBankCard": "Banka",
+  "vltSiteSshKey": "Amaç/sunucu",
+  "vltUserHolder": "Ad/kart sahibi",
+  "vltUserSsh": "Kullanıcı adı",
+  "vltFieldNumber": "Belge numarası",
+  "vltFieldTotpSecret": "TOTP anahtarı (Base32)",
+  "vltFieldCardNo": "Kart numarası",
+  "vltFieldPrivateKey": "Özel anahtar",
+  "vltValidUntil": "Geçerlilik bitişi",
+  "vltIssuer": "Veren kurum",
+  "vltCardType": "Kart türü (banka/kredi)",
+  "vltUrl": "URL (isteğe bağlı)",
+  "vltNote": "Not (isteğe bağlı)",
+  "vltGenerate": "Üret",
+  "vltCheckOne": "İhlal kontrolü",
+  "vltCheckAll": "Tümünü kontrol et",
+  "vltCheckNone": "Kontrol edilecek şifre kaydı yok",
+  "vltSafe": "Bilinen ihlallerde bulunamadı",
+  "vltCopy": "Şifreyi kopyala",
+  "vltSaved": "Kaydedildi",
+  "vltUpdated": "Güncellendi",
+  "vltLockedHint": "Kasa kilitli — ana parolayı girin",
+  "vltPlainWarning": "Uçtan uca şifreleme kapalı: şifreler bu cihazda düz metin saklanıyor. Yönetim'den E2EE'yi etkinleştirin.",
+  "vltPwnedCount": "{n} şifre ihlallerde bulundu!",
+  "@vltPwnedCount": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "vltPwned": "Sızdırılmış ({n} kez)",
+  "@vltPwned": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "vltCopied": "Kopyalandı — pano {s} sn içinde temizlenecek",
+  "@vltCopied": {
+    "placeholders": {
+      "s": {}
+    }
+  },
+  "vltTotpWaitSecret": "Canlı kodu görmek için geçerli bir anahtar girin",
+  "vltTotpCopied": "Kopyalandı",
+  "vltHealthEntry": "Kasa sağlık kontrolü",
+  "vltHealthProgress": "Kontrol ediliyor {n}/{m} …",
+  "@vltHealthProgress": {
+    "placeholders": {
+      "n": {},
+      "m": {}
+    }
+  },
+  "vltCheckNetFail": "{n} kontrol başarısız (ağ)",
+  "@vltCheckNetFail": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "schEmpty": "Henüz ajanda veya yapılacak yok",
+  "schAdd": "Ekle",
+  "schEdit": "Ajandayı düzenle",
+  "schTitle": "Başlık",
+  "schTitleRequired": "Başlık boş olamaz",
+  "schNote": "Not (isteğe bağlı)",
+  "schKind": "Tür",
+  "schKindTodo": "Yapılacak",
+  "schKindEvent": "Etkinlik",
+  "schKindAnniversary": "Yıl dönümü",
+  "schRepeat": "Tekrar",
+  "schRepeatLabel": "Tekrarlanır",
+  "schRepNone": "Asla",
+  "schRepDaily": "Günlük",
+  "schRepWeekly": "Haftalık",
+  "schRepMonthly": "Aylık",
+  "schRepYearly": "Yıllık",
+  "schRemind": "Hatırlat (uygulama içi)",
+  "schRemindOff": "Kapalı",
+  "schRemindAt": "{m} dk önce",
+  "@schRemindAt": {
+    "placeholders": {
+      "m": {}
+    }
+  },
+  "schOverdue": "Gecikmiş",
+  "schToday": "Bugün",
+  "schUpcoming": "Yaklaşan",
+  "schDone": "Bitti",
+  "schAllDay": "Tüm gün",
+  "schDatePick": "Tarih {d}",
+  "@schDatePick": {
+    "placeholders": {
+      "d": {}
+    }
+  },
+  "schCountdown": "{d}g {h}s {m}d içinde",
+  "@schCountdown": {
+    "placeholders": {
+      "d": {},
+      "h": {},
+      "m": {}
+    }
+  },
+  "schCountdownHm": "{h}s {m}d içinde",
+  "@schCountdownHm": {
+    "placeholders": {
+      "h": {},
+      "m": {}
+    }
+  },
+  "schCountdownM": "{m}d içinde",
+  "@schCountdownM": {
+    "placeholders": {
+      "m": {}
+    }
+  },
+  "schRemindTooClose": "Hatırlatma zamanı geçti veya çok yakın ({m} dk önce) — hatırlatma ayarlanmadı",
+  "@schRemindTooClose": {
+    "placeholders": {
+      "m": {}
+    }
+  },
+  "schNotifyFail": "Hatırlatma planlanamadı (bildirim/alarm izinlerini kontrol edin)",
+  "monthShort": "{m}",
+  "@monthShort": {
+    "placeholders": {
+      "m": {}
+    }
+  },
+  "schStartsAt": "{time} başlar",
+  "@schStartsAt": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "schStartsAtDay": "{date} (tüm gün)",
+  "@schStartsAtDay": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "navSchedule": "Ajanda",
+  "navVault": "Kasa",
+  "privacyFirstAsk": "Bir dakikalık gizlilik kontrolü ister misiniz? (Yönetim → Gizlilik savunması)",
+  "privacyFirstAskGo": "Yap",
+  "privacyFirstAskLater": "Sonra",
+  "navManage": "Yönetim",
+  "navHealth": "Sağlık",
+  "navDashboard": "Genel bakış",
+  "navToday": "Bugün",
+  "cmdPaletteHint": "Kayıtlarda ara… (Ctrl+K)",
+  "cmdActionsHeader": "Komutlar",
+  "cmdRecordsHeader": "Kayıtlar",
+  "cmdNoResult": "Sonuç yok",
+  "cmdGoPrivacy": "Veri ve güvenlik",
+  "cmdGoSovereignty": "Veri egemenliği (dışa aktar/aktarım/çöp kutusu)",
+  "cmdGoCategory": "Kategori merkezi",
+  "paletteJumpGroup": "Git",
+  "paletteDomainSub": "etki alanı",
+  "paletteSettingsSub": "ayarlar",
+  "insightEnable": "İçgörü kartları",
+  "insightEnableDesc": "Yerel kural motoru (veriler cihazdan çıkmaz); varsayılan kapalı — açıldığında bulgular genel bakışta görünür",
+  "insightParamDeficit": "Üst üste açık veren aylar",
+  "insightParamShare": "Tek kategori payı %",
+  "insightParamPile": "Birikmiş gecikmiş ajanda",
+  "insightParamMeds": "İlaçların bitmesine kalan gün",
+  "insightSaved": "Parametreler kaydedildi ve uygulandı",
+  "insightParamsTitle": "İçgörü parametreleri",
+  "insRuleDeficit": "{cur} üst üste {n} ay açık verdi — harcama yapınızı gözden geçirin",
+  "@insRuleDeficit": {
+    "placeholders": {
+      "n": {},
+      "cur": {}
+    }
+  },
+  "insRuleShare": "«{cat}» bu ayın harcamalarının %{share}'i — oldukça yoğun",
+  "@insRuleShare": {
+    "placeholders": {
+      "cat": {},
+      "share": {}
+    }
+  },
+  "insRuleWarranty": "{n} eşyanın garantisi dolmak üzere — planlayın",
+  "@insRuleWarranty": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "insRuleBorrow": "{n} ödünç eşyanın iade tarihi geldi veya geçti",
+  "@insRuleBorrow": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "insRulePile": "{n} ajanda gecikmiş — temizleyin veya ertelein",
+  "@insRulePile": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "insRuleMeds": "{n} ilaç planı {days} gün içinde bitiyor",
+  "@insRuleMeds": {
+    "placeholders": {
+      "n": {},
+      "days": {}
+    }
+  },
+  "accountsSectionTitle": "Kayıt hesapları",
+  "sectionBooks": "Defterler",
+  "newBook": "Yeni defter",
+  "newBookHint": "örn. masraf, seyahat",
+  "sectionCategories": "Kategoriler",
+  "kindExpense": "Gider",
+  "kindIncome": "Gelir",
+  "categoryWithKind": "{name} ({kind})",
+  "addSubOf": "«{name}» alt kategorisi ekle",
+  "newSubUnder": "«{name}» altında yeni alt kategori",
+  "newTopCategory": "Yeni üst düzey kategori",
+  "categoryNameHint": "Kategori adı",
+  "nameHint": "Ad",
+  "renameCategory": "Kategoriyi yeniden adlandır",
+  "rename": "Yeniden adlandır",
+  "externalOnlyLedger": "Harici kaynaklar şimdilik yalnızca kayıt faturalarını destekliyor (eşya/hesaplar için Abscondix yedeklemesini kullanın)",
+  "xlsxLedgerSheetBad": "Kayıt sayfası tanınamadı (başlık eksik)",
+  "xlsxMergedSummary": "Eşya/hesap/defter/kategoriler birleştirildi: {merged} yazıldı, {skipped} korundu",
+  "@xlsxMergedSummary": {
+    "placeholders": {
+      "merged": {},
+      "skipped": {}
+    }
+  },
+  "fbTitle": "Hata bildir / geri bildirim",
+  "helpDocs": "Kullanım kılavuzu",
+  "apkDlTitle": "Yükleyiciyi indir (APK)",
+  "apkDlQrHint": "Doğrudan indirmek için başka bir cihazla tarayın",
+  "helpCheckUpdate": "Güncelle / yükleme paketini indir",
+  "helpFeedback": "Hata bildir / geri bildirim",
+  "helpAbout": "Hakkında",
+  "helpPrivacy": "Gizlilik politikası",
+  "termsTitle": "Hizmet Koşulları",
+  "termsSec1Title": "1. Hizmetin niteliği",
+  "termsSec1Body": "Abscondix; muhasebe, envanter, sağlık ve daha fazlası için kişisel ve ailevi kayıt araçları sunar. Verilerin varsayılan olarak cihazında kalır; eşitlemeyi etkinleştirdiğinde, bağlandığın sunucuya uçtan uca şifreli biçimde yüklenir ve sunucu içeriği çözemez.",
+  "termsSec2Title": "2. Hesap ve güvenlik",
+  "termsSec2Body": "Hesaplar e-posta ile kaydedilir. Ana parola verilerinin tek anahtarıdır: cihazdan asla çıkmaz ve biz onu kurtaramayız. Kullanılabilir bir kurtarma kodu olmadan kaybedersen, şifreli verilerin kurtarılamaz — bu uçtan uca şifrelemenin tasarım sonucudur. Ana parolanı ve kurtarma kodlarını güvenle sakla.",
+  "termsSec3Title": "3. Davranışın",
+  "termsSec3Body": "Hizmeti hukuka uygun kullanmayı ve yasadışı bilgi depolamamayı veya yaymamayı taahhüt edersin. Depoladığın içerikten ve yasallığından sen sorumlusun; uygulama bir kayıt aracıdır.",
+  "termsSec4Title": "4. Fikri mülkiyet",
+  "termsSec4Body": "Yazılım ve ilgili haklar geliştiriciye aittir. Açık kaynak bölümleri kendi lisanslarına tabidir. Depoladığın içerik senindir; üzerinde hiçbir hak talep etmiyoruz.",
+  "termsSec5Title": "5. Veriler ve yedekleme",
+  "termsSec5Body": "Verilerin senindir ve uygulamadan her zaman dışa aktarılabilir. Düzenli yedekleme önerilir. Yasaların izin verdiği ölçüde, cihaz kaybı, sistem arızası veya kaybolan parola kaynaklı veri kaybından sorumlu değiliz.",
+  "termsSec6Title": "6. Sorumluluk reddi",
+  "termsSec6Body": "Hizmet «olduğu gibi» sunulur. Sağlık alanındaki kayıtlar ve hatırlatmalar yalnızca bilgi düzenleme amaçlıdır; tıbbi tavsiye veya teşhis değildir — sağlık kararları için hekimlere danış. Yasaların izin verdiği en geniş ölçüde dolaylı zararlardan sorumlu değiliz.",
+  "termsSec7Title": "7. Hizmet değişiklikleri ve sonlandırma",
+  "termsSec7Body": "Hizmet, ürün geliştikçe değişebilir veya sonlandırılabilir. Barındırılan hizmet sonlandırılırsa önceden haber vereceğiz ve dışa aktarma yolu sunacağız; kendi sunucuna da her zaman geçebilirsin.",
+  "termsSec8Title": "8. Uygulanacak hukuk ve iletişim",
+  "termsSec8Body": "Bu koşullar geçerli hukuka tabidir. Koşullar veya hizmet hakkında soruların için support@abscondix.com adresine yaz.",
+  "helpLicenses": "Açık kaynak lisansları",
+  "helpChecking": "Güncellemeler kontrol ediliyor…",
+  "iosUpdateHint": "iOS'ta uygulama içi güncelleme henüz yok. Geliştirme aşamasında Mac'inizden yeniden kurun; App Store'da yayımlandıktan sonra güncellemeler mağazadan gelecek.",
+  "iosUpdateGoStore": "App Store'da aç",
+  "updStart": "İndirmeyi başlat",
+  "updBrowserDownload": "Tarayıcıda indir",
+  "updLater": "Sonra",
+  "updCancelDl": "İptal",
+  "updDownloading": "İndiriliyor",
+  "updVerifying": "Doğrulanıyor… (SHA256)",
+  "updReady": "İndirme tamamlandı ve doğrulandı, kuruluma hazır",
+  "updInstall": "Yükle",
+  "updNeedGrant": "Önce bu uygulamadan yüklemeye izin verin (sistem ayarları, yalnızca bir kez), sonra dönüp Yükle'ye dokunun",
+  "updGoSettings": "Ayarları aç",
+  "updVerifyFail": "Paket sağlaması başarısız (SHA256 uyuşmuyor); dosya silindi, sonra tekrar deneyin",
+  "updNoSha": "Sunucu paket sağlaması (SHA256) sağlamadı; yükleme reddedildi",
+  "updDownloadFail": "İndirme başarısız: {reason}",
+  "@updDownloadFail": {
+    "placeholders": {
+      "reason": {}
+    }
+  },
+  "updWebHint": "İndirme için tarayıcı açıldı; afterwards kendiniz kurun",
+  "helpUpdateAvailable": "Yeni sürüm {version} mevcut",
+  "@helpUpdateAvailable": {
+    "placeholders": {
+      "version": {}
+    }
+  },
+  "helpUpdateUpToDate": "Günceldesiniz ({version})",
+  "@helpUpdateUpToDate": {
+    "placeholders": {
+      "version": {}
+    }
+  },
+  "helpUpdateNotes": "Sürüm notları",
+  "helpUpdateNoInfo": "Güncelleme bilgisi alınamadı, sonra tekrar deneyin",
+  "helpUpdateNoServer": "Sunucu henüz yapılandırılmadı (önce Yönetim → Hesap)",
+  "helpUpdateFetchFail": "Sürüm bilgisi {base} adresinden alınamadı, tekrar deneyin",
+  "@helpUpdateFetchFail": {
+    "placeholders": {
+      "base": {}
+    }
+  },
+  "helpCurrentVersion": "Mevcut sürüm: {version}",
+  "@helpCurrentVersion": {
+    "placeholders": {
+      "version": {}
+    }
+  },
+  "helpLatestVersion": "En yeni sürüm: {version} (yükleyici)",
+  "@helpLatestVersion": {
+    "placeholders": {
+      "version": {}
+    }
+  },
+  "helpApkVersion": "Yükleyici sürümü: {version}",
+  "helpLocalNewer": "Mevcut sürüm yükleyiciden daha yeni (yerel/beta derleme — indirme gerekmez)",
+  "aboutTitle": "Hakkında",
+  "aboutAppName": "Abscondix",
+  "aboutVersion": "Sürüm",
+  "aboutBuild": "Derleme",
+  "aboutServer": "Sunucu",
+  "aboutE2ee": "Uçtan uca şifreleme",
+  "aboutE2eeOn": "etkin",
+  "aboutE2eeOff": "kapalı",
+  "helpDocIntroTitle": "Hızlı başlangıç",
+  "helpDocIntroBody": "Kutudan çıktığı gibi kullanılır; veriler varsayılan olarak yalnızca bu cihazda. Alt sekmeler: Kayıtlar / Eşyalar / Sağlık / Ajanda / Yönetim; sağ alttaki «＋» bir işlem kaydeder; rozetleri eşya, sağlık kaydı ve ajanda ekler.",
+  "helpDocLedgerTitle": "Kayıtlar",
+  "helpDocLedgerBody": "Çoklu defter, iki düzeyli kategoriler, gelir/gider/transfer/açılış/düzeltme; Alipay/WeChat/Qianji/Suishouji/JD'den CSV içe aktarma; fişleri OCR ile tara. Tutarlar kuruşuna kadar kesin, geçmiş yalnızca eklemelidir.",
+  "helpDocItemsTitle": "Eşyalar",
+  "helpDocItemsBody": "Fiziksel ve sanal eşyaları kaydedin: kategori ağacı, konum sözlüğü, garanti ve poliçe hatırlatmaları, abonelik algılama; fotoğraflar uçtan uca şifreli eşitlenir.",
+  "helpDocHealthTitle": "Sağlık kayıtları",
+  "helpDocHealthBody": "Muayeneler, kontroller, ilaçlar, göstergeler; kimlik fotoğrafları ve kontrol randevusu bağlantıları. İlk kullanımda onay gerekir.",
+  "helpDocScheduleTitle": "Ajanda ve hatırlatmalar",
+  "helpDocScheduleBody": "Liste görünümü (gecikmiş/bugün/yaklaşan/bitti), yineleme kuralları, tamam işareti ve anlık bildirimler (isteğe bağlı ses).",
+  "helpDocVaultTitle": "Kasa",
+  "helpDocVaultBody": "Şifreleri, kimlik belgelerini, TOTP kodlarını, banka kartlarını, SSH anahtarlarını saklayın; TOTP tamamen cihazda hesaplanır, anahtarlar cihazdan çıkmaz.",
+  "helpDocAccountsTitle": "Hesaplar ve para birimleri",
+  "helpDocAccountsBody": "Birden çok hesap ve para birimini yönetin: transferler, banyaklık anlık görüntüleri, döviz çevirimi; tutarlar en küçük para biriminde saklanır.",
+  "helpDocSyncTitle": "Eşitleme ve uçtan uca şifreleme",
+  "helpDocSyncBody": "Varsayılan olarak çevrimdışı çalışır. E2EE açıkken sunucuya yüklenen her şey şifreli kalır (sunucu düz metni görmez). Ana parolanızı ve 12 kelimelik kurtarma kodunuzu güvende tutun; kurtarma kodu unutulan parolayı sıfırlar.",
+  "helpDocFamilyTitle": "Aile paylaşımı ve veri egemenliği",
+  "helpDocFamilyBody": "Bir aile grubu oluşturun; defterleri, eşyaları, ajandayı ve fotoğrafları tüm-etki alanı/kategori/tek kayıt bazında paylaşın. Dışa/içe aktarma, çöp kutusu ve denetim: Yönetim → Veri.",
+  "helpPrivIntroTitle": "İlkeler",
+  "helpPrivIntroBody": "Abscondix veri asgariyeti ve gizlilik önceliğini benimser: gereksiz toplama, mümkünse cihazda işle.",
+  "helpPrivCollectTitle": "Neleri topluyoruz",
+  "helpPrivCollectBody": "Yalnızca kayıt olup eşitlemeyi açtığınızda, uçtan uca şifreli veri resmî sunucuya yüklenir; sunucu onu çözemez. Bu uygulamada üçüncü taraf analitik veya reklam SDK'sı yoktur.",
+  "helpPrivLocalTitle": "Yerel veriler",
+  "e2eePassLabel": "Ana parola (en az 8 karakter)",
+  "e2eeNewPassLabel": "Yeni parola (en az 8 karakter)",
+  "e2eeOldPassLabel": "Mevcut parola",
+  "e2eePassConfirmLabel": "Onaylamak için tekrar girin",
+  "e2eeEnableDesc": "Etkinleştirildikten sonra sunucu yalnızca şifreli veriyi ve eşitleme üst verisini (zaman/silme işaretleri) saklar; içeriği görmez. Etkinleştirmede 12 kelimelik bir kurtarma kodu üretilir; not edin. Unutulan parola kurtarma koduyla sıfırlanabilir.",
+  "syncE2eeKeyMissing": "E2EE anahtarı yok — önce geri yükleyin",
+  "syncPlaintextDisabled": "Düz metin eşitleme kapalı: önce aşağıdan E2EE'yi etkinleştirin, sonra eşitleyin (veriler uçtan uca şifrelenir)",
+  "bkNeedKeyTitle": "Şifrelemeyi geri yükle",
+  "bkNeedKeyBody": "Bulut yedeklemesinin şifresini çözmek ana parola gerektirir (yalnızca bu cihazda kullanılır, asla yüklenmez).",
+  "manageGroupLedger": "Kayıtlar",
+  "dataImportTitle": "İçe aktar",
+  "dataImportTile": "Veri içe aktar",
+  "dataImportSub": "Abscondix veritabanı (JSON/ZIP/XLSX) — yedek geri yükleme ve göç",
+  "dataExportTitle": "Dışa aktar",
+  "accQuotaManage": "Plan ve kota",
+  "accStatusServer": "Sunucu",
+  "accStatusUser": "Kullanıcı",
+  "accStatusSync": "Eşitleme",
+  "accStatusE2ee": "Şifreleme",
+  "accE2eeMismatch": "Bazı şifreli veriler çözülemiyor",
+  "accE2eeMismatchHint": "Sunucudaki {n} satır bu cihazın anahtarıyla çözülemiyor. İki olasılık: ① cihaz yeni ya da ana parolayı başka cihazda değiştiniz — aşağıdan «Ana parola ile kilidi aç»a dokunun; ② bunlar eski ana parolayla şifrelenmiş eski satırlar — hiçbir parola açamaz (diğer veriler etkilenmez); «Eski satırları yoksay»a dokunun.",
+  "@accE2eeMismatchHint": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "accE2eeRecoverBtn": "Ana parola ile kilidi aç",
+  "accE2eeRecoverTitle": "Ana parolayı girin",
+  "accE2eeRecoverHint": "Bu hesabın ana parolasını girin (şifreleme ilk etkinleştirildiğinde belirlenen). Cihaz şifre çözme anahtarını yeniden üretir; yerel anahtar işe yaramazsa sunucudaki anahtar zarfı otomatik kullanılır.",
+  "accE2eeRecoverDone": "Kilit açıldı, eşitleniyor…",
+  "accStatusTier": "Plan",
+  "accStatusUsage": "Toplam kullanım",
+  "accStatusQuota": "Kota",
+  "entQuotaUnlimited": "Sınırsız",
+  "entQuotaGb": "{gb} GB",
+  "@entQuotaGb": {
+    "placeholders": {
+      "gb": {}
+    }
+  },
+  "e2eeEnabledToast": "Uçtan uca şifreleme etkin",
+  "entSection": "Üyelik ve kota",
+  "entTierFree": "Ücretsiz",
+  "entTierPro": "Pro",
+  "entTierFounder": "Kurucu üye",
+  "entQuotaLabel": "Depolama kapasitesi: {gb} GB",
+  "@entQuotaLabel": {
+    "placeholders": {
+      "gb": {}
+    }
+  },
+  "entRestore": "Satın almayı geri yükle",
+  "entReceiptLabel": "Web makbuzu (base64 bilet)",
+  "entRestored": "Geri yüklendi",
+  "entEditQuota": "Kotayı ayarla",
+  "entEditQuotaHint": "Kendi depolama kapasitesi üst sınırınızı belirleyin (tam GB; iptal için boş). Şifreli kayıtlar, fotoğraflar ve yedekler birlikte sayılır.",
+  "entQuotaGbLabel": "Kota (GB)",
+  "entQuotaReset": "Varsayılana dön",
+  "entPrivacyPromise": "Dışa aktarma, şifreleme ve silme sonsuza dek ücretsiz — gizliliğin özü asla ücret duvarına girmeyecek.",
+  "bkSection": "Bulut yedekleme (E2EE)",
+  "bkAuto": "Otomatik yedekleme (günlük, açılışta kontrol)",
+  "bkNever": "Hiç yedeklenmedi",
+  "bkLast": "Son yedekleme: {time}",
+  "@bkLast": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "bkBackupNow": "Şimdi yedekle",
+  "bkRestore": "Yedekten geri yükle…",
+  "bkPrivacyNote": "Yedekler uçtan uca şifreli yüklenir; sunucu yalnızca şifreli veriyi görür. Geri yükleme hiçbir zaman kotayla sınırlanmaz.",
+  "bkDone": "Yedekleme bitti: {kb} KB ({pruned} eski sürüm budandı)",
+  "@bkDone": {
+    "placeholders": {
+      "kb": {},
+      "pruned": {}
+    }
+  },
+  "bkQuotaTitle": "Depolama kapasitesi doldu",
+  "bkQuotaBody": "Kota {quota} GB, kullanılan {used} GB (kayıtlar/fotoğraflar/yedekler birleşik). Planı yükseltin veya üyelikten özel sınırınızı ayarlayın.",
+  "@bkQuotaBody": {
+    "placeholders": {
+      "quota": {},
+      "used": {}
+    }
+  },
+  "bkQuotaGoEnt": "Üyeliğe git",
+  "bkNoVersions": "Sunucuda henüz yedek sürümü yok",
+  "bkPickVersion": "Geri yüklenecek sürümü seçin",
+  "bkRestoreConfirmTitle": "Yedek geri yüklensin mi?",
+  "bkRestoreConfirmBody": "Yedek içeriği yerel veritabanına birleştirilecek (hiçbir şey silinmez; aynı adlı satırlarda en güncel updated_at kazanır).",
+  "bkRestored": "Geri yükleme bitti: {n} satır eklendi/güncellendi",
+  "@bkRestored": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "pvSection": "Gizlilik savunması",
+  "pvBreachTitle": "E-posta ihlal kontrolü (HIBP)",
+  "pvBreachDesc": "İhlal kontrolleri doğrudan haveibeenpwned.com'a gider (BYOK: kendi API anahtarınız) — Abscondix sunucusu görmez. Yalnızca manuel tetiklenir, arka plan taraması yok.",
+  "pvKeyOn": "API anahtarı yapılandırıldı (sorgular doğrudan HIBP'ye)",
+  "pvKeyOff": "HIBP API anahtarı yok — ihlal kontrolü kullanılamaz",
+  "pvKeyLabel": "HIBP API anahtarı",
+  "pvKeySave": "Kaydet",
+  "pvKeyClear": "Temizle",
+  "pvKeyHint": "Anahtarı haveibeenpwned.com/API/Key adresinden alın (abonelik $3,95/ay'dan itibaren); yalnızca cihazın güvenli deposunda saklanır, istekler cihazdan doğrudan HIBP'ye gider.",
+  "pvNoKey": "HIBP API anahtarı yapılandırılmamış — önce yukarıya kendi anahtarınızı girin (kılavuza bakın)",
+  "pvBreachMissingNoKey": "Puan ihlal boyutunu dışlıyor (HIBP anahtarı yok) — yapılandırıp kontrol edin.",
+  "pvNotChecked": "Kontrol edilmedi — satıra dokunun",
+  "pvBreachCount": "{n} veri ihlalinde bulundu",
+  "@pvBreachCount": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "pvAddEmailLabel": "E-posta ekle",
+  "pvAdd": "Ekle",
+  "pvCheckAll": "Tüm e-postaları kontrol et",
+  "pvCheckFailed": "Kontrol başarısız: {msg}",
+  "@pvCheckFailed": {
+    "placeholders": {
+      "msg": {}
+    }
+  },
+  "pvQuizTitle": "Kendi değerlendirmeniz",
+  "pvQAuthCount": "Aktif üçüncü taraf yetkileri sayısı (uygulama/site/cihaz)",
+  "pvQDeviceLevel": "Cihaz izinlerini kontrol etme alışkanlığı",
+  "pvDevLevel0": "Asla",
+  "pvDevLevel1": "Ara sıra",
+  "pvDevLevel2": "Sorun olunca",
+  "exportXlsxRangeNote": "Zaman aralığı yalnızca kayıt sayfası için geçerlidir; diğer sayfalar her zaman tamdır.",
+  "exportRangePrecisionNote": "Saniyeye kadar hassas, yerel saat diliminizde yorumlanır ({tz})",
+  "@exportRangePrecisionNote": {
+    "placeholders": {
+      "tz": {}
+    }
+  },
+  "exportDeleteOne": "Bu kaydı sil",
+  "backupFileLabel": "Abscondix yedek dosyası (json/xlsx)",
+  "importBackupTab": "Abscondix yedeğini içe aktar",
+  "importExternalTab": "Harici faturaları içe aktar",
+  "importZipTitle": "Abscondix veri paketi (zip)",
+  "importZipModeFull": "Tam paket",
+  "importZipModeDataOnly": "Yalnızca veri",
+  "importZipDomainsN": "{n} etki alanı",
+  "@importZipDomainsN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "importZipFilesN": "{n} ek",
+  "@importZipFilesN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "importZipAllNote": "Paketteki tüm etki alanlarını geri yükler (birleştirme semantiği: yalnızca ekleme veya güncelleme, yerel veri silinmez).",
+  "pickBackupFile": "Yedek dosyası seçin (.zip / .json / .xlsx)",
+  "pickBackupHint": "Yönetim → Verileri dışa aktar'dan paket (zip) / JSON / Excel. Önce dosyayı seçin, sonra geri yüklenecekleri işaretleyin.",
+  "importPickDomains": "İçe aktarılacakları seçin",
+  "domainLedgerSubJ": "Defterler, kategoriler, tüm işlemler (transfer/düzeltme dahil)",
+  "domainLedgerSubX": "Defterler, kategoriler + kayıt sayfası (işlemler önizlemeden geçer)",
+  "importApply": "Geri yüklemeyi başlat",
+  "importBackupNote": "Birleştirme semantiği: aynı adlı satırlarda en yeni kazanır; mevcut veri silinmez.",
+  "helpPrivLocalBody": "Veriler yerel veritabanında durur; tam veritabanı şifrelemesi açıkken şifreli yazılır. Veri bölümünden dilediğiniz an dışa aktarabilir veya silebilirsiniz.",
+  "helpPrivCloudTitle": "Bulut ve hesap",
+  "helpPrivCloudBody": "Hesap jetonu ve ana parola hesabı tanımlar ve verilerin şifresini çözer; ana parola asla cihazdan çıkmaz (anahtarlar yerel türetilir). Uygulama içi geri bildirim (metin + ekran görüntüsü) yalnızca siz gönderdiğinizde sunucu yöneticisine gider — üçüncü taraf e-postası yok. Geri bildirim e-postaları yalnızca sen gönderdiğinde destek kutusuna ulaşır — eşitleme sunucusunu kullanmaz.",
+  "helpPrivThirdTitle": "Üçüncü taraflar ve paylaşım",
+  "helpPrivThirdBody": "Verilerinizi asla üçüncü taraflara satmıyor veya paylaşmıyoruz; aile paylaşımı yalnızca katıldığınız grup üyelerine görünür.",
+  "helpPrivOcrTitle": "Tanıma kalitesi geri bildirimi",
+  "helpPrivOcrBody": "Fotoğraf tanıma cihazında çalışır; tanınan içerik asla otomatik yüklenmez. «Hatalı mı? Geliştirmemize yardım et» aracılığıyla aktif olarak geri bildirim e-postası gönderirsen, içeriği (eklediğin belge fotoğrafları dahil) yalnızca tanıma algoritmasını geliştirmek için okunur. Göndermeden önce ekleri gözden geçirebilir veya kaldırabilirsin.",
+  "helpPrivRightsTitle": "Haklarınız",
+  "helpPrivRightsBody": "Verilerinizi dilediğiniz an dışa aktarabilir, değiştirebilir veya silebilir; hesabı da silebilirsiniz (sunucudaki veriler de silinir).",
+  "helpPrivContactTitle": "Bize ulaşın",
+  "helpPrivContactBody": "Gizlilikle ilgili sorularınız için Geri Bildirim bölümünden bize ulaşın.",
+  "exportRun": "Dışa aktar",
+  "exportReadyHint": "Yerel dosya oluşturmak için Dışa Aktar'a dokunun",
+  "exportDone": "Dışa aktarma tamamlandı",
+  "exportFileName": "Dosya adı",
+  "exportFileSize": "Boyut",
+  "exportRowCount": "Satır",
+  "exportSavedTo": "Kayıt yeri",
+  "exportJsonNote": "Veri paketi tam bir yedektir: tüm alanlar ve yumuşak-silinmiş kayıtlar; sıkıştırmayı açıp görüntüleyebilir veya İçe Aktar sayfasından dilediğiniz an geri yükleyebilirsiniz.",
+  "exportCsvNote": "CSV taşınabilirdir: yalnızca gelir/gider satırları geri okunabilir; transfer/düzeltme satırları yalnızca inceleme içindir. Tam yedek için JSON kullanın.",
+  "exportAuditNote": "Bu dışa aktarma yerel denetim günlüğüne kaydedildi (Yönetim → Dışa aktarma denetimi).",
+  "exportAuditTitle": "Dışa aktarma denetimi",
+  "exportAuditEmpty": "Henüz veri çıkış kaydı yok",
+  "exportClearAudit": "Tüm kayıtları sil",
+  "exportClearConfirm": "Tüm dışa aktarma denetim kayıtları silinsin mi?",
+  "e2eeOn": "etkin",
+  "e2eeEnableBtn": "Ana parolayı belirle ve etkinleştir",
+  "e2eeChangePassBtn": "Parolayı değiştir",
+  "accRecoveryEntry": "Kurtarma kodu",
+  "accNewDeviceLogin": "Yeni cihazda oturum",
+  "accRecoveryStatus": "Kurtarma kodu",
+  "accRecoveryOn": "üretilmiş",
+  "accRecoveryOnHint": "Üretilmiş, görüntülenemez; yeniden üretmek için dokunun",
+  "accRecoveryCannotView": "Kurtarma kodu yalnızca üretildiğinde bir kez gösterilir. Sunucu yalnızca şifreli zarfı saklar; bu yüzden onu üreten cihaz dahil hiçbir cihaz kelimeleri tekrar gösteremez.",
+  "accRecoveryOff": "üretilmemiş",
+  "accRecoveryOffHint": "Henüz kurtarma kodu yok. Kayıp ana parola kurtarılamaz — şimdi üretin.",
+  "accRecoveryGenerate": "Kurtarma kodu üret",
+  "accRecoveryRegenerate": "Kurtarma kodunu yeniden üret",
+  "accRecoveryRegenConfirm": "Yeniden üretim eski kodu anında geçersiz kılar. Devam edilsin mi?",
+  "accRecoveryTitle": "Kurtarma kodu (not edin)",
+  "accRecoveryHint": "Kod yalnızca bir kez gösterilir — not edip güvenle saklayın; ana parolayı kaybederseniz verilerinizi kurtarır.",
+  "accRecoveryCopy": "Kopyala",
+  "accRecoveryCopied": "Kopyalandı",
+  "accRecoveryDone": "Not ettim",
+  "accRecoveryVerify": "Notu doğrula",
+  "accRecoveryVerifyTitle": "Kurtarma kodu doğrulama",
+  "accRecoveryVerifyHint": "12 kelimeyi sırayla yeniden girin; isteğe bağlı, yalnızca notun doğru olduğunu teyit için.",
+  "accRecoveryVerifyOk": "Kurtarma kodu doğrulandı",
+  "accRecoveryVerifyFail": "Kod uyuşmuyor — kontrol edip tekrar deneyin",
+  "accRecoveryUse": "Kodla kurtar",
+  "accRecoveryUseHint": "12 kelimeyi girin, sonra yeni bir ana parola belirleyin.",
+  "accRecoveryCodeLabel": "Kurtarma kodu (12 kelime)",
+  "accRecoveryNewPass": "Yeni ana parola (en az 8 karakter)",
+  "accRecoveryNewPassConfirm": "Yeni ana parolayı onaylayın",
+  "accRecoveryPassMismatch": "Girilen parolalar uyuşmuyor",
+  "accRecoveryRestored": "Kurtarıldı — yeni ana parola belirlendi",
+  "accRecoveryNeedPass": "Kurtarma kodu üretmek için mevcut ana parolayı girin",
+  "accRecoveryUploadWarn": "Kod sunucuya yüklenemedi; Hesap sayfasından tekrar deneyin.",
+  "pvDevLevel3": "Düzenli kontrol ederim",
+  "pvQEmail2fa": "Ana e-postada 2FA açık",
+  "pvQPasswordManager": "Şifre yöneticisi kullanıyorum",
+  "pvRDevice": "İzin kontrol alışkanlığı yetersiz",
+  "pvShareHint": "Gizlilik puanınızın ekran görüntüsünü alın ve paylaşın",
+  "importBill": "Faturaları içe aktar (Alipay/WeChat CSV)",
+  "language": "Dil",
+  "layoutLockedItem": "Zorunlu",
+  "bellPreview": "Önizleme",
+  "signOutTitle": "Oturumu kapat",
+  "signOutConfirm": "Oturum kapatılırken önce sunucuyla eşitleme durumu doğrulanır: eşitlenmişse tüm yerel veriler silinir (sunucu kopyası kalır); değilse kilitleyebilir veya eşitlenmemiş verileri kaybederek çıkabilirsiniz.",
+  "signOutSyncChecking": "Sunucuyla eşitleme durumu doğrulanıyor…",
+  "signOutWipeConfirm": "Verileriniz sunucuyla eşitlendi. Oturumu kapatmak bu cihazdaki TÜM yerel verileri silecek (sunucu kopyası kalır). Cihazı tekrar kullanmak için oturum açıp eşitleyin. Çıkılsın mı?",
+  "signOutUnsyncedBody": "Bazı veriler sunucuya eşitlenmedi (eşitleme hatası veya yüklenmemiş fotoğraflar). Şimdi çıkmak bu verileri kalıcı olarak kaybettirir. Önce kilitleyip eşitleme bitince çıkabilirsiniz.",
+  "signOutNoServerBody": "Eşitleme sunucusu yapılandırılmadı; yerel verilerin bulut kopyası yok. Şimdi çıkmak her şeyi kalıcı olarak kaybettirir. Önce kilitleyip eşitlemeyi yapılandırıp sonra çıkabilirsiniz.",
+  "signOutLockBtn": "Kilitle (verileri sakla)",
+  "signOutLockedToast": "Kilitlendi; veriler saklandı. Başarılı eşitlemeden sonra tekrar çıkın",
+  "signOutExitAnywayBtn": "Yine de çık (eşitlenmemiş verileri kaybet)",
+  "signOutLoseConfirm": "Eşitlenmemiş veriler kalıcı olarak kaybolacak. Yine de çıkılsın mı?",
+  "gateRecoverWithCode": "Kurtarma koduyla kurtar (parolayı unuttum)",
+  "accRecoveryVerifyFailRetryTitle": "Doğrulama başarısız",
+  "accRecoveryVerifyFailRetry": "Kod uyuşmuyor — yanlış not alınmış olabilir. Kontrol için tekrar gösterilsin mi?",
+  "accRecoveryVerifyReshow": "Tekrar göster",
+  "screenshotAllowTitle": "Ekran görüntüsüne izin ver",
+  "screenshotAllowSub": "Varsayılan kapalı: Android ekran görüntüsü/kayıtı engeller; iOS kayıt sırasında maske gösterir. Açıkken içerim yakalanabilir (kasanın düz metni görünürken koruma yine zorunludur).",
+  "accSwitchUseRecovery": "Parolayı mı unuttunuz? Kodla kurtarın",
+  "accSwitchNeedUrlToken": "Kurtarma yolu önce sunucu adresini ve hesap jetonunu gerektirir",
+  "accSwitchRecovered": "Kodla kurtarıldı; yeni ana parola belirlendi",
+  "screenCaptureMask": "Ekran kaydı algılandı — kayıt durana kadar içerik gizli",
+  "wipeLocalTitle": "Fabrika ayarlarına dön",
+  "wipeLocalDone": "Yeni kurulum durumuna döndürüldü",
+  "wipeInProgress": "Yerel veriler temizleniyor, lütfen bekleyin…",
+  "wipeFailed": "Temizleme başarısız: {e}\nLütfen tekrar deneyin (kısmî durum kalmaz)",
+  "@wipeFailed": {
+    "placeholders": {
+      "e": {}
+    }
+  },
+  "wipeLocalFailed": "Fabrika ayarına dönme başarısız: {err}",
+  "@wipeLocalFailed": {
+    "placeholders": {
+      "err": {}
+    }
+  },
+  "regPartialTitle": "Hesap oluşturuldu, şifreleme etkin değil",
+  "regPartialBody": "Kayıt tamamlanmadı: {err}\n\nHesabınız oluşturuldu (jeton kaydedildi) ancak şifreleme anahtarı etkin değil. Hesap yönetiminde «Parolayı belirle ve etkinleştir»e dokunun; o zamana kadar cihaz taşıma QR'u kullanılamaz.",
+  "@regPartialBody": {
+    "placeholders": {
+      "err": {}
+    }
+  },
+  "cfgQrNeedE2ee": "Şifreleme etkinleşene kadar taşıma QR'u yok — önce «Parolayı belirle ve etkinleştir»",
+  "layoutUseDefault": "Varsayılan düzen",
+  "catTabExamKinds": "Tetkik türleri",
+  "catTabMetricKinds": "Gösterge türleri",
+  "kindListAdd": "Tür ekle",
+  "kindRemoveTitle": "Türü sil",
+  "kindDeleteAction": "Sil",
+  "kindRemoveConfirm": "Silinen türler açılır listelerden kaybolur; geçmiş eski değerleri gösterir. Silinsin mi?",
+  "kindListHint": "Tür sözlüğü (eşitlenir): eklenen türler ilgili form açılır listelerinde görünür.",
+  "kindIdSubtitle": "id {id} (yeniden adlandırma kayıtlı veriyi etkilemez)",
+  "kindNewNameLabel": "Yeni ad",
+  "catTabLocations": "Konumlar",
+  "locAddRoom": "Yeni oda",
+  "locAddSpot": "Saklama önerisi ekle",
+  "locAddSpotOf": "«{room}» altına saklama önerisi ekle",
+  "locRemoveRoom": "Odayı sil",
+  "locRemoveRoomConfirm": "«{room}» odası silinince saklama önerileri de silinir (kayıtlı eşyaların konum değerleri etkilenmez). Silinsin mi?",
+  "locRemoveSpot": "Saklama önerisini sil",
+  "locRemoveSpotConfirm": "«{spot}» saklama önerisi silinsin mi? (kayıtlı eşyaların konum değerleri etkilenmez)",
+  "locDictHint": "Konum sözlüğü (iki düzeyli öneri): yalnızca form önerileri; silme kayıtlı eşyaları etkilemez.",
+  "appLockedHint": "Kilitli — tüm verileri açmak için ana parolayı girin",
+  "appUnlock": "Kilidi aç",
+  "newCategoryInline": "Yeni kategori",
+  "themeTitle": "Tema",
+  "themeAuto": "Sistemi izle",
+  "themeClassic": "Klasik koyu",
+  "themeLight": "Açık",
+  "themeInk": "Mürekkep",
+  "themeCeladon": "Seladon",
+  "bellSwitchTitle": "Hatırlatma zili",
+  "bellSwitchSubtitle": "Hatırlatma anında çalar; bildirime dokunun veya uygulamayı açınca durur (sistem alarm ses akışı)",
+  "followSystem": "Sistemi izle",
+  "notTranslated": "Henüz çevrilmedi",
+  "sectionAccounts": "Hesaplar",
+  "accountNew": "Yeni hesap",
+  "accountEdit": "Hesabı düzenle",
+  "accountName": "Hesap adı",
+  "kindSavings": "Tasarruf",
+  "kindCredit": "Kredi kartı",
+  "kindVirtualWallet": "Sanal cüzdan",
+  "accountCurrency": "Para birimi",
+  "accountInstitution": "Kurum (isteğe bağlı)",
+  "initialBalance": "Açılış bakiyesi (CNY, negatif olabilir)",
+  "targetBalance": "Hedef bakiye (fark düzeltme kaydı olarak yazılır)",
+  "accBalanceInvalid": "Geçersiz bakiye biçimi (eksi olabilir, en fazla 2 basamak)",
+  "accountDeleteTitle": "Hesabı sil",
+  "accountDeleteConfirm": "«{name}» silinsin mi?\nİşlemleri kalır (hesap alanı boşaltılır); açılış bakiyesi satırı da silinir.",
+  "exportDomainAccounts": "Hesaplar",
+  "exportDomainSchedule": "Ajanlar",
+  "exportDomainHealth": "Sağlık",
+  "exportDomainVault": "Kasa",
+  "exportDomainVaultSub": "Kimlik bilgileri hassastır: düz metin olarak dışa aktarılır, dosyayı güvende tutun",
+  "exportDomainChecklists": "Listeler",
+  "exportDomainPlaceFavs": "Favori konumlar",
+  "exportDomainNotes": "Hızlı notlar",
+  "exportDomainAlbum": "Albüm",
+  "exportPackModeTitle": "Paket içeriği",
+  "exportPackModeFull": "Tam paket (önerilir)",
+  "exportPackModeFullSub": "Veriler + foto/ek dosyaları; zip içinde çevrimdışı okunabilir rapor",
+  "exportPackModeDataOnly": "Yalnızca veri",
+  "exportPackModeDataOnlySub": "Yalnızca veri satırları; foto/ek yok (daha küçük)",
+  "exportVaultConfirmTitle": "Kasa dışa aktarılsın mı?",
+  "exportVaultConfirmBody": "Kasadaki kimlik bilgileri düz metin olarak dışa aktarılır — dosyaya sahip herkes okuyabilir. Dahil edilsin mi?",
+  "exportXlsxDomainNote": "Excel yalnızca kayıtlar ve eşyalar etki alanlarını destekler; diğerleri atlanır",
+  "exportXlsxNoDomain": "Excel yalnızca kayıtlar ve eşyalar — en az birini seçin",
+  "exportTimeRange": "Zaman aralığı",
+  "exportAllTime": "Tüm zamanlar",
+  "exportCustomRange": "Özel aralık",
+  "exportRangeLedgerOnly": "Zaman filtresi yalnızca kayıt işlemlerine uygulanır",
+  "exportRangeRequired": "Özel aralık için önce başlangıç/bitiş tarihi seçin",
+  "exportFrom": "Başlangıç",
+  "exportTo": "Bitiş",
+  "exportStepFormat": "2. Biçim",
+  "exportFormatJson": "Veri paketi (tam zip yedeği)",
+  "exportFormatJsonSub": "Veriler + foto/ekler ve okunabilir rapor; İçe Aktar sayfasından tamamen geri yüklenebilir",
+  "exportFormatCsv": "CSV (taşınabilir kayıtlar)",
+  "exportFormatCsvSub": "Gelir/gider satırları; fatura içe aktarıcı tarafından geri okunabilir",
+  "exportCsvLedgerOnly": "CSV yalnızca kayıt etki alanını dışa aktarır (transfer/düzeltme sayılmayan satır olarak)",
+  "exportFormatXlsx": "Tam Excel (.xlsx)",
+  "exportFormatXlsxSub": "Tek dosya, çok sayfa: kayıtlar/defterler/kategoriler/hesaplar/eşyalar — okunabilir ve geri içe aktarılabilir",
+  "pvQAutolock": "Cihazda otomatik kilit açık",
+  "pvQBackupHabit": "Düzenli yedekleme alışkanlığı",
+  "pvQPublicWifi": "Herkese açık Wi-Fi'da hassas işlemlerde dikkatli",
+  "pvQBonus": "Uygulama dışında veri yedeği var (+5)",
+  "pvCompute": "Gizlilik puanını hesapla",
+  "pvGradeExcellent": "Mükemmel",
+  "pvGradeGood": "İyi",
+  "pvGradePass": "Geçer",
+  "pvGradeRisk": "Riskli",
+  "pvCompare": "Önce {last} → şimdi {now}",
+  "@pvCompare": {
+    "placeholders": {
+      "last": {},
+      "now": {}
+    }
+  },
+  "pvMissing": "Ölçülmedi: {dims} (diğer boyutlar normalize edildi)",
+  "@pvMissing": {
+    "placeholders": {
+      "dims": {}
+    }
+  },
+  "pvDimBreach": "İhlaller",
+  "pvDimAuth": "Yetkiler",
+  "pvDimDevice": "Cihaz",
+  "pvDimBehavior": "Davranış",
+  "pvRBreaches": "E-posta ihlal veritabanlarında bulundu",
+  "pvRHighRisk": "Yüksek riskli platform ihlalleri var",
+  "pvRAuth": "Çok fazla aktif yetki",
+  "toastAccountNameRequired": "Hesap adı gerekli",
+  "setInitialBalance": "Açılış bakiyesi",
+  "accountPicker": "Hesap",
+  "uncategorizedFunds": "Kategorisiz",
+  "transferTab": "Transfer",
+  "transferFromAmount": "Tutar ({symbol}) *",
+  "@transferFromAmount": {
+    "placeholders": {
+      "symbol": {}
+    }
+  },
+  "initialBalanceRow": "Açılış bakiyesi",
+  "balanceAdjustRow": "Bakiye düzeltmesi",
+  "balanceInline": "Bakiye {amount}",
+  "@balanceInline": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "transferToLine": "{name} hesabına transfer",
+  "rateInvalid": "Geçersiz kur (pozitif olmalı)",
+  "transferRateLabel": "Kur (1 {from} = {to})",
+  "transferRateHint": "Günün kuru varsa otomatik dolar; düzenlenebilir",
+  "transferReceiveEstimate": "Alınacak ≈ {symbol}{amount}",
+  "transferFrom": "Gönderen hesap",
+  "transferTo": "Alıcı hesap",
+  "transferSameAccount": "Gönderen ve alıcı hesap aynı olamaz",
+  "transferDone": "Şifreli paket oluşturuldu: {filename}",
+  "emptyMonth": "Bu ay kayıt yok. Eklemek için +'ya dokunun",
+  "amountInvalid": "Geçersiz tutar (en fazla 2 basamak)",
+  "pickCategoryFirst": "Önce kategori seçin",
+  "amountLabel": "Tutar (CNY)",
+  "noteOptional": "Not (isteğe bağlı)",
+  "today": "Bugün",
+  "save": "Kaydet",
+  "yearLabel": "{year}",
+  "balance": "Bakiye",
+  "ledgerSummaryIncome": "Gelir",
+  "ledgerSummaryExpense": "Gider",
+  "ledgerHeroSub": "{month} · {book} · {count} defter",
+  "ledgerDomainSettings": "Kayıt ayarları",
+  "ledgerBookAll": "Tümü",
+  "ledgerDomainBooks": "Defterler · hesaplar · kategoriler",
+  "ledgerDomainBooksSub": "Defter, hesap ve kategorileri yönetin",
+  "itemsSegVault": "Kasa {n}",
+  "@itemsSegVault": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "itemsDomainSettings": "Eşya ayarları",
+  "itemsDomainCats": "Eşya kategorileri ve konumlar",
+  "itemsDomainCatsSub": "Eşya kategorilerini ve konum sözlüğünü yönetin",
+  "todayHeroTitle": "Bugün",
+  "todayHeroSub": "{date} · {n} görev · {m} takip",
+  "@todayHeroSub": {
+    "placeholders": {
+      "date": {},
+      "n": {},
+      "m": {}
+    }
+  },
+  "todayDigestExpense": "Bu ayın harcaması: {amount}",
+  "@todayDigestExpense": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "todayTodoSummary": "Bugün {n} yapılacak ({m} gecikmiş)",
+  "@todayTodoSummary": {
+    "placeholders": {
+      "n": {
+        "type": "num"
+      },
+      "m": {
+        "type": "num"
+      }
+    }
+  },
+  "todayViewAll": "Tümünü gör (Ajanda)",
+  "todayDigestRemind": "{n} eşya hatırlatması",
+  "@todayDigestRemind": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "segChecklist": "Listeler",
+  "segForget": "Notlar",
+  "paletteSearchBtn": "Ara",
+  "paletteRecordGroup": "Veri",
+  "paletteRecordSub": "kayıt",
+  "setGroupAccountData": "Hesap ve veri",
+  "setGroupMe": "Hesap",
+  "setGroupMyData": "Veri",
+  "accDangerZone": "Tehlikeli bölge",
+  "autoLockTitle": "Otomatik kilit",
+  "autoLockEnable": "Otomatik kilit",
+  "autoLockOnPause": "Uygulamadan çıkınca kilitle",
+  "autoLockOnSystemLock": "Ekran kilitlendiğinde kilitle",
+  "autoLockIdleLabel": "Boştayken kilitle (uygulama açık ama kullanılmıyor)",
+  "autoLockIdleNever": "Asla",
+  "autoLockIdleMinutes": "{n} dk",
+  "@autoLockIdleMinutes": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "autoLockIdleCustom": "Özel",
+  "autoLockIdleMinUnit": "dk",
+  "bioUnlockTitle": "Biyometrik hızlı kilit açma",
+  "bioUnlockSub": "Ana parola yerine parmak izi/yüz (yalnızca açma anahtarı saklanır, parolanın kendisi değil)",
+  "bioUnlockNoLockHint": "Hiçbir otomatik kilit etkin değil (asla kilitlenmez), hızlı kilit açma gerekmez",  "bioUnlockEnableTitle": "Biyometrik açmayı etkinleştir",
+  "categoryPickerTitle": "Kategori seçin",
+  "memberPicker": "Üye",
+  "memberPickerNone": "Belirtilmedi",
+  "memberNameLabel": "Üye adı",  "bioUnlockEnableBody": "Etkinleştirmek için ana parolayı girin — güvenli depoya yalnızca açma anahtarı kaydedilir (parolanın kendisi değil), biyometrik doğrulamadan sonra hızlı açma için kullanılır.",
+  "seedResetTitle": "Hazır verileri yeniden oluştur",
+  "seedResetSub": "Hazır defterler/kategoriler/üyeler mevcut dilde yeniden oluşturulur (kendi verileriniz etkilenmez)",
+  "seedResetConfirm": "Hazırlıklar geçerli dil adlarına sıfırlanacak (yeniden adlandırılmış hazır öğeler ve kendi verileriniz kalır). Devam edilsin mi?",
+  "seedResetDone": "{n} hazır satır yeniden oluşturuldu",
+  "@seedResetDone": {
+    "placeholders": {
+      "n": {}
+    }
+  },  "bioUnlockAuthReason": "Hızlı açmayı etkinleştirmek için biyometriyi doğrulayın",
+  "bioUnlockOn": "Biyometrik açma etkin",
+  "bioUnlockBtn": "Biyometrikle aç",
+  "bioUnlockNotAvail": "Bu cihazda biyometri yok",
+  "cancel": "İptal",
+  "confirm": "Tamam",
+  "done": "Bitti",
+  "next": "İleri",
+  "retry": "Yeniden dene",
+  "exportTitle": "Verileri dışa aktar",
+  "exportEntry": "Verileri dışa aktar",
+  "exportEntrySub": "Tam JSON yedeği / kayıt CSV'si, tamamen çevrimdışı",
+  "exportAuditEntry": "Dışa aktarma denetimi",
+  "exportAuditEntrySub": "Cihazdan çıkan verilerin izi: görüntülenebilir ve silinebilir",
+  "exportStepRange": "1. Kapsam",
+  "exportDomainLedger": "Kayıtlar",
+  "exportDomainLedgerSub": "Defterler, kategoriler, hesaplar, tüm işlemler (transfer/düzeltme dahil)",
+  "exportDomainItems": "Eşyalar",
+  "exportDomainItemsSub": "Eşyalar, olaylar, eşya kategorileri",
+  "itemsSegVaultPlain": "Kasa",
+  "setGroupSafety": "Güvenlik",
+  "setGroupLook": "Kişiselleştirme",
+  "setGroupAbout": "Yardım merkezi",
+  "setGroupSecurity": "Güvenlik ve davranış",
+  "setGroupSmart": "Akıllı",
+  "setGroupSub": "Abonelikler",
+  "setFabPos": "Ekle düğmesi konumu",
+  "setFabLeft": "Sol alt",
+  "setFabLeftHint": "«Ekle» düğmesini sol alta taşı (solaklar için)",
+  "privacySectionName": "Gizlilik",
+  "healthDomainCats": "Sağlık türleri",
+  "itemStatusInPlace": "Mevcut",
+  "itemStatusField": "Durum",
+  "itemStatusLentOut": "Ödünç verildi",
+  "itemStatusTransferred": "Devredildi",
+  "itemStatusConfiscated": "Zabaya alındı",
+  "itemStatusLost": "Kayıp",
+  "itemStatusDiscarded": "Atıldı",
+  "itemStatusConsumed": "Tüketildi",
+  "itemStatusSold": "Satıldı",
+  "itemEventLend": "Ödünç ver",
+  "itemEventReturn": "İade al",
+  "itemEventTransfer": "Devret",
+  "itemEventConfiscate": "Zabaya alma",
+  "itemEventLose": "Kayıp",
+  "itemEventDiscard": "Atma",
+  "itemEventConsume": "Tüketim",
+  "itemEventSell": "Satış",
+  "itemEventNote": "Not",
+  "reminderWarranty": "Garanti",
+  "reminderValid": "Geçerlilik",
+  "reminderReturnDue": "İade tarihi",
+  "reminderTrial": "Deneme bitişi",
+  "reminderPremium": "Otomatik yenileme",
+  "reminderGrace": "Süresi doldu — ödemeyi onaylayın",
+  "reminderClaim": "Hasar bildirim süresi",
+  "warrantyFilterLabel": "Garanti",
+  "warrantyAll": "Tüm eşyalar",
+  "warrantyIn": "Garantide",
+  "warrantyExpiring": "Dolmak üzere",
+  "warrantyExpired": "Doldu",
+  "warrantyLeft": "{n} gün kaldı",
+  "warrantyExpiredAgo": "{n} gün önce doldu",
+  "subTitle": "Abonelikler",
+  "subMonthlyTotal": "Aylık toplam",
+  "subYearlyTotal": "Yıllık toplam",
+  "subCycleMonthly": "Aylık",
+  "subCycleQuarterly": "Üç aylık",
+  "subCycleYearly": "Yıllık",
+  "subLastCharge": "Son {date}",
+  "subNextExpected": "Sonraki ~{date}",
+  "subChargeCount": "{n} ödeme",
+  "subEmpty": "Yinelenen ödeme algılanmadı",
+  "subEmptyHint": "Aynı not + tutar en az iki kez istikrarlı aralıkla tekrarlanınca algılanır. Notu收款方 yazın (örn. 'video üyeliği') — daha isabetli.",
+  "subToItem": "Eşya olarak oluştur",
+  "subIgnore": "Yoksay",
+  "subCreated": "Abonelik eşyası oluşturuldu (yenileme hatırlatmaları etkin)",
+  "subEntryTooltip": "Abonelikler",
+  "kindPhysical": "Fiziksel",
+  "kindVirtual": "Sanal",
+  "itemsTitle": "Eşyalar",
+  "filterAll": "Tümü",
+  "showTerminal": "Çıkanları göster (devredilen/atılan vb.)",
+  "hideTerminal": "Çıkanları gizle",
+  "itemsEmpty": "Eşya yok. Eklemek için +'ya dokunun",
+  "filterCategory": "Kategori",
+  "filterAllCategories": "Tüm kategoriler",
+  "filterStatus": "Durum",
+  "filterAllStatuses": "Tüm durumlar",
+  "menuReturn": "İade",
+  "menuGiveAway": "Hediye et",
+  "menuReportLost": "Kayıp bildir",
+  "menuDiscard": "At",
+  "menuRestore": "Listeye geri al",
+  "menuAddNote": "Not ekle",
+  "menuHistory": "Olay geçmişi",
+  "restoreConfirm": "«{name}» şu anda {status}. Ana listeye geri alınsın mı? Orijinal geçmiş korunur ve bir geri alma notu eklenir.",
+  "restoreDone": "Geri alındı",
+  "daysOverdue": "{n} gün gecikmiş",
+  "dueToday": "Bugün bitiyor",
+  "daysLeft": "{n} gün kaldı",
+  "itemNew": "Yeni eşya",
+  "itemEdit": "Eşyayı düzenle",
+  "kindHint": "Yeni türleri önce Yönetim → Eşya Kategorileri'nde oluşturun",
+  "fieldName": "Ad",
+  "fieldCategory": "Kategori",
+  "fieldQuantity": "Adet",
+  "fieldPrice": "Fiyat (CNY)",
+  "fieldReturnDays": "Deneme (gün)",
+  "fieldAcquiredDate": "Alım tarihi",
+  "fieldLocationRoom": "Konum · Nerede",
+  "fieldLocationSpot": "Konum · Tam yeri",
+  "suggestionsHint": "Doldurmak için dokunun · silmek için basılı tutun",
+  "noMatchHint": "Uygun öneri yok. Serbestçe yazın (kaydedince hatırlanır)",
+  "removeRoomConfirm": "«{name}» önerisi silinsin mi?",
+  "removeRoomImpact": "İlgili alt öneriler de silinir. Yalnızca önerileri etkiler, kayıtlı eşyaları değil.",
+  "removeSpotConfirm": "«{name}» önerisi silinsin mi?",
+  "removeSpotImpact": "Yalnızca «{room}» altındaki önerileri etkiler, kayıtlı eşyaları değil.",
+  "pickRoomFirst": "Önce soldan «Nerede» seçin; «Tam yeri» ona göre gelir",
+  "fieldWarranty": "Garanti bitişi",
+  "photoSectionTitle": "Fotoğraflar",
+  "photoAdd": "Ekle",
+  "photoMissing": "Foto bu cihazda değil",
+  "photoMissingHint": "Fotoğraflar uçtan uca şifreli eşitlenir; bu henüz gelmedi — ekleyen cihazda eşitleyip tekrar deneyin",
+  "photoPreviewTitle": "Fotoğraf",
+  "photoDelete": "Fotoğrafı sil",
+  "photoDeleteTitle": "Fotoğrafı sil",
+  "photoDeleteConfirm": "Bu fotoğraf silinsin mi? Kayıt küçük resmi de gider.",
+  "photoFileMissing": "Foto ne cihazda ne de şifreli bulut kanalında bulundu (çekme denendi; kaynağı eşitleyip tekrar deneyin)",
+  "fieldIssuer": "İhraç eden",
+  "fieldValidUntil": "Geçerlilik bitişi",
+  "unlimited": "Süresiz",
+  "unlimitedLabel": "Süresiz (uzun vadeli)",
+  "unset": "Ayarlanmadı",
+  "fieldWebsite": "Web sitesi",
+  "websiteHint": "örn. www.iqiyi.com",
+  "fieldAccountRef": "Bağlı hesap",
+  "accountRefHint": "Kullanıcı adı/telefon/e-posta (şifre saklamayın; şifre yöneticisi kullanın)",
+  "fieldBalance": "Değer/bakiye (CNY)",
+  "autoRenew": "Otomatik yenileme",
+  "toastNameRequired": "Ad gerekli",
+  "toastCategoryRequired": "Kategori seçin",
+  "toastPriceInvalid": "Geçersiz fiyat (en fazla 2 basamak)",
+  "toastBalanceInvalid": "Geçersiz bakiye",
+  "btnUpdate": "Güncelle",
+  "deleteItem": "Sil",
+  "deleteItemTitle": "Eşyayı sil",
+  "deleteItemConfirm": "«{name}» silinsin mi?\nListeden kaybolur (olay geçmişi veritabanında kalır).",
+  "recordEventTitle": "{name} · Olay Kaydet",
+  "eventTypeLabel": "Olay türü",
+  "eventOther": "Diğer (özel)",
+  "cfgQrHint": "Kodu tarayın (veya aşağıdaki 8 hanel eşleştirme kodunu girin), sonra yeni cihazda ana parolayı girin. Kod tek kullanımlık, 10 dakika geçerli.",
+  "cfgQrInvalid": "Geçerli bir yapılandırma kodu değil",
+  "cfgQrExpiry": "{t} kadar geçerli (tek kullanım; süresi geçince yeniden üretin)",
+  "@cfgQrExpiry": {
+    "placeholders": {
+      "t": {}
+    }
+  },
+  "cfgQrLegacyHint": "Eski yapılandırma kodu (kimlik bilgisi taşıyordu) içe aktarıldı — taşıma için yeni eşleştirme kodunu kullanın (cihazlar ayrı ayrı tanınabilir kalır).",
+  "cfgQrImported": "Dolduruldu — kontrol edip Kaydet'e dokunun",
+  "cfgQrScanHint": "Diğer cihazda gösterilen yapılandırma QR'ına doğrultun",
+  "scanCameraFailed": "Kamera başlatılamadı: {detail}",
+  "@scanCameraFailed": {
+    "placeholders": {
+      "detail": {}
+    }
+  },
+  "syncSaved": "Kaydedildi",
+  "syncUnsaved": "Kaydedilmedi",
+  "syncNow": "Şimdi eşitle",
+  "syncNever": "Hiç eşitlenmedi",
+  "syncSyncing": "Eşitleniyor…",
+  "syncNotConfigured": "Sunucu yapılandırılmadı",
+  "syncOk": "Tamam: gönderilen {pushed} / alınan {pulled}",
+  "syncFailed": "Başarısız: {error}",
+  "importTitle": "Faturaları içe aktar",
+  "csvFileLabel": "CSV faturalar",
+  "pickCsv": "CSV fatura dosyası seçin",
+  "repick": "Dosyayı yeniden seç",
+  "importHint": "Alipay / WeChat / Qianji / SuiShouJi / JD Finance CSV'lerini destekler (GBK ve UTF-8).\nİade, bekleyen, transfer ve hariç tutulan satırlar otomatik atlanır; aynı dosyayı tekrar içe aktarmak 0 yeni verir.",
+  "importUnrecognized": "Fatura biçimi tanınamadı: desteklenen kaynak başlığı bulunamadı.\nDesteklenenler: Alipay / WeChat / Qianji / SuiShouJi / JD Finance.\nOrijinal CSV'yi dışa aktardığınızdan emin olun (Excel'den yeniden kaydedilmemiş).",
+  "readFileFailed": "Dosya okunamadı: {e}",
+  "noBook": "Kullanılabilir defter yok. Önce Yönetim'den oluşturun",
+  "missingCategory": "{n} satır kategorisiz (otomatik eşleme ıskaladı). Tek tek seçin veya başka kategori kullanın.",
+  "confirmImport": "İçe aktar",
+  "importDone": "Bitti: {added} eklendi, {dup} kopya atlandı, {invalid} geçersiz atlandı",
+  "summarySource": "Kaynak: {src}",
+  "summaryImportable": "{n} içe aktarılabilir",
+  "summaryDup": "{n} kopya",
+  "summaryNoMap": "{n} kategori bekliyor",
+  "summarySkipped": "{n} otomatik atlandı (iade/bekleyen/hariç vb.)",
+  "noCategoryLabel": "Kategorisiz",
+  "skipPrefix": "Atla: {reason}",
+  "dupRow": "Kopya (aynı parmak izine sahip kayıt mevcut)",
+  "suspectedDup": "Olası kopya: mevcut kayıtla saat ve tutar aynı (not farklı) — aynıysa içe aktarmayı iptal edin",
+  "txnDetailTitle": "İşlem ayrıntıları",
+  "detailKind": "Tür",
+  "detailCategory": "Kategori",
+  "detailAmount": "Tutar",
+  "detailAccount": "Hesap",
+  "detailBalanceAfter": "Sonraki bakiye",
+  "detailTransferTo": "Alıcı hesap",
+  "detailReceived": "Alınan",
+  "detailRate": "Kur",
+  "rateOneTo": "1 {from} = {rate} {to}",
+  "detailCurrency": "Para birimi",
+  "detailNote": "Not",
+  "detailTags": "Etiketler",
+  "detailOccurredAt": "İşlem zamanı",
+  "detailCreatedAt": "Kayıt zamanı",
+  "detailUuid": "ID",
+  "noNote": "Not yok",
+  "kindTransferRow": "Transfer",
+  "detailDelete": "Bu işlemi sil",
+  "currentBalanceLabel": "Mevcut bakiye",
+  "accountTxns": "İşlemler",
+  "accountTxnsEmpty": "Henüz işlem yok",
+  "fromAccountLine": "{name} hesabından",
+  "trashTitle": "Çöp kutusu",
+  "trashScopeLedger": "Kayıt çöp kutusu",
+  "trashScopeItems": "Eşya çöp kutusu",
+  "trashScopeHealth": "Sağlık çöp kutusu",
+  "trashScopeToday": "Ajanda çöp kutusu",
+  "trashEmpty": "Çöp kutusu boş",
+  "addFirstTxn": "İlk kaydı gir",
+  "trashCount": "{n} silinmiş kayıt",
+  "trashSub": "Silinen kayıtlar burada durur ve dilediğiniz an geri alınabilir",
+  "restore": "Geri al",
+  "movedToTrash": "Çöp kutusuna taşındı",
+  "selectionCount": "{n} seçildi",
+  "@selectionCount": {
+    "placeholders": {
+      "n": {
+        "type": "num"
+      }
+    }
+  },
+  "selectionAll": "Tümünü seç",
+  "deletedAtLine": "Silinme: {time}",
+  "trashTabDeleted": "Silinmiş",
+  "trashTabConflicts": "Çakışma geçmişi",
+  "conflictEmpty": "Henüz çakışma anlık görüntüsü yok",
+  "conflictSub": "Eşitleme çakışmasında ezilen sürümler 30 gün saklanır ve geri alınabilir",
+  "conflictLine": "{loser} sürümü · {winner} tarafından ezildi",
+  "healthEmpty": "Henüz muayene kaydı yok",
+  "healthAdd": "Muayene ekle",
+  "healthEdit": "Muayeneyi düzenle",
+  "healthDatePick": "Muayene tarihi {date}",
+  "@healthDatePick": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "healthOrg": "Kurum",
+  "healthDepartment": "Bölüm",
+  "healthDoctor": "Doktor",
+  "healthChiefComplaint": "Başvuru şikayeti",
+  "healthDiagnosis": "Teşhis (doktorun ifadesiyle)",
+  "healthTreatment": "Tedavi/reçete özeti",
+  "healthFollowupPick": "Kontrol tarihi (isteğe bağlı)",
+  "healthFollowupOn": "Kontrol {date}",
+  "@healthFollowupOn": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "healthFollowupClear": "Kontrol tarihini kaldır",
+  "healthNote": "Not",
+  "healthVisitFallback": "Muayene",
+  "healthFollowupGen": "Kontrol ajandası oluştur",
+  "healthFollowupDone": "Kontrol ajandası oluşturuldu",
+  "healthFollowupSchTitle": "Kontrol: {where}",
+  "@healthFollowupSchTitle": {
+    "placeholders": {
+      "where": {}
+    }
+  },
+  "healthYearLabel": "{y}",
+  "@healthYearLabel": {
+    "placeholders": {
+      "y": {}
+    }
+  },
+  "healthConsentTitle": "Sağlık kayıtlarını aç",
+  "healthConsentAgree": "Kabul et ve aç",
+  "healthConsentLater": "Şimdi değil",
+  "healthConsentP1": "Kaydedilenler: muayene kayıtları, ilaç planları ve sağlık göstergeleri; hepsini siz elle girersiniz.",
+  "healthConsentP2": "Nerede saklanır: yalnızca bu cihazda (yerel şifreli); sağlık verilerinin bulut eşitlemesi her zaman uçtan uca şifreleme ister.",
+  "healthConsentP3": "Saklama süresi: tamamen sizin kontrolünüzde — tek tek silebilir veya tüm sağlık verilerini dilediğiniz an temizleyebilirsiniz.",
+  "healthConsentP4": "Abscondix tıbbi tavsiye, teşhis veya tedavi sunmaz — bu özellik yalnızca kayıt ve hatırlatma içindir.",
+  "healthTabVisits": "Muayeneler",
+  "healthTabMetrics": "Göstergeler",
+  "metricEmpty": "Gösterge yok — türe göre süzmek için bir tane ekleyin",
+  "metricAdd": "Gösterge ekle",
+  "metricTrendTitle": "Trend özeti",
+  "metricEdit": "Göstergeyi düzenle",
+  "metricDatePick": "Ölçüm {date}",
+  "@metricDatePick": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "metricTypeLabel": "Gösterge türü",
+  "metricTypeBp": "Tansiyon",
+  "metricTypeGlucose": "Kan şekeri",
+  "metricTypeWeight": "Kilo",
+  "metricTypeHeight": "Boy",
+  "metricTypeHr": "Nabız",
+  "metricTypeTemp": "Ateş",
+  "metricUnitBp": "mmHg",
+  "metricUnitGlucose": "mmol/L",
+  "metricUnitWeight": "kg",
+  "metricUnitHeight": "cm",
+  "syncWarnGatedStalePush": "Yeni rotalar (ajanda/kasa/sağlık) gönderilemedi — sunucu yükseltmesinden sonra otomatik düzelir, işlem gerekmez",
+  "syncWarnGatedStalePull": "Yeni rotalar (ajanda/kasa/sağlık) alınamadı — sunucu yükseltmesinden sonra otomatik düzelir",
+  "syncWarnPhotoBlobFailed": "Foto kanalı başarısız: {detail}",
+  "@syncWarnPhotoBlobFailed": {
+    "placeholders": {
+      "detail": {}
+    }
+  },
+  "syncWarnPhotoBlobDropped": "Foto kanalı doğrulamayı geçemeyen {n} bloğu attı",
+  "@syncWarnPhotoBlobDropped": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "healthTabMeds": "İlaçlar",
+  "medEmpty": "Henüz ilaç planı yok",
+  "medAdd": "İlaç ekle",
+  "medEdit": "İlacı düzenle",
+  "medName": "İlaç adı",
+  "medDosage": "Doz (örn. 1 tablet 250mg)",
+  "medTimes": "Günlük saatler",
+  "medAddTime": "Saat ekle",
+  "medStartPick": "Başlangıç {date}",
+  "@medStartPick": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "medEndPick": "Bitiş tarihi (boş = süresiz)",
+  "medEndsOn": "{date} kadar",
+  "@medEndsOn": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "medEndClear": "Bitiş tarihini kaldır",
+  "medOngoing": "Süresiz",
+  "medRemind": "Saatlerinde hatırlat",
+  "medRemindOn": "Hatırlatma açık",
+  "healthTabExams": "Tetkikler",
+  "examEmpty": "Henüz tetkik kaydı yok",
+  "examAdd": "Tetkik ekle",
+  "examEdit": "Tetkiki düzenle",
+  "examDatePick": "Tetkik tarihi {date}",
+  "@examDatePick": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "examKind": "Tetkik türü",
+  "examKindExam": "Checkup",
+  "examKindBlood": "Kan testi",
+  "examKindImaging": "Görüntüleme",
+  "examKindOther": "Diğer",
+  "examOrg": "Kurum",
+  "examItems": "Kalemler ve sonuçlar (satır başına bir tane, ör.: tam kan normal)",
+  "examConclusion": "Sonuç",
+  "examPhotoN": "{n} fotoğraf",
+  "@examPhotoN": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "exportRowsN": "{n} satır",
+  "photoImageFilter": "Görseller",
+  "photoSourceTakeCamera": "Foto çek",
+  "photoSourceFromGallery": "Galeriden seç",
+  "photoSourceTitle": "Fotoğraf ekle",
+  "kitTitle": "Acil durum paketi",
+  "kitIntro": "Önemli verilerinizi önceden paketleyip güvenilir bir kişiye emanet edin — bir kaza hesabınıza erişiminizi engellerse diye. İstek bir bekleme süresi başlatır; dilediğiniz an veto edebilir, normal kullanım teslimi otomatik erteler. Paketler uçtan uca şifreli — sunucu okuyamaz.",
+  "kitWaitDays": "Bekleme süresi",
+  "kitWaitDaysCustom": "Özel gün sayısı",
+  "kitWaitDaysInvalid": "Özel bekleme süresi {min}-{max} gün olmalı",
+  "@kitWaitDaysInvalid": {
+    "placeholders": {
+      "min": {},
+      "max": {}
+    }
+  },
+  "kitMaterialBody": "Abscondix Acil Durum Paketi teslim materyali\nBağlantı: {url}\nKod: {code}\nBağlantıyı açıp kodu girin (bekleme süresinden sonra).",
+  "@kitMaterialBody": {
+    "placeholders": {
+      "url": {},
+      "code": {}
+    }
+  },
+  "kitWaitDaysHint": "Kişi istekten sonra N gün bekler; uygulamayı her açışınız süreyi öteler.",
+  "kitDaysUnit": "gün",
+  "kitDomains": "Paket kapsamı",
+  "kitVaultPick": "Kasa kayıtları (varsayılan kapalı; kişi bu kimlik bilgilerini kalıcı olarak düz metin elde eder)",
+  "kitVaultEmpty": "Kasada kayıt yok",
+  "kitNote": "Mesaj",
+  "kitNoteHint": "Kişiye notlarınız (isteğe bağlı)",
+  "kitContacts": "Kişiler (1-3, her birinin kendi düzeyi)",
+  "kitAddContact": "Kişi ekle",
+  "kitClaimCode": "Teslim kodu",
+  "kitRegenerate": "Yeniden üret",
+  "kitSave": "Paketle ve kaydet",
+  "kitSavedTitle": "Paketlendi — teslim materyallerini şimdi iletin",
+  "kitClaimMaterialHint": "Materyalleri (bağlantı + kod) bant dışı iletin; bağlantıyı açıp kodu girmek yeter (bekleme süresinden sonra). Kod, kişiyi düzenlerken yeniden üretilebilir — en güncel materyalleri güvenle saklayın.",
+  "kitSlotLabel": "Yuva",
+  "kitMaterialCopied": "Teslim edildi, kapat",
+  "kitErrNoContact": "En az bir kişi ekleyin",
+  "kitErrNoContent": "En az bir kapsam veya kasa kaydı seçin",
+  "kitStatusTitle": "Paket durumu",
+  "kitBlobSize": "Paket boyutu",
+  "kitUpdatedAt": "Güncellendi",
+  "kitRequests": "Erişim istekleri",
+  "kitNoRequests": "Bekleyen istek yok",
+  "kitRequestedAt": "İstendi",
+  "kitReadyAt": "Teslim",
+  "kitVeto": "Veto",
+  "kitVetoDone": "İstek veto edildi",
+  "kitVetoFail": "Veto başarısız, tekrar deneyin",
+  "kitClaimMaterialTitle": "Teslim materyalleri",
+  "kitMaterialsLocked": "Kasa kilitli — materyaller kullanılamaz",
+  "kitLoadFail": "Paket verileri yüklenemedi (ağ/sunucu erişilemez)",
+  "kitRepack": "Yeniden paketle",
+  "kitDelete": "Paketi sil",
+  "kitConfirmDelete": "Kişi artık teslim alamaz (alınmış içerik geri alınamaz). Silinsin mi?",
+  "kitDeleted": "Paket silindi",
+  "kitDeleteFail": "Silme başarısız, tekrar deneyin",
+  "kitShareButton": "Paylaş / görseli kaydet",
+  "kitCopyButton": "Metni kopyala",
+  "kitCopiedDone": "Materyaller kopyalandı",
+  "kitShareUnsupported": "Sistem paylaşımı yok — Metni kopyala'yı kullanın",
+  "kitContentTitle": "Paket içeriği",
+  "kitRowsUnit": "satır",
+  "kitVaultPickShort": "Kasa",
+  "kitFilesSection": "Paket dosyaları (tüm paketlerle ortak)",
+  "kitFilesEmpty": "Vasiyet, sözleşme gibi dosyalar ekleyin — şifreli saklanır; alan kişi paketi açtıktan sonra originals dosyalarına files/ içinde ulaşır",
+  "kitFilesAdd": "Dosya ekle",
+  "kitContentHint": "Kitaplığınızın canlı istatistikleri; otomatik yeniden paketleme paketi güncel tutar (yeniden adlandırma/ekleme/silme/foto tetikler).",
+  "kitAddNew": "Yeni acil durum paketi",
+  "visitEmptyLight": "Muayene yok (tetkik kayıtları aşağıda)",
+  "kitEmptyHint": "Paket yok — ilkini oluşturmak için sağ alttaki +'ya dokunun",
+  "kitLimitHint": "Paket sayısı sınırına ulaşıldı",
+  "kitContactsUnit": "kişi",
+  "kitPendingN": "{n} bekleyen istek (en erken {date})",
+  "@kitPendingN": {
+    "placeholders": {
+      "n": {},
+      "date": {}
+    }
+  },
+  "kitConfigure": "Paketi yapılandır",
+  "kitEdit": "Düzenle",
+  "kitRepacked": "Yeniden paketlendi",
+  "kitUnlockToView": "Görüntülemek için kilidi aç",
+  "kitUnlockPassphraseLabel": "Ana parola",
+  "kitUnlocked": "Kilit açıldı",
+  "kitUnlockFail": "Parola yanlış veya kilit açılamadı",
+  "kitClaimedOn": "teslim alındı",
+  "kitVetoedOn": "veto edildi",
+  "receiptScanTooltip": "Fişi okut",
+  "receiptScanBtn": "Fiş tara",
+  "regNickLabel": "Takma ad",
+  "regAvatarLabel": "Avatar",
+  "loadFailed": "Yüklenemedi: {e}",
+  "expectedReturnOn": "{date} kadar iade",
+  "cfgShowQr": "Cihaz taşıma QR'ı",
+  "cfgQrNeedSaved": "Önce sunucu adresi ve jetonu doldurun",
+  "metricUnitHr": "bpm",
+  "metricUnitTemp": "°C",
+  "metricValueLabel": "Değer",
+  "metricValueRequired": "Değer gerekli",
+  "metricValueHint": "örn. 120/80 veya 65.5",
+  "metricAll": "Tümü",
+  "metricLatest": "En yeni",
+  "metricEarliest": "En eski",
+  "metricCount": "Sayı",
+  "metricCountN": "{n} kayıt",
+  "@metricCountN": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "syncWarnBadCipherSkip": "Eski anahtarla şifrelenmiş {n} satır atlandı (sunucudaki anahtar değişiminden önceki veriler; mevcut anahtarla okunamıyor, yok sayıldı)",
+  "@syncWarnBadCipherSkip": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "accProfileEntry": "Takma ad ve avatar",
+  "accProfileRefreshServer": "Profili sunucudan yenile",
+  "accProfileRefreshConfirm": "Yalnızca yerel profil önbelleğini siler ve takma ad/avatayı sunucudan yeniden çeker. Diğer verilere dokunmaz. Devam edilsin mi?",
+  "accProfileRefreshDone": "Profil sunucudan yenilendi",
+  "accProfileRefreshMissing": "Sunucuda profil yok; önce başka cihazda kaydedin",
+  "accProfileSaved": "Profil güncellendi",
+  "accProfileNeedName": "Takma ad boş olamaz",
+  "layoutEditEntry": "Düzeni düzenle",
+  "avatarNotImage": "Geçerli bir görsel değil, başka seçin",
+  "storageUsageTitle": "Depolama (cihaz / bulut)",
+  "storageLabelRecords": "Şifreli kayıtlar",
+  "storageLabelFiles": "Dosyalar",
+  "storageLabelBackup": "Yedekler",
+  "storageLabelSpace": "Kullanılan",
+  "storagePieTitle": "Bulut depolama dağılımı",
+  "storageCountHint": "Sayımlar çöp kutusunu içerir; bulut toplamları hesap geneli (tüm cihazlar)",
+  "noteTitle": "Hızlı not",
+  "noteFieldTitle": "Başlık (isteğe bağlı)",
+  "noteFieldContent": "İçerik",
+  "noteEmpty": "Not yok — sağ alttaki +'ya dokunun",
+  "dataAddMedia": "Foto / video / ses / dosya",
+  "dataAddVault": "Şifre / belge / banka kartı…",
+  "dataAddPlace": "Konum",
+  "dataCatPhoto": "Fotoğraflar",
+  "dataCatVideo": "Videolar",
+  "dataCatAudio": "Sesler",
+  "dataCatFile": "Dosyalar",
+  "dataCatPlace": "Konumlar",
+  "dataCatAdd": "Ekle",
+  "dataCatOrderEdit": "Kitaplık kategori sırası",
+  "vaultBoxEmpty": "Kasa kutusu boş — sekmelerden kayıt seçip buraya taşıyın",
+  "vaultBoxMoveOut": "Kasadan çıkar",
+  "vaultBoxPickTitle": "Kasaya taşınacak kaydı seçin",
+  "dataEmptyTitle": "Kitaplığınız boş",
+  "dataEmptyHint": "Foto, şifre, belge, kart, konum, not… hepsi burada; ekstra koruma için kasaya taşıyın.",
+  "singleTabTitle": "Başka bir sekmede zaten açık",
+  "singleTabBody": "Veri güvenliği için tarayıcı başına tek sekme. Açık sekmeye dönün; onu kapattıktan sonra bu sayfayı yenileyin.",
+  "storageTotalUsed": "Toplam kullanılan",
+  "storageUnlimited": "sınırsız",
+  "storageCloudUnavailable": "Bulut kullanımı için oturum gerekli (eski sunucular desteklemez)",
+  "receiptScanEmpty": "Fiş metni tanınmadı",
+  "receiptScanNoAmount": "Tutar tanınmadı, elle girin",
+  "bellStyleTitle": "Zil tonu",
+  "bellStyleMarimba": "Marimba (varsayılan)",
+  "bellStyleAlarm": "Yükselen alarm",
+  "bellStyleAscending": "Parlak yükselen",
+  "bellStyleBouncy": "Zıplayan staccato",
+  "bellStyleDuet": "Marimba düeti",
+  "bellStyleLullaby": "Yumuşak kalimba",
+  "ocrTurnToText": "Metne çevir",
+  "ocrResultTitle": "Tanınan metin",
+  "ocrWriteIn": "Kayda yaz",
+  "ocrCopy": "Kopyala",
+  "ocrEmpty": "Metin tanınmadı",
+  "ocrFailed": "Tanıma başarısız; tekrar deneyin veya elle girin",
+  "ocrNotSupported": "Metin tanıma bu cihazda desteklenmiyor",
+  "ocrFbLink": "Hatalı mı? Geliştirmemize yardım et",
+  "ocrFbDialogTitle": "Tanımayı geliştirmemize yardım et",
+  "ocrFbDialogBody": "Geri bildirim e-postasını destek ekibimiz okur; eklenen fiş fotoğrafları yalnızca tanıma algoritmasını geliştirmek için kullanılır. Göndermeden önce ekleri e-posta uygulamanızda gözden geçirebilir veya kaldırabilirsiniz. Tanınan içerik asla otomatik yüklenmez — yalnızca senin gönderdiğin e-postalar cihazdan çıkar.",
+  "ocrFbGo": "Devam et",
+  "ocrFbMailSubject": "[OCR] Tanıma kalitesi geri bildirimi",
+  "ocrFbMailBody": "Tanıma sorununu açıkla (belge türü, ne yanlıştı):\n\n\nOrijinal belge fotoğrafını ekleyin (e-posta uygulamanızda ekleyin) — yalnızca tanıma algoritmasını geliştirmek için kullanılır.\n\n—\nUygulama sürümü: {version}\nPlatform: {platform}",
+  "groupSectionTitle": "Aile paylaşımı",
+  "groupPageTitle": "Aile paylaşımı",
+  "groupEmpty": "Henüz aile grubu yok",
+  "groupCreate": "Aile grubu oluştur",
+  "groupCreateHint": "Grup adı (örn. Evimiz)",
+  "groupJoin": "Gruba katıl",
+  "groupJoinHint": "Davet kodunu girin",
+  "groupRoleReadwrite": "Okuma & yazma",
+  "groupRoleReadonly": "Salt okuma",
+  "groupMembersTitle": "Üyeler",
+  "groupInvite": "Üye davet et",
+  "groupInviteTitle": "Üye daveti",
+  "groupInviteHint": "Bu kodu veya QR'ı ailenize gönderin. Tek kullanımlık, 7 gün geçerli.",
+  "groupInviteRoleLabel": "Yeni üye izni",
+  "groupCopyCode": "Kodu kopyala",
+  "groupCopied": "Kopyalandı",
+  "groupCreated": "Aile grubu oluşturuldu",
+  "groupJoined": "Gruba katıldınız",
+  "groupLeave": "Gruptan ayrıl",
+  "groupLeaveConfirm": "Grubun paylaşılan verilerini artık göremezsiniz.",
+  "groupDissolve": "Grubu dağıt",
+  "groupDissolveConfirm": "Tüm üyeler paylaşılan verilere erişimi geri alınamaz şekilde kaybeder.",
+  "groupRemoveMember": "Üyeyi çıkar",
+  "groupRemoveConfirm": "Üye paylaşılan verileri artık göremez.",
+  "groupMakeReadwrite": "Okuma & yazma yap",
+  "groupMakeReadonly": "Salt okuma yap",
+  "groupMeSuffix": " (ben)",
+  "groupOwnerBadge": "Kurucu",
+  "bookShare": "Aile grubuna paylaş",
+  "bookSharedTooltip": "Aile ile paylaşılıyor",
+  "ledgerPickBook": "Defter seç",
+  "ledgerMyBooks": "Defterlerim",
+  "ledgerFamilyBooks": "Aile defterleri",
+  "groupInvitesManage": "Davetleri yönet",
+  "groupInviteRevoke": "İptal et",
+  "groupInviteRevokeConfirm": "Davet kodu anında geçersiz olur.",
+  "groupInviteNone": "Aktif davet yok",
+  "groupInviteUsed": "Kullanılan {used}/{max}",
+  "@groupInviteUsed": {
+    "placeholders": {
+      "used": {},
+      "max": {}
+    }
+  },
+  "groupRotating": "Paylaşılan anahtar döndürülüyor…",
+  "groupRotatedDone": "Paylaşılan anahtar döndürüldü",
+  "groupRotateFailed": "Anahtar döndürme başarısız: {error}",
+  "@groupRotateFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "groupShareScope": "Paylaşım kapsamı",
+  "shareTreeEmpty": "Henüz bir şey yok",
+  "shareRowInheritedTooltip": "Üst kapsam (etki alanı/kategori) kapsıyor — bu kaydı ayarlamak için önce üstünü kaldırın",
+  "shareTreeRecentLimit": "Yalnızca en son 50 kayıt gösteriliyor",
+  "groupJoinOpenTitle": "Yeni üyelerin katılmasına izin ver",
+  "groupJoinOpenSub": "Kapalıyken tüm davet kodları askıda; mevcut üyeler etkilenmez",
+  "inviteStatusActive": "Aktif",
+  "inviteStatusUsed": "Tükendi",
+  "inviteStatusExpired": "Süresi doldu",
+  "inviteStatusRevoked": "İptal edildi",
+  "groupRoleReadwriteSub": "Kayıt tutabilir, düzenleyebilir ve kendi içeriğini paylaşabilir",
+  "groupRoleReadonlySub": "Yalnızca paylaşılan içeriği görüntüleme",
+  "groupScanJoin": "Katılmak için tara",
+  "accSwitchTokenHint": "Hesap jetonu: kayıtta bir kez gösterilir, eski cihazdaki «Eşleştirme kodu ayarları»ndan kopyalanabilir ya da taşıma QR'ı ile getirilir",
+  "accSwitchPassHint": "O hesabın ana parolası",
+  "accSwitchDone": "Hesap değiştirildi ve şifreleme geri yüklendi",
+  "accDelete": "Hesabı sil",
+  "accDeletePassHint": "Doğrulama için mevcut ana parolayı girin",
+  "accDeleteWrongPass": "Ana parola yanlış",
+  "accDeleteWarning": "UYARI: ① Hesabın sunucudaki TÜM verileri (eşitleme/foto/yedek/grup) kalıcı olarak silinir; ② satın alınan haklar (plan, süre) kurtarılamaz şekilde sıfırlanır; ③ yerel veri ve yapılandırma da silinir. Silinsin mi?",
+  "accDeleteNoConfig": "Bu cihazda hesap yapılandırılmamış",
+  "accDeleteDone": "Hesap silindi; cihaz ilk duruma döndürüldü",
+  "accLock": "Kilitle",
+  "accSignOutDone": "Çıktınız: bu cihazdaki yerel veriler silindi",
+  "wipeLocalConfirmNew": "TÜM yerel veri ve yapılandırmayı siler, yeni kurulum durumuna döner. Sunucu verilerine dokunmaz. Devam edilsin mi?",
+  "gateSwitchRecover": "Hesap jetonuyla kurtar (hesap değiştir)",
+  "gateSwitchRecoverHint": "Hesap jetonu ve ana parolanız mı var? Cihazı doğrudan sunucudan geri yükleyin — sıfırlamaya gerek yok.",
+  "gateNoRecoveryHint": "Bu cihazda kurtarılabilir anahtar yok (yerel zarf ve sunucu yapılandırması ikisi de eksik); parola kilidi açamaz.",
+  "gateResetTitle": "Cihazı sıfırla",
+  "gateResetBody": "Tüm yerel veri ve yapılandırmayı yeni kurulum durumuna siler (sunucuya dokunmaz). Tek çıkış yolu bu. Sıfırlansın mı?",
+  "subCloudBackup": "Bulut Yedekleme",
+  "accBadToken": "Jeton geçersiz veya sunucu erişilemez; sunucu adresini ve hesap jetonunu kontrol edin",
+  "accAdminTokenRejected": "Bu yönetici jetonu (SYNC_TOKEN) ve hesap olarak giriş yapamaz — kullanıcı jetonu kullanın (konsol/kayıttan)",
+  "quickCaptureTxn": "Kaydet",
+  "quickCaptureItem": "Eşya",
+  "quickCaptureVault": "Kasa kaydı",
+  "placeFavAdd": "Konum ekle",
+  "clNew": "Yeni liste",
+  "shareTreeOwnerScoped": "Sahibi tarafından paylaşılan",
+  "quickCaptureSchedule": "Ajanda",
+  "quickCaptureHealthVisit": "Muayene",
+  "quickCaptureHealthMetric": "Gösterge",
+  "quickCaptureHealthMed": "İlaç",
+  "quickCaptureHealthExam": "Tetkik",
+  "segBasic": "Temel",
+  "segDetail": "Ayrıntılar",
+  "segExtra": "Ek",
+  "segLink": "Bağlantılar ve hatırlatmalar",
+  "emptyTasksHint": "İlk kaydınızdan sonra bu görev kartı kaybolur",
+  "importBillTask": "Faturaları içe aktar",
+  "accStatusTitle": "Hesap durumu",
+  "accAccountManage": "Hesap yönetimi",
+  "errAccNameEmpty": "Hesap adı gerekli",
+  "errAccKindUnknown": "Bilinmeyen hesap türü",
+  "errAccCurrencyUnknown": "Bilinmeyen para birimi (yaygın set)",
+  "errAccNotFound": "Hesap bulunamadı veya silindi",
+  "errAccTransferSame": "Transfer hesapları farklı olmalı",
+  "errAccAmountPositive": "Tutar pozitif olmalı",
+  "errAccToAmountPositive": "Alınan tutar pozitif olmalı",
+  "errTxnKindInvalid": "Tür expense|income olmalı",
+  "errTxnAmountPositiveInt": "Tutar pozitif tam sayı olmalı (kuruş)",
+  "errTxnRefMissing": "Defter/kategori gerekli",
+  "errBookNameEmpty": "Defter adı gerekli",
+  "errCatNameEmpty": "Kategori adı gerekli",
+  "errCatKindInvalid": "Kategori türü expense|income olmalı",
+  "errShareConflictAncestor": "Üst kapsam (etki alanı/kategori) kapsıyor — önce üsttekini kaldırın",
+  "errHibpKeyInvalid": "HIBP API anahtarı geçersiz (aboneliği ve anahtarı kontrol edin)",
+  "errHibpRateLimited": "HIBP hız sınırı — sonra tekrar deneyin",
+  "errHibpQueryFailed": "İhlal sorgusu başarısız (HTTP {status})",
+  "@errHibpQueryFailed": {
+    "placeholders": {
+      "status": {}
+    }
+  },
+  "errHibpPasswordCheckFailed": "Şifre kontrolü başarısız (HTTP {status})",
+  "@errHibpPasswordCheckFailed": {
+    "placeholders": {
+      "status": {}
+    }
+  },
+  "errHibpEmailInvalid": "Geçersiz e-posta biçimi",
+  "errKitContactsRange": "Kişi sayısı 1 ile {max} arasında olmalı",
+  "@errKitContactsRange": {
+    "placeholders": {
+      "max": {}
+    }
+  },
+  "errKitSlotDuplicate": "Kişi yuvaları tekrar ediyor — düzeltip tekrar deneyin",
+  "errKitConfigUnavailable": "Yerel yapılandırma kullanılamıyor (anahtar kilitli veya ayarlanmamış)",
+  "errFcDirectionUnknown": "Yön expense|income olmalı",
+  "errFcAmountPositive": "Tutar pozitif tam sayı olmalı (kuruş)",
+  "errFcDateFormat": "Tarih yyyy-MM-dd olmalı",
+  "errFcRepeatUnknown": "Bilinmeyen yineleme",
+  "errFcUntilFormat": "Yineleme bitişi yyyy-MM-dd olmalı",
+  "errFcUntilBeforeDate": "Yineleme bitişi tarihten önce olamaz",
+  "errFcCertaintyUnknown": "Bilinmeyen kesinlik düzeyi",
+  "trashDomainForecast": "Bütçe",
+  "ledgerSegBudget": "Bütçe",
+  "quickCaptureForecast": "Bütçe",
+  "fcHint": "Bütçeler yalnızca tahmindir, gerçek sonuçtan farklı olabilir; hiçbir zaman otomatik işleme yazılmaz.",
+  "fcPeriodTitle": "Bu dönemde beklenen",
+  "fcExpectedNet": "Beklenen net",
+  "fcProjectionTitle": "Bakiye projeksiyonu",
+  "fcScenarioConservative": "Muhafazakâr",
+  "fcScenarioNeutral": "Nötr",
+  "fcScenarioOptimistic": "İyimser",
+  "fcLowestAt": "En düşük {date} · {amount}",
+  "@fcLowestAt": {
+    "placeholders": {
+      "date": {},
+      "amount": {}
+    }
+  },
+  "fcShortfall": "{date} için öngörülen açık {amount} — sabit giderler bakiyeyi aşabilir, önceden planlayın",
+  "@fcShortfall": {
+    "placeholders": {
+      "date": {},
+      "amount": {}
+    }
+  },
+  "fcHorizonDays": "Önümüzdeki {n} gün",
+  "@fcHorizonDays": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "fcGroupExpired": "Geçmiş",
+  "fcGroupSoonDays": "{n} gün içinde",
+  "@fcGroupSoonDays": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "fcGroupPeriod": "Bu dönem",
+  "fcGroupLater": "Daha sonra",
+  "fcCertaintyCommitted": "Sabit",
+  "fcCertaintyLikely": "Muhtemel",
+  "fcCertaintyPossible": "Olası",
+  "fcRepeatNone": "Tek sefer",
+  "fcRepeatWeekly": "Haftalık",
+  "fcRepeatMonthly": "Aylık",
+  "fcRepeatQuarterly": "Üç aylık",
+  "fcRepeatYearly": "Yıllık",
+  "fcFormNew": "Yeni bütçe",
+  "fcFormEdit": "Bütçeyi düzenle",
+  "fcFieldAmount": "Tutar (yuan)",
+  "fcFieldCategory": "Kategori",
+  "accRecoverSendCode": "Kod gönder",
+  "accRecoverCodeHint": "E-postanızdaki 6 haneli kodu girin",
+  "accRecoverCodeSent": "Kod gönderildi (bu e-postaya hesap bağlıysa)",
+  "accRecoverSubmit": "Doğrula ve yeniden ver",
+  "accRecoverDone": "Yeni jeton verildi — sonraki adımda ana parolayı girin",
+  "accEmailLoginWrongPass": "Parola yanlış, tekrar deneyin",
+  "accEmailLoginTitle": "E-posta ile giriş",
+  "accEmailLoginSend": "Eşleştirme kodu gönder",
+  "accEmailLoginBody": "Bağlı e-postanızı girin; bir eşleştirme kodu gönderilecek (10 dakika geçerli)",
+  "accEmailLoginCodeSent": "Kod e-postaya gönderildi; gelen kutusunu kontrol edin",
+  "accEmailLoginCodeHint": "E-postadaki kod (10 dakika geçerli)",
+  "accEmailLoginStep2Body": "E-postadaki kodu ve ana parolayı girin",
+  "accLoginDone": "Giriş yapıldı",
+  "accRecoverEntry": "Jetonu kurtar",
+  "accSwitchBody": "Mevcut hesabın yerel verileri silinir (sunucu etkilenmez); sonra yeni hesap yapılandırılır, anahtarı ana parolayla geri yüklenir ve veriler eşitlemeyle çekilir.",
+  "fcCategoryUnset": "Kategorisiz",
+  "fcFieldExpectedDate": "Beklenen tarih",
+  "fcFieldRepeat": "Tekrar",
+  "fcFieldRepeatUntil": "Kadar tekrarla",
+  "fcRepeatUntilUnset": "Süresiz",
+  "fcFieldCertainty": "Kesinlik",
+  "fcFieldAccount": "Hesap",
+  "fcAccountUnset": "Belirtilmemiş",
+  "fcFieldNote": "Not",
+  "fcAmountInvalid": "Tutar pozitif olmalı",
+  "fcFixedHint": "Sabit giderler genelde aylıktır — aylık tekrar en uygunu",
+  "fcDeleteTitle": "Bütçeyi sil",
+  "fcDeleteConfirm": "Çöp kutusuna gider, dilediğiniz an geri alınabilir.",
+  "fcDetailTitle": "Bütçe ayrıntısı",
+  "fcNextOccurrence": "Sonraki tekrar",
+  "fcRecordNow": "Şimdi kaydet",
+  "fcRecordHint": "İşlem formunu önceden doldurur — onaylayana kadar kayıt girilmez.",
+  "fcEmpty": "Bütçe yok. Kira, maaş, ikramiye eklemek için +'ya dokunun.",
+  "fcPurge": "Geçmişleri temizle",
+  "fcPurgeDone": "{n} temizlendi",
+  "@fcPurgeDone": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "fcPurgeNone": "Geçmiş yok",
+  "fcExpiredTag": "Geçti (kaydedilmedi)",
+  "errVisitDateFormat": "Muayene tarihi yyyy-MM-dd olmalı",
+  "errVisitFollowupDateFormat": "Kontrol tarihi yyyy-MM-dd olmalı",
+  "errMetricDateFormat": "Ölçüm tarihi yyyy-MM-dd olmalı",
+  "errMetricTypeEmpty": "Gösterge türü gerekli",
+  "errMetricValueEmpty": "Değer gerekli",
+  "errMedTimesCount": "Günlük saatler 1~{max} olmalı",
+  "errMedTimeFormat": "Saat HH:mm olmalı",
+  "errMedStartDateFormat": "Başlangıç tarihi yyyy-MM-dd olmalı",
+  "errMedEndDateFormat": "Bitiş tarihi yyyy-MM-dd olmalı",
+  "errMedEndBeforeStart": "Bitiş, başlangıçtan önce olamaz",
+  "errExamDateFormat": "Tetkik tarihi yyyy-MM-dd olmalı",
+  "errExamKindEmpty": "Tetkik türü gerekli",
+  "errItemKindEmpty": "Tür gerekli",
+  "errItemRefEmpty": "Eşya gerekli",
+  "errItemNameEmpty": "Eşya adı gerekli",
+  "errItemCategoryEmpty": "Kategori gerekli",
+  "errItemQuantityMin": "Adet ≥ 1 olmalı",
+  "errItemReturnDaysMin": "Deneme günü ≥ 1 olmalı",
+  "errItemStatusEmpty": "Durum gerekli",
+  "errItemNotFound": "Eşya bulunamadı veya silindi",
+  "errEventTypeEmpty": "Olay türü gerekli",
+  "errEventDateFormat": "Tarih yyyy-MM-dd olmalı",
+  "errEventReturnDateFormat": "İade tarihi yyyy-MM-dd olmalı",
+  "errIcatNameEmpty": "Kategori adı gerekli",
+  "errIcatKindEmpty": "Tür gerekli",
+  "errSchTitleEmpty": "Başlık gerekli",
+  "errSchDateFormat": "Tarih yyyy-MM-dd olmalı",
+  "errSchTimeFormat": "Saat HH:mm olmalı",
+  "errSchKindUnknown": "Bilinmeyen tür",
+  "errSchRepeatUnknown": "Bilinmeyen yineleme",
+  "errVltSiteEmpty": "Ad gerekli",
+  "errVltUserEmpty": "Hesap gerekli",
+  "errVltSecretEmpty": "Anahtar/numara gerekli",
+  "errVltTypeUnknown": "Bilinmeyen kayıt türü",
+  "errVltTotpBase32": "TOTP anahtarı Base32 olmalı",
+  "errMkPassSet": "Ana parola zaten ayarlı (Parolayı değiştir'i kullanın)",
+  "errMkPassUnset": "Ana parola henüz belirlenmedi",
+  "errMkUnavailable": "Şifreleme hazır değil — ana parolayla geri yükleyin",
+  "errGkInviteBad": "Davet kodu hatalı veya zarf bozuk",
+  "errGkEnvelopeBad": "Grup zarfı açılamadı (anahtar uyuşmuyor veya alıcı değilsiniz)",
+  "errGkContentBad": "Grup zarfının içeriği geçersiz",
+  "errCbKeyUnavailable": "Şifreleme hazır değil (önce parolayla geri yükleyin)",
+  "errCbFormatBad": "Yedek içeriği biçimi uyuşmuyor",
+  "errNetUnreachable": "Sunucuya ulaşılamıyor. Ağ bağlantınızı ve sunucu adresini kontrol edin. Uygulamayı yeni kurduktan sonra da hata sürüyorsa, sistem ayarlarından ağ erişimine izin verin (Kablosuz veri / Yerel ağ) ve tekrar deneyin.",  "errMedNameEmpty": "İlaç adı gerekli",
+  "errMemberNameEmpty": "Üye adı boş olamaz",  "errGkPhotoFekFail": "Foto anahtarı çözülemedi (anahtar uyuşmuyor) — paylaşmadan önce anahtarı geri yükleyin",
+  "errSyncNotConfigured": "Önce sunucu adresini ve token’ı yapılandır",
+  "errE2eeAlreadyEnabled": "E2EE bu sunucuda zaten etkin — «Ana parola ile kilidi aç» üzerine dokun ve özgün parolayı gir. Yeniden etkinleştirmek yeni anahtar üretir ve eski veriler okunamaz olur",
+  "errE2eeLocalDataNoEnvelope": "Bu cihazda eski bir anahtarla şifrelenmiş veriler var, ama sunucuda eşleşen anahtar zarfı yok. Yeniden etkinleştirmek bu verileri kalıcı olarak okunamaz yapar. Özgün sunucuya bağlan (hesap değiştir + özgün parola) ya da «Yerel verileri sil» seç",
+  "errE2eeOtherDeviceEnabled": "Başka bir cihaz E2EE’yi önce etkinleştirdi. «Ana parola ile kilidi aç» üzerine dokun ve özgün parolayı kullan — yeniden etkinleştirmek eski verileri okunamaz yapar",
+  "errE2eeEnvelopeMissing": "Sunucuda anahtar zarfı yok (önce özgün cihazda etkinleştir)",
+  "errE2eeEnvelopeIncomplete": "Sunucu anahtar zarfı eksik (wrapped_dek yok)",
+  "errE2eeRecoveryUnsupported": "Sunucu sürümü kurtarma kodlarını desteklemiyor — önce sunucuyu yükselt",
+  "errE2eeRecoveryEnvelopeMissing": "Sunucuda kurtarma kodu zarfı yok (önce özgün cihazda oluştur)",
+  "errE2eeRecoveryEnvelopeIncomplete": "Sunucu kurtarma zarfı eksik (wrapped_dek yok)",
+  "errE2eeNoLocalRecoveryEnvelope": "Bu cihazda kurtarma zarfı yok",
+  "errE2eeKeyMismatchServer": "Yerel anahtar sunucu zarfıyla eşleşmiyor ve parola onu çözamıyor. Eski yerel anahtar devre dışı; sunucunun güncel ana parolasıyla kilidi aç ya da kurtarma kodu kullan",
+  "errE2eePassWrong": "Parola hatalı (sunucu zarfı da denendi). Yakında başka cihazda değiştirdiysen en yenisini gir; yine başarısız olursa ağı kontrol edip tekrar dene",
+  "errE2eeLockedHint": "Kilitli — açmak ve otomatik eşitlemek için ana parolayı gir",
+  "errE2eeDecryptMismatch": "Şifre çözme başarısız: yerel anahtar sunucu şifre metniyle eşleşmiyor — yeni cihazda/yeniden yükledikten sonra «Ana parola ile kilidi aç» kullan",
+  "errGroupKeyEnvelopeMissing": "Bu cihazda grup anahtarı zarfı eksik — davet koduyla yeniden katıl",
+  "errGroupMemberKeysMissing": "Üye kimlik açık anahtarları eksik ({count}) — rotasyon iptal edildi",
+  "errGroupMemberKeysUnavailable": "Üye açık anahtarları alınamıyor — rotasyon kullanılamıyor",
+  "errGroupInviteEnvelopeMissing": "Davetiyede anahtar zarfı eksik",
+  "errGroupKeyNotReady": "Gruba katıldın ama grup anahtarı henüz hazır değil",
+  "errGroupKeyUnavailable": "Grup anahtarı kullanılamıyor — gruba yeniden gir",
+  "errSubCategoryCreateFailed": "Kategori oluşturulamadı",
+  "errGkInviteNoEnvelope": "Davette anahtar zarfı yok — sahibinden yeni kod isteyin",
+  "errGkJoinKeysPending": "Gruba girdiniz ama anahtar hazır değil — eşitlemeyi tekrar deneyin veya sahibinden döndürme ve yeniden davet isteyin",
+  "errGkRotateMembersMissing": "Bazı üyelerin kimlik anahtarı yok; döndürme durduruldu — önce anahtar kurulumunu tamamlamalarını isteyin",
+  "forgetTitle": "Unutma notları",
+  "forgetLocalOnly": "Yalnızca bu cihaz",
+  "forgetHint": "Bir satır yaz — vakti gelince yanar…",
+  "forgetAdd": "Not al (varsayılan süre)",
+  "forgetOptions": "Not seçenekleri",
+  "forgetDirectionLabel": "Yön",
+  "forgetDirNone": "Yok",
+  "forgetDirOut": "Verildi",
+  "forgetDirIn": "Alındı",
+  "forgetAmountLabel": "Tutar (isteğe bağlı)",
+  "forgetAmountInvalid": "Geçersiz tutar biçimi",
+  "forgetNeedContent": "Önce bir şeyler yazın",
+  "forgetSave": "Kaydet",
+  "forgetTtlLabel": "Süre",
+  "forgetTtlDays": "{days} g",
+  "@forgetTtlDays": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "forgetTtlCustom": "Özel",
+  "forgetTtlCustomLabel": "Gün (1-{max})",
+  "@forgetTtlCustomLabel": {
+    "placeholders": {
+      "max": {}
+    }
+  },
+  "forgetTtlInvalid": "Günler 1-{max} arasında olmalı",
+  "@forgetTtlInvalid": {
+    "placeholders": {
+      "max": {}
+    }
+  },
+  "forgetSaveOptions": "Kaydetme seçenekleri",
+  "forgetEmpty": "Bekleyen yok — bir satır yazın; vakti gelince yanar",
+  "forgetBurnToday": "Bugün yanar",
+  "forgetBurnTomorrow": "Yarın yanar",
+  "forgetBurnInDays": "{days} gün kaldı",
+  "@forgetBurnInDays": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "forgetBurnNow": "Yanıyor",
+  "forgetSettleTooltip": "Kapat (şimdi yak)",
+  "forgetBurned": "Yandı",
+  "forgetAdded": "Not alındı — {days} gün içinde yanacak",
+  "@forgetAdded": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "helpPermPhotosP": "Foto eki eklerken kullanılır — yalnızca seçtiğiniz fotoğraflar, tam tarama yok.",
+  "helpPermNotif": "Bildirimler (ajanda/ilaç hatırlatmaları)",
+  "helpPermNotifP": "Cihazda tetiklenen yerel hatırlatmalar — ağ iletişimi yok.",
+  "helpPermNetwork": "Ağ (veri eşitleme)",
+  "helpPermNetworkP": "Bulut eşitleme sunucusuyla iletişim — uçtan uca şifreli eşitleme ve yedekleme için.",
+  "helpPermBiometric": "Biyometri (Face ID / parmak izi)",
+  "helpPermBiometricP": "Yalnızca sistem biyometrik istemini çağırır — uygulama parmak izi/yüz verisi toplamaz veya saklamaz, yalnızca geçti/kalmadı sonucunu alır; açma kimliği sistem güvenli deposunda kalır.",
+  "helpPermFooter": "Uygulamanın istediği tüm izinler bunlar. Asla istemiyoruz: kişiler, arka plan konumu veya arka plan pano erişimi.",
+  "helpDiscHealth": "Sağlık kayıtları",
+  "helpDiscHealthP": "Sağlık özellikleri yalnızca muayeneleri, ilaçları ve sonuçları kaydeder, hatırlatır ve arşivler — tıbbi tavsiye, teşhis veya tedavi vermez. Sağlık sorunlarınız için yetkili bir hekime başvurun.",
+  "helpDiscSecurity": "Veri güvenliği",
+  "helpDiscSecurityP": "Verileriniz uçtan uca şifrelemeyle korunur. Ana parolayı ve kurtarma kodunu güvende tutun — kaybedilirse sunucu tarafındaki veriler kurtarılamaz. Düzenli olarak yedekleri güvenli yerel depoya alın.",
+  "helpDiscAvail": "Hizmet kullanılabilirliği",
+  "helpDiscAvailP": "Veriler varsayılan olarak cihazınızdadır; bulut arızası kayıt ve görüntülemeyi etkilemez. Hizmet kesintisi sorumluluğu, son 12 ayda ödediğiniz ücretlerle sınırlıdır.",
+  "helpDiscUser": "Kullanıcı sorumluluğu",
+  "helpDiscUserP": "Girdiğiniz verilerin doğruluğundan siz sorumlusunuz; uygulamayı yasa dışı içerik depolamak için kullanmayın.",
+  "helpDiscScope": "Sorumluluk reddi kapsamı",
+  "helpDiscScopeP": "Yasanın izin verdiği ölçüde dolaylı zararlardan ve kazanç kaybından sorumlu değiliz; parola kaybından kaynaklanan veri kaybı uçtan uca şifrelemenin tasarım özelliğidir ve tazmin edilmez.",
+  "helpDocBackupTitle": "Yedekleme ve dışa aktarma",
+  "helpDocBackupBody": "Tüm veriler dilediğiniz an cihazınıza JSON/CSV olarak aktarılır. Bulut verileri uçtan uca şifrelidir ve sunucu tarafından okunamaz; dışa aktarılan dosyalar şifreli değildir — güvenli bir yerde saklayın.",
+  "helpDocSubTitle": "Abonelik ve kota",
+  "helpDocSubBody": "Tüm veriler varsayılan olarak cihazdadır — uygulama kutudan çıkar; bulut eşitleme ve yedekleme, farklı depolama düzeyleriyle barındırma aboneliğine dahildir. Planınızı ve kullanımı Yönetim → Abonelik'te görün.",
+  "storageRowsCountN": "{n} kayıt",
+  "consentGateTitle": "Abscondix'e hoş geldiniz",
+  "consentGatePrivacy": "Gizlilik Politikası Özeti",
+  "consentGateP1": "Yalnızca e-posta (kayıt için) ve kullanım üst verisi toplarız — verilerinizin içeriği cihazda şifrelenir, sunucu okuyamaz",
+  "consentGateP2": "Reklam yok, izleme yok, üçüncü taraf analitiği yok, veri satışı yok",
+  "consentGateP3": "Uygulama sağlık kayıtları içerir (hassas kişisel veri, ilk kullanımda ayrı onay istenir)",
+  "consentGateWarn": "Önemli uyarı",
+  "consentGateWarnBody": "Ana parola ve 12 kelimelik kurtarma kodu yalnızca sizde — kaybedilirse bulut verileri kurtarılamaz (uçtan uca şifrelemenin doğası). Kurtarma kodunu mutlaka yedekleyin.",
+  "consentGatePrivacyLink": "Tam Gizlilik Politikası",
+  "consentGateTermsLink": "Hizmet Şartları",
+  "consentGateAgree": "Kabul et ve devam et",
+  "consentGateDisagree": "Kabul etmiyorum",
+  "consentGateDisagreeTitle": "Onay gerekli",
+  "consentGateDisagreeBody": "Abscondix, Gizlilik Politikası ve Hizmet Şartları'nı anlayıp kabul etmenizi gerektirir. Bunları dilediğiniz an Yardım Merkezi'nde görebilirsiniz.",
+  "consentGateDisagreeRetry": "Tekrar incele",
+  "consentGateExit": "Uygulamadan çık",
+  "regConsentLabel": "Hizmet Şartları ve Gizlilik Politikası'nı okudum ve kabul ediyorum; uçtan uca şifrelemenin parola kaybı = bulut verilerinin kurtarılamaz olması anlamına geldiğini anlıyorum",
+  "healthConsentBarHint": "Sağlık verileri hassas kişisel bilgidir; yalnızca cihazlarınızda ve şifreli bulutta uçtan uca şifreli tutulur. Tüm sağlık kayıtlarını dilediğiniz an silebilirsiniz.",
+  "healthConsentBarExpand": "Tam bildirimi gör",
+  "regConsentRequired": "Devam etmek için onay kutusunu işaretleyin",
+  "fbEmailIntro": "Sorun mu, öneri mi? Bize yazın. E-posta sunucumuza bağlı değildir ve kesintilerde bile çalışır.",
+  "@fbEmailIntro": {
+    "type": "text"
+  },
+  "fbOpenMail": "E-posta uygulamasını aç",
+  "@fbOpenMail": {
+    "type": "text"
+  },
+  "fbCopyAddress": "Adresi kopyala",
+  "@fbCopyAddress": {
+    "type": "text"
+  },
+  "fbCopied": "Kopyalandı — e-posta uygulamanıza yapıştırın",
+  "@fbCopied": {
+    "type": "text"
+  },
+  "fbEmailNote": "E-postanız sunucularımızdan geçmez. Ekran görüntülerini doğrudan e-posta uygulamasında ekleyin.",
+  "@fbEmailNote": {
+    "type": "text"
+  },
+  "fbMailSubject": "Abscondix geri bildirim",
+  "diagLogTile": "Tanılama günlüğünü dışa aktar",
+  "diagLogIntro": "Tanılama günlükleri yalnızca teknik bilgi içerir (hatalar, yığın izleri, modül adları ve zaman damgaları) — verilerinizden hiçbiri yoktur. Yerel olarak 30 gün saklanır. Sorunları teşhis etmemize yardımcı olmak için dışa aktarılan dosyayı bir geri bildirim e-postasına ekleyin.",
+  "diagLogConfirm": "Dışa aktar",
+  "diagLogEmpty": "Dışa aktarılacak günlük henüz yok",
+  "diagLogDone": "Tanılama günlüğü dışa aktarıldı: {where}",
+  "diagLogWhereShared": " paylaşım paneli (iOS’ta Dosyalar’a kaydederken seçtiğin konum)",
+  "diagLogWhereDownload": "tarayıcı indirmesi (varsayılan İndirilenler klasörü)",
+  "diagLogFailed": "Dışa aktarma başarısız: {error}",
+  "@fbMailSubject": {
+    "type": "text"
+  },
+  "fbMailBody": "Sorununuzu veya önerinizi yazın:\n\n\n—\nUygulama sürümü: {version}\nPlatform: {platform}\nDil: {language}",
+  "@fbMailBody": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      },
+      "platform": {
+        "type": "String"
+      },
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "entValidityLabel": "Geçerlilik: {value}",
+  "@entValidityLabel": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "entValidityPermanent": "Kalıcı",
+  "@entValidityPermanent": {
+    "type": "text"
+  },
+  "entValidityUntil": "{date} kadar",
+  "@entValidityUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "deviceRevoked": "Cihaz iptal edildi",
+  "deviceRevokeCurrentDone": "Bu cihaz iptal edildi — yerel veriler bir sonraki çevrimiçi olduğunda silinecek; kullanmak için yeniden eşleştirin",
+  "syncLocked": "Kilitli — açmak ve otomatik eşitlemek için ana parolayı girin",
+  "syncSessionRevoked": "Bu cihazın oturumu uzaktan iptal edildi — yerel veriler silindi; yeniden eşleştirin veya giriş yapın",
+  "accRecoverTitle": "Eşitleme jetonunu kurtar",
+  "accRecoverBody": "Bağlı e-postadan eşleştirme kodu alın, kodu ve ana parolayı girin (eski jeton geçersiz olur; veriler ana parolayla korunur, etkilenmez)",
+  "vltTypePasskey": "Passkey",
+  "vltSitePasskey": "Site veya hizmet",
+  "vltFieldRecovery": "Kurtarma kodları (isteğe bağlı)",
+  "vltAuthenticator": "Anahtarın saklandığı yer",
+  "vltAuthIcloud": "iCloud Anahtar Zinciri",
+  "vltAuthBrowser": "Tarayıcı veya telefon",
+  "vltAuthHardware": "Donanım güvenlik anahtarı",
+  "vltAuthManager": "Şifre yöneticisi",
+  "vltAuthOther": "Diğer",
+  "accE2eeIgnoreBtn": "Eski satırları yoksay (bir daha gösterme)",
+  "placeKindName": "Konum",
+  "placeAddAction": "Konum ekle",
+  "placeEmpty": "Favori konum yok — restoran, gizli köşe, sık gittiğiniz yerler: kaydedin",
+  "placeGroupUngrouped": "Grupsuz",
+  "placeFormAdd": "Konum ekle",
+  "placeFormEdit": "Konumu düzenle",
+  "placeFieldName": "Konum adı",
+  "placeFieldNote": "Not (isteğe bağlı)",
+  "placeFieldGroup": "Grup (isteğe bağlı)",
+  "placeAdded": "Favorilere eklendi",
+  "placeUpdated": "Güncellendi",
+  "placeDeleted": "Silindi",
+  "placeDeleteConfirm": "«{name}» favorisi silinsin mi?",
+  "@placeDeleteConfirm": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "placeDeleteImpact": "Yalnızca bu yer imi silinir, diğer veriler etkilenmez.",
+  "clPageTitle": "Listeler",
+  "clCreate": "Yeni liste",
+  "clPresetSection": "Hazır listeler",
+  "clMySection": "Listelerim",
+  "clMyEmpty": "Kendi listeniz yok — seyahat hazırlığı, proje kontrol listesi… sağ alttaki +'ya dokunun",
+  "clSubtitle": "{n} madde",
+  "@clSubtitle": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "clSubtitleRich": "{n} madde · açıklamalı",
+  "@clSubtitleRich": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "clCreateTitle": "Yeni liste oluştur",
+  "clEditTitle": "«{t}» düzenle",
+  "@clEditTitle": {
+    "placeholders": {
+      "t": {}
+    }
+  },
+  "clFieldTitle": "Liste başlığı",
+  "clFieldItem": "Madde",
+  "clFieldDetail": "Açıklama (isteğe bağlı — nasıl/ne)",
+  "clAddItem": "Madde ekle",
+  "clEdit": "Listeyi düzenle",
+  "clResetChecks": "İşaretleri sıfırla",
+  "clResetDone": "Sıfırlandı — yeniden kontrol edebilirsiniz",
+  "clCreated": "Liste oluşturuldu",
+  "clSaved": "Liste kaydedildi",
+  "clGone": "Liste yok (silinmiş olabilir)",
+  "clErrTitleEmpty": "Liste başlığı gerekli",
+  "clErrNoItems": "En az bir madde gerekli",
+  "placeFieldAddress": "Adres (isteğe bağlı)",
+  "placeFieldAddressHint": "örn. Zhongshan Cd. 88 (dokununca yol tarife açılır)",
+  "placeFieldCoord": "Koordinat (isteğe bağlı)",
+  "placeFieldCoordHint": "Harita paylaşım bağlantısını veya koordinatları yapıştırın, ör. 39.92, 32.85",
+  "albumTitle": "Materyaller",
+  "albumEmpty": "Henüz içerik yok — sağ alttaki +'ya dokunun (foto/video/ses/dosya, uçtan uca şifreli)",
+  "albumAddPhoto": "Koleksiyona ekle",
+  "albumRecStart": "Kayda başla",
+  "albumRecRunning": "Kaydediliyor… kaydetmek için «Durdur»a dokunun",
+  "albumRecHint": "Kayıt koleksiyonda şifreli saklanır (yalnızca bu ve eşitlenmiş cihazlarda görünür)",
+  "albumFormatsHint": "Dosyalar: PDF/Word/Excel/PPT/TXT/Markdown/CSV/JSON/ZIP; medya: MP3/M4A/WAV/MP4/MOV vb.; dosya başına 128MB sınırı, uçtan uca şifreli",
+  "attachSectionTitle": "Ekler (uçtan uca şifreli)",
+  "attachOcrHint": "Bir fotoğrafa dokunarak önizle — metin tanıma önizlemede kullanılabilir",
+  "attachAddPhoto": "Fotoğraf",
+  "attachAddVideo": "Video",
+  "attachAddRec": "Ses kaydı",
+  "attachAddFile": "Dosya",
+  "attachAdd": "Ek ekle",
+  "attachOpen": "Aç",
+  "attachBadType": ".{ext} türü desteklenmiyor (PDF/Office/TXT/ZIP vb.)",
+  "attachRec": "Kaydet",
+  "attachRecStop": "Durdur",
+  "attachMicDenied": "Mikrofon izni reddedildi (sistem ayarlarından izin verip tekrar deneyin)",
+  "attachVideo": "Video",
+  "attachTooLarge": "Dosya 128MB sınırını aşıyor (daha kısa kesit seçin veya sıkıştırın)",
+  "videoSourceTitle": "Video kaynağı",
+  "videoSourceRecord": "Çek",
+  "videoSourceFromGallery": "Galeriden",
+  "videoSourceFilter": "Video dosyaları",
+  "mapOpenIn": "«{a}» haritada aç",
+  "@mapOpenIn": {
+    "placeholders": {
+      "a": {}
+    }
+  },
+  "mapOpenFailed": "Harita açılamadı (harita uygulaması kurulu değil mi?)",
+  "mapAmap": "Amap",
+  "mapBaidu": "Baidu Maps",
+  "mapApple": "Apple Maps",
+  "mapGoogle": "Google Maps",
+  "notifyTapStopBell": "Zili durdurmak için bildirime dokunun",
+  "@notifyTapStopBell": {},
+  "rebootHintTitle": "Yeniden başlatma sonrası hatırlatmalar hakkında",
+  "rebootHintBody": "Bazı sistemler (örn. Xiaomi/Redmi) otomatik başlatmayı kısıtlar — telefon yeniden başlatıldığında hatırlatmalar sesli gelmeyebilir. Ayarlardan otomatik başlatmaya izin verin, normale döner. Vermeseniz de telefon yeniden başlatılmadığı sürece her şey çalışır. Karar sizin.",
+  "clCopy": "Listeyi kopyala",
+  "clCopied": "«Listelerim»e kopyalandı — yeniden adlandırabilirsiniz",
+  "clCopySuffix": "(kopya)",
+  "clExpandAll": "Tümünü aç",
+  "clCollapseAll": "Tümünü kapat",
+  "clResetPreset": "Hazır hale sıfırla",
+  "clResetPresetConfirm": "Yalnızca bu liste sıfırlanır: başlık ve maddeler hazır hale döner, işaretler ve düzenlemeleriniz atılır.",
+  "overviewIncomeStructure": "Gelir yapısı",
+  "overviewExpenseLayers": "Gider katmanları",
+  "overviewFixedExpense": "Sabit giderler",
+  "overviewVariableExpense": "Değişken giderler",
+  "overviewFixedTag": "sabit",
+  "overviewTrend": "Eğilim",
+  "overviewCashFlow": "Nakit akışı",
+  "overviewNetWorth": "Net varlık",
+  "accountsAssets": "Varlıklar",
+  "accountsLiabilities": "Yükümlülükler",
+  "kindCounterparty": "Karşı taraf",
+  "ledgerSegOverview": "Genel",
+  "ledgerSegDetail": "Ayrıntı",
+  "ledgerSegAccounts": "Hesaplar",
+  "filterBooks": "Defterler",
+  "filterAccounts": "Hesaplar",
+  "filterPeriodWeek": "Hafta",
+  "filterPeriodMonth": "Ay",
+  "filterPeriodQuarter": "Çeyrek",
+  "filterPeriodYear": "Yıl",
+  "bookHidden": "gizli",
+  "bookShow": "Göster",
+  "bookHide": "Gizle",
+  "accHidden": "gizli",
+  "accShow": "Göster",
+  "accHide": "Gizle",
+  "bookClosed": "kapalı",
+  "prefWeekStart": "Hafta başlangıcı",
+  "prefWeekStartMon": "pazartesi",
+  "prefWeekStartSun": "pazar",
+  "admCancel": "İptal",
+  "admCopy": "Kopyala",
+  "admOk": "Tamam",
+  "admUserEmail": "E-posta",
+  "formDiscardChangesHint": "Form kaydedilmedi; kapatmak değişiklikleri kaybettirir. Bu değişikliklerden vazgeçilsin mi?",
+  "@formDiscardChangesHint": {
+    "type": "text"
+  },
+  "formDiscardChangesConfirm": "Değişiklikleri at",
+  "@formDiscardChangesConfirm": {
+    "type": "text"
+  },
+  "categoryTier1": "Kategori",
+  "hierarchyCardTitle": "İhtiyaç katmanı dağılımı",  "@categoryTier1": {
+    "type": "text"
+  },
+  "categoryTier2": "Alt kategori (isteğe bağlı)",
+  "@categoryTier2": {
+    "type": "text"
+  },
+  "categoryTier2None": "Yalnızca 1. düzey",
+  "@categoryTier2None": {
+    "type": "text"
+  },
+  "regConfiguring": "Uçtan uca şifreleme yapılandırılıyor…",
+  "accStatusTierExpiry": "Geçerlilik süresi",
+  "entTierNoExpiry": "Süresiz",
+  "loginProgress": "Giriş yapılıyor…",
+  "syncProgressBanner": "Veriler eşitleniyor… ({count} satır alındı)",
+  "@syncProgressBanner": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "helpDataCollectionTitle": "Toplanan veriler listesi",
+  "helpDataSharingTitle": "Üçüncü taraflarla paylaşım listesi",
+  "helpPermissionsTitle": "Sistem izinleri",
+  "helpDisclaimerTitle": "Sorumluluk reddi",
+  "helpDcCollectGroup": "Topladığımız",
+  "helpDcNotCollectGroup": "Toplamadıklarımız",
+  "helpDcLogsGroup": "Günlükler (30 gün)",
+  "helpDcRowEmail": "E-posta adresi",
+  "helpDcRowEmailP": "Kayıt, giriş doğrulama, hesap kurtarma, bildirimler",
+  "helpDcRowUsage": "Kullanım (bayt/satır)",
+  "helpDcRowUsageP": "Kota yönetimi ve kullanım görünümü",
+  "helpDcRowActive": "Son etkinlik zamanı",
+  "helpDcRowActiveP": "Hizmet işleyişi, bekleme süresi hesabı",
+  "helpDcRowDevice": "Cihaz platformu ve adı",
+  "helpDcRowDeviceP": "Cihaz yönetimi («Cihazlarım» listesi)",
+  "helpDcRowProfile": "Takma ad ve avatar",
+  "helpDcRowProfileP": "Aile paylaşımında karşılıklı tanıma (şifreli saklanır)",
+  "helpDcRowOcr": "Tanıma kalitesi geri bildirimi",
+  "helpDcRowOcrP": "Yalnızca geri bildirim e-postasını kendin gönderdiğinde — ekli belgeler yalnızca tanımayı geliştirmek için",
+  "helpDcNoContent": "Veri içeriği",
+  "helpDcNoContentP": "Uçtan uca şifreleme — sunucu teknik olarak okuyamaz",
+  "helpDcNoContacts": "Kişiler / konum / foto bilgisi",
+  "helpDcNoContactsP": "Toplanmaz, yüklenmez",
+  "helpDcNoTrackers": "Reklam kimliği / cihaz kimliği",
+  "helpDcNoTrackersP": "Toplanmaz",
+  "helpDcNoBehavior": "Davranış / tık akışı",
+  "helpDcNoBehaviorP": "Toplanmaz; üçüncü taraf analitiği yok",
+  "helpDcRowLog": "IP ve istek yolu",
+  "helpDcRowLogP": "Yalnızca güvenlik/sorun giderme; 30 gün sonra otomatik silinir",
+  "helpDcRequired": "zorunlu",
+  "helpDcOptional": "isteğe bağlı",
+  "helpDcFooter": "Bu liste Çin PIPL Md. 17'ye göre hazırlanmıştır; ayrıntılar Gizlilik Politikası'nda.",
+  "helpDsIntro": "Aşağıdaki durumlar dışında kişisel verilerinizi hiçbir üçüncü tarafa vermeyiz.",
+  "helpDsMail": "E-posta servisi (Alibaba Cloud)",
+  "helpDsMailP": "Doğrulama kodları ve bildirimleri gönderir; yalnızca alıcı adresi paylaşılır. Alibaba Cloud DirectMail kullanıyoruz.",
+  "helpDsPay": "Ödeme sağlayıcıları (Apple / Google / Paddle)",
+  "helpDsPayP": "Abonelik ödemelerini işler; sipariş bilgisi paylaşılır (veri içeriği hariç). Ödemeyi sağlayıcı doğrudan işler; ödeme bilgisi saklamayız.",
+  "helpDsNoSell": "Üçüncü taraflara satılmaz",
+  "helpDsNoSellP": "Kişisel verilerinizi satmıyor veya ticarete koşmuyoruz.",
+  "helpDsNoAds": "Reklam için değil",
+  "helpDsNoAdsP": "Reklam, üçüncü taraf analitiği veya davranış takibi yok.",
+  "helpDsNoTrain": "AI eğitimi için değil",
+  "helpDsNoTrainP": "İçerik şifreli — teknik olarak erişemeyiz, dolayısıyla eğitim verisine giremez.",
+  "helpPermCamera": "Kamera (çekim)",
+  "helpPermCameraP": "İstediğinizde foto eki çekmek için; arka planda kullanılmaz.",
+  "helpPermPhotos": "Foto galerisi (seçim)",
+  "bookDeleteEntry": "Defteri sil",
+  "bookDeleteConfirm": "Defter silinsin mi? İşlemleri kalır («Tümü»nde görünür); defter çöpten geri alınabilir.",
+  "disableKeepHistory": "Devre dışı bırak (geçmiş korunur)",
+  "customTypeLabel": "Özel tür",
+  "customTypeHint": "örn. Tamir / Kuru temizleme",
+  "eventDateLabel": "Olay tarihi",
+  "counterpartyLabel": "İlgili kişi",
+  "counterpartyRequired": "İlgili kişi",
+  "counterpartyHint": "kime / kimden / kim zabaya aldı",
+  "expectedReturnLabel": "Beklenen iade",
+  "toastTypeRequired": "Olay türünü seçin veya yazın",
+  "toastCounterpartyRequired": "İlgili kişiyi girin (kime/kimden/kim)",
+  "toastReturnDateRequired": "İade tarihini seçin",
+  "btnRecord": "Kaydet",
+  "noteLabel": "Not",
+  "itemCategoriesTitle": "Eşya kategorileri",
+  "newKind": "Yeni tür",
+  "categoryWithCount": "{name} ({n})",
+  "newTopCategoryKind": "Yeni üst kategori ({kind})",
+  "newKindTitle": "Tür adı",
+  "disableKeepHistoryItems": "Devre dışı bırak (eşyalar korunur)",
+  "defaultCategoryName": "Diğer",
+  "eventsHistoryTitle": "Olay geçmişi · {name}",
+  "noEvents": "Henüz olay yok",
+  "inviteShowQr": "QR göster",
+  "groupMembersLoadError": "Üyeler yüklenemedi — çıkarıldıysanız yerel kopyalar yalnızca referans (veri yönetiminden temizleyin)",
+  "regModeInvite": "Davet kodu",
+  "regEmail": "E-posta",
+  "regSendCode": "Kod gönder",
+  "regModeOpen": "Açık kayıt",
+  "regVCodeLabel": "E-posta kodu",
+  "regOpenModeHint": "Kod gönderildi. Kayıt sayfasında alınan kodu girin; hata olursa sunucu gerekçesi gösterilir (pencere kapalı/kota dolu).",
+  "accRegisterBody": "Üç adım: sunucu adresi + davet kodu (yöneticinin verdiği tek kullanımlık) + ana parola. Eşitleme ve şifreleme otomatik kurulur.",
+  "regSubmit": "Kaydol",
+  "regDoneTitle": "Kayıt tamam — eşitleme kuruldu",
+  "regDoneUser": "Kullanıcı ID: {id}",
+  "@regDoneUser": {
+    "placeholders": {
+      "id": {}
+    }
+  },
+  "regDoneNext": "Jeton otomatik kaydedildi. Şifreleme etkin, ilk eşitleme tamam — yapılacak başka bir şey yok.",
+  "regDoneNextV2": "Parola belirlendi, şifreleme etkin, ilk eşitleme tamam.\n\nDiğer cihazlarda giriş için «Cihazlarım»dan eşleştirme kodu üretin.",
+  "regSwitchTitle": "Hesap değiştirilsin mi? Yerel veri var",
+  "regSwitchBody": "Cihaz mevcut hesabın verilerini ve anahtarlarını tutuyor. Şimdi değiştirirseniz sonraki eşitleme bu verileri yeni hesaba iter. Önerilen: «Temizle ve değiştir» — yerel veriler silinir (eski hesabın sunucu kopyası dokunulmaz), sonra yeni parola belirlenip eşitlenir.",
+  "regSwitchWipe": "Temizle ve değiştir",
+  "accRegister": "Yeni hesap oluştur",
+  "accCodeHint": "Yöneticinin konsoldan verdiği tek kullanımlık davet kodu — yeni hesap açmak için",
+  "accNewPassHint": "En az 8 karakter; verilerinizi şifreler — kaybederseniz kurtarma koduyla sıfırlanır",
+  "accFieldUrl": "Sunucu adresi",
+  "accFieldInviteCode": "Davet kodu",
+  "accFieldToken": "Hesap jetonu",
+  "accFieldMasterPass": "Ana parola",
+  "accScanLogin": "QR ile giriş",
+  "accPairGenerate": "Web'de giriş (eşleştirme kodu)",
+  "accPairLoginWeb": "Kodla giriş",
+  "accPairCodeLogin": "Giriş",
+  "accPairCodeLabel": "Eşleştirme kodu",
+  "accPairCodeHint": "Giriş yapılmış telefonda 8 haneli kod üretin. 10 dakika geçerli, tek kullanım.",
+  "accPairLoginBody": "Telefondaki kodu ve ana parolayı girin. Kod yalnızca jetonla takas edilir; verilerin şifresi ana parolayla çözülür. Eski hesabın yerel verileri silinir (sunucu etkilenmez), sonra hesap geri yüklenir.",
+  "accPairCodeTitle": "Web eşleştirme kodu",
+  "accPairCodeExpires": "{time} kadar geçerli",
+  "@accPairCodeExpires": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "accPairCodeCopy": "Kopyala",
+  "accPairCodeCopied": "Kod kopyalandı",
+  "accPairCodeRefresh": "Kodu yenile",
+  "accPairCodeInvalid": "Kod geçersiz; yeniden üretin",
+  "accPairCodeExpired": "Kodun süresi doldu; yenileyip tekrar deneyin",
+  "accPairLocked": "Çok fazla deneme. 15 dakika sonra tekrar dene.",
+  "accNeedFields": "Tüm alanları doldurun (parola ≥ 8 karakter)",
+  "accLoginTitle": "Giriş",
+  "accLoginNeedFields": "Tüm alanları doldurun",
+  "accLoginBody": "Ana parolayı girin (QR'dan kimlik bilgileri alındı)",
+  "accResendIn": "{s} sn içinde yeniden",
+  "@accResendIn": {
+    "placeholders": {
+      "s": {
+        "type": "Object"
+      }
+    }
+  },
+  "accCodeSent": "Kod gönderildi ({delivery})",
+  "@accCodeSent": {
+    "placeholders": {
+      "delivery": {
+        "type": "Object"
+      }
+    }
+  },
+  "accSwitch": "Hesabı değiştir",
+  "devicesPairCodeExpires": "Geçerlilik",
+  "accAddDevice": "Cihaz ekle",
+  "devicesTitle": "Cihazlarım",
+  "devicesEmpty": "Eşleştirilmiş cihaz yok (kodla giriş yapılmadı veya sunucu eski)",
+  "devicesLoadFail": "Yüklenemedi: {e}",
+  "@devicesLoadFail": {
+    "placeholders": {
+      "e": {}
+    }
+  },
+  "devicesUnsupported": "Sunucu sürümü eski; cihaz yönetimi desteklenmiyor",
+  "deviceCurrent": "Mevcut",
+  "deviceLastUsed": "Son etkinlik: {t}",
+  "@deviceLastUsed": {
+    "placeholders": {
+      "t": {}
+    }
+  },
+  "deviceRevoke": "İptal et",
+  "deviceRevokeTitle": "Cihaz oturumunu iptal et",
+  "deviceRevokeBody": "İptalden sonra eşitleme anında durur; cihaz bir dahaki çevrimiçi olduğunda yerel verileri (foto ve anahtarlar dahil) otomatik ve kalıcı olarak silinir. Silme için cihazın çevrimiçi olması gerekir.",
+  "deviceRevokeCurrentBody": "Bu MEVCUT cihaz! İptalden sonra eşitleme durur ve cihaz bir dahaki çevrimiçi olduğunda TÜM yerel veriler (foto ve anahtarlar dahil) otomatik ve geri alınamaz şekilde silinir. Yerelde gereken bir şey kalmadığından emin olun.",
+  "e2eePassChanged": "Parola değiştirildi (veriler yeniden şifrelenmedi; zarf yeniden paketlendi)"
+}

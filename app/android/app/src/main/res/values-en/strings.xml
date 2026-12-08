@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bell_channel_name">Reminder bell</string>
+    <string name="bell_service_title">Abscondix reminder</string>
+    <string name="bell_service_text">Reminder ringing, tap to stop</string>
+    <string name="bell_service_stop">Stop</string>
+</resources>

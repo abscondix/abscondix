@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App 名（2026-09-21 localization）：默认=拼音 Abscondix（国际环境）；
+         中文环境（values-zh）=Abscondix。品牌名要换只改这两处。 -->
+    <string name="app_name">Abscondix</string>
+    <!-- 提醒铃声前台服务通知文案（2026-09-10）；英文见 values-en -->
+    <string name="bell_channel_name">提醒铃声</string>
+    <string name="bell_service_title">Abscondix提醒</string>
+    <string name="bell_service_text">提醒响铃中，点按停止</string>
+    <string name="bell_service_stop">停止</string>
+</resources>

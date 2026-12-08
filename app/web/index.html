@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <!-- 2026-12-06 补审修复：移动端布局视口（缺省按 980px 渲染——PWA/移动 web 布局必需） -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Abscondix 端到端加密的个人与家庭数据管理：记账 · 物品 · 健康 · 日程 · 保险库">
+
+  <!-- PWA（2026-11-22 PWA 增强批：manifest 链接 + 主题色 + Service Worker 注册） -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#16333C">
+  <meta name="application-name" content="Abscondix">
+
+  <!-- iOS / 移动端 -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="妥匣">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png?v=1122">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png?v=1122"/>
+
+  <title>妥匣 Abscondix</title>
+</head>
+<body>
+  <!-- PWA Service Worker（2026-11-22 重做：自定义 sw.js + NetworkFirst
+       策略——解决 2026-09-01 旧 SW CacheFirst 导致部署后需二次刷新的
+       实锚。新策略：JS/HTML 在线时永远从服务器取最新，离线才回落缓存） -->
+  <script>
+    // PWA standalone 检测（2026-11-22 PWA 接管批：单标签锁判断用——
+    // standalone 窗口优先接管锁，浏览器标签让位显示「已迁移到 App」）
+    window.__isPwaStandalone =
+      window.matchMedia('(display-mode: standalone)').matches ||
+      window.navigator.standalone === true;
+
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker
+          .register('sw.js', { scope: './' })
+          .catch(function (err) {
+            console.warn('SW registration failed:', err);
+          });
+      });
+    }
+  </script>
+  <!-- Argon2 WASM 引擎（web 解锁加速，方案 C 2026-09-09 拍板；defer 先于 async 主包可用） -->
+  <script src="hash-wasm.umd.js" defer></script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

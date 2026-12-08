@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 启动闪屏品牌底色（2026-11-13）：墨青 #16333C（品牌图标终稿口径） -->
+<resources>
+    <color name="launch_bg">#FF16333C</color>
+</resources>

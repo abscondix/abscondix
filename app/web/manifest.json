@@ -1,0 +1,27 @@
+{
+  "name": "妥匣 Abscondix",
+  "short_name": "Abscondix",
+  "id": "/app/",
+  "start_url": "/app/",
+  "scope": "/app/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "background_color": "#16333C",
+  "theme_color": "#16333C",
+  "description": "端到端加密的个人与家庭数据管理：记账 · 物品 · 健康 · 日程 · 保险库 · 应急包",
+  "orientation": "any",
+  "prefer_related_applications": false,
+  "categories": ["finance", "productivity", "lifestyle"],
+  "lang": "zh",
+  "dir": "auto",
+  "icons": [
+    { "src": "icons/Icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/Icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/Icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/Icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "记一笔", "url": "/app/?action=quick-capture" },
+    { "name": "搜索", "url": "/app/?action=search" }
+  ]
+}

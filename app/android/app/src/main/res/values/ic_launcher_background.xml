@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 旧版纯色底（2026-11-07 图标批后自适应图标改用 drawable/ic_launcher_bg
+     渐变；本值仅作历史兼容兜底，不再被引用） -->
+<resources>
+    <color name="ic_launcher_background">#1B2A4A</color>
+</resources>

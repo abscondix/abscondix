@@ -1,0 +1,9 @@
+/* 桌面名本地化（2026-11-08）：中文环境=妥匣，其余=Abscondix（plist 基底） */
+"CFBundleDisplayName" = "妥匣";
+
+/* 2026-12-06 补审修复：权限描述本地化随桌面名同文件 */
+"NSFaceIDUsageDescription" = "启用生物识别快速解锁后，使用面容 ID 解锁应用数据。";
+"NSCameraUsageDescription" = "用于拍摄物品照片与反馈截图";
+"NSLocalNetworkUsageDescription" = "连接你配置的同步服务器（局域网/家庭服务器）需要访问本地网络。";
+"NSMicrophoneUsageDescription" = "用于录制备忘/问诊等语音附件";
+"NSPhotoLibraryUsageDescription" = "用于为物品、健康记录、反馈添加照片";

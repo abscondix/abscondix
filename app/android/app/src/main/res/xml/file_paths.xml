@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 应用内自更新（2026-09-20）：Dart 下载 APK 到外部专属目录 updates/ 子目录，
+     FileProvider 授予系统安装器只读访问 -->
+<paths>
+    <external-files-path name="updates" path="updates/" />
+</paths>

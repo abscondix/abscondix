@@ -1,0 +1,8 @@
+"CFBundleDisplayName" = "Abscondix";
+
+/* 2026-12-06 补审修复：权限描述英文本地化（App 本体 14 语言、审核观感） */
+"NSFaceIDUsageDescription" = "Unlock your app data with Face ID after enabling biometric quick unlock.";
+"NSCameraUsageDescription" = "Used to take photos for items and feedback screenshots.";
+"NSLocalNetworkUsageDescription" = "Local network access is needed to connect to the sync server you configured (LAN/home server).";
+"NSMicrophoneUsageDescription" = "Used to record voice attachments such as memos and visit notes.";
+"NSPhotoLibraryUsageDescription" = "Used to add photos to items, health records and feedback.";

@@ -1,0 +1,293 @@
+{
+ "zh": {
+  "rooms": [
+   "随身",
+   "厨房",
+   "客厅",
+   "主卧",
+   "次卧",
+   "儿童房",
+   "书房",
+   "餐厅",
+   "卫生间",
+   "主卫",
+   "阳台",
+   "储藏室",
+   "玄关",
+   "走廊",
+   "车库",
+   "院子",
+   "办公室"
+  ],
+  "spots": {
+   "随身": [
+    "手腕",
+    "随身包",
+    "口袋",
+    "挂脖",
+    "身上"
+   ],
+   "厨房": [
+    "洗碗机",
+    "米缸",
+    "筷子笼",
+    "洗菜池",
+    "洗碗池",
+    "消毒柜",
+    "顶柜",
+    "台下柜",
+    "台面",
+    "岛台",
+    "冰箱",
+    "橱柜",
+    "调料架",
+    "微波炉",
+    "烤箱"
+   ],
+   "客厅": [
+    "电视柜",
+    "茶几",
+    "主沙发",
+    "副沙发",
+    "单人沙发",
+    "边几",
+    "书柜",
+    "茶台",
+    "摆件柜",
+    "展示柜",
+    "酒柜",
+    "装饰柜"
+   ],
+   "主卧": [
+    "大衣柜上层",
+    "大衣柜下层",
+    "梳妆台",
+    "床头柜台面",
+    "床头柜第一层抽屉",
+    "床头柜第二层抽屉",
+    "五斗柜",
+    "床底收纳箱",
+    "飘窗柜",
+    "主卫洗手台",
+    "洗澡间"
+   ],
+   "次卧": [
+    "衣柜",
+    "床头柜",
+    "书桌抽屉",
+    "榻榻米箱"
+   ],
+   "儿童房": [
+    "玩具箱",
+    "儿童衣柜",
+    "书架",
+    "爬行垫收纳"
+   ],
+   "书房": [
+    "书架",
+    "书桌抽屉",
+    "抽屉柜",
+    "文件柜",
+    "打印机架"
+   ],
+   "餐厅": [
+    "餐边柜",
+    "酒柜",
+    "餐桌下",
+    "卡座"
+   ],
+   "卫生间": [
+    "浴室柜",
+    "镜柜",
+    "洗手台",
+    "马桶置物架",
+    "洗澡间"
+   ],
+   "主卫": [
+    "主卫洗手台",
+    "镜柜",
+    "洗澡间",
+    "浴室柜"
+   ],
+   "阳台": [
+    "晾衣架",
+    "杂物架",
+    "阳台柜",
+    "洗衣机",
+    "清洁工具架"
+   ],
+   "储藏室": [
+    "储物箱",
+    "货架",
+    "顶层柜"
+   ],
+   "玄关": [
+    "鞋柜",
+    "换鞋凳",
+    "玄关柜抽屉",
+    "钥匙盘"
+   ],
+   "走廊": [
+    "走廊柜"
+   ],
+   "车库": [
+    "工具墙",
+    "工具箱",
+    "货架"
+   ],
+   "院子": [
+    "工具房",
+    "花架"
+   ],
+   "办公室": [
+    "工位抽屉",
+    "文件柜",
+    "办公柜"
+   ]
+  }
+ },
+ "en": {
+  "rooms": [
+   "On Me",
+   "Kitchen",
+   "Living Room",
+   "Master Bedroom",
+   "Bedroom",
+   "Kids Room",
+   "Study",
+   "Dining Room",
+   "Bathroom",
+   "Ensuite",
+   "Balcony",
+   "Storage",
+   "Entryway",
+   "Hallway",
+   "Garage",
+   "Yard",
+   "Office"
+  ],
+  "spots": {
+   "On Me": [
+    "Wrist",
+    "Bag",
+    "Pocket",
+    "Neck",
+    "Body"
+   ],
+   "Kitchen": [
+    "Dishwasher",
+    "Rice Bin",
+    "Utensil Holder",
+    "Sink",
+    "Disinfection Cabinet",
+    "Top Cabinet",
+    "Base Cabinet",
+    "Countertop",
+    "Island",
+    "Fridge",
+    "Cupboard",
+    "Spice Rack",
+    "Microwave",
+    "Oven"
+   ],
+   "Living Room": [
+    "TV Stand",
+    "Coffee Table",
+    "Main Sofa",
+    "Side Sofa",
+    "Armchair",
+    "Side Table",
+    "Bookcase",
+    "Tea Table",
+    "Display Cabinet",
+    "Wine Cabinet"
+   ],
+   "Master Bedroom": [
+    "Wardrobe Top",
+    "Wardrobe Bottom",
+    "Dressing Table",
+    "Nightstand Top",
+    "Nightstand Drawer 1",
+    "Nightstand Drawer 2",
+    "Chest of Drawers",
+    "Under-bed Box",
+    "Bay Window Cabinet",
+    "Ensuite Sink",
+    "Shower"
+   ],
+   "Bedroom": [
+    "Wardrobe",
+    "Nightstand",
+    "Desk Drawer",
+    "Tatami Box"
+   ],
+   "Kids Room": [
+    "Toy Box",
+    "Kids Wardrobe",
+    "Bookshelf",
+    "Play Mat Storage"
+   ],
+   "Study": [
+    "Bookshelf",
+    "Desk Drawer",
+    "Drawer Cabinet",
+    "File Cabinet",
+    "Printer Stand"
+   ],
+   "Dining Room": [
+    "Sideboard",
+    "Wine Cabinet",
+    "Under Dining Table",
+    "Banquette"
+   ],
+   "Bathroom": [
+    "Vanity Cabinet",
+    "Mirror Cabinet",
+    "Sink",
+    "Toilet Rack",
+    "Shower"
+   ],
+   "Ensuite": [
+    "Sink",
+    "Mirror Cabinet",
+    "Shower",
+    "Vanity Cabinet"
+   ],
+   "Balcony": [
+    "Drying Rack",
+    "Shelf",
+    "Balcony Cabinet",
+    "Washing Machine",
+    "Cleaning Rack"
+   ],
+   "Storage": [
+    "Storage Boxes",
+    "Shelving",
+    "Top Cabinet"
+   ],
+   "Entryway": [
+    "Shoe Cabinet",
+    "Bench",
+    "Entry Drawer",
+    "Key Tray"
+   ],
+   "Hallway": [
+    "Hall Cabinet"
+   ],
+   "Garage": [
+    "Tool Wall",
+    "Toolbox",
+    "Shelving"
+   ],
+   "Yard": [
+    "Tool Shed",
+    "Plant Stand"
+   ],
+   "Office": [
+    "Desk Drawer",
+    "File Cabinet",
+    "Office Cabinet"
+   ]
+  }
+ }
+}

@@ -1,0 +1,25 @@
+# gitleaks 配置（默认规则集 + 已核验误报白名单，随仓分发）。
+# 白名单原则：只放行「公开教科书值」与「纯 UI 文案文件」，不放行任何真实凭据形态。
+title = "abscondix gitleaks config"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "已核验误报：RFC 6238 Appendix B 官方 TOTP 测试向量（测试夹具复用的公开教科书值）；l10n 文案键值形态（纯 UI 文案，无真实凭据）"
+regexes = [
+  # Base32("12345678901234567890")——RFC 6238 Appendix B 官方向量及其截断/变体
+  '''GEZDGNBVGY3TQOJ''',
+  # server 测试夹具假值（config_summary「摘要不含 env 值」红线测试；非真实凭据）
+  '''SECRET-TOKEN-abcdef0123456789''',
+  '''SECRET-SMTP-PASS-9876543210''',
+  '''ts-never-appear-9''',
+  '''SECRET-TURNSTILE-5678''',
+  '''SITE-KEY-1234''',
+]
+paths = [
+  # l10n 文案文件：generic-api-key 对 JSON 键值形态的误报（纯 UI 文案）
+  '''app/lib/l10n/.*\.arb''',
+  # CocoaPods 依赖 checksum（64hex），非凭据；历史提交中的 generic-api-key 误报
+  '''app/ios/Podfile\.lock''',
+]

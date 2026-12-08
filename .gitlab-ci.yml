@@ -1,0 +1,165 @@
+# CI 流水线（自建 GitLab + shell 执行器）— 开源仓 app-only 形态
+#
+# 边界：
+# - 本仓只包含 App（Flutter），不含服务端。
+# - 本地 verify 是第一道网；CI 是第二道（防"改 A 坏 B"的漏网回归）。
+# - APK 构建 / 生产部署不在 CI 内——发布永远由维护者手动执行并拍板时机。
+# - 夜间定时：web 构建 + 设备截图回归；在 GitLab「CI/CD → Schedules」
+#   建 nightly 计划（cron "0 19 * * *"）触发。
+# - 需要 server 的 e2e 全链路不在本仓（独立执行环境）——
+#   本仓无 server 目录，e2e 脚本无法自起后端。
+#
+# 首跑慢属预期（依赖全量拉取）；shell 执行器工作区跨任务复用，之后增量。
+
+stages: [test, nightly]
+
+# test 限 push 触发（2026-10-06 夜间实锚：schedule 管道里 test stage 把
+# e2e 挡了 25 分钟——单测在 push 管道已跑过，夜间重复零增量；且 test 一红
+# 会连坐 nightly 全跳过=夜间盲区。夜间管道只跑 nightly stage）。
+# 2026-10-07 全量迁 Mac（项目决策）：旧 runner 跑 app-test 要 14-25 分钟、
+# Mac 同套 113 秒；App 无 Linux 目标端，双平台重复跑同套测试零增量。
+# 2026-11-15：server-test/console-test 已移除（本仓无 server/
+# console 目录）；app-test-mac 的 console 构建回归同步移除。
+app-test-mac:
+  stage: test
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "push"
+  tags: [mac]
+  timeout: 45m
+  script:
+    # 事故锚+既有护栏（2026-10-01 三层执法补位）
+    - for g in scripts/check_*.py; do python3 "$g" || exit 1; done
+    - cd app
+    - /opt/homebrew/bin/flutter pub get
+    - /opt/homebrew/bin/flutter gen-l10n
+    - /opt/homebrew/bin/dart run build_runner build --delete-conflicting-outputs
+    - /opt/homebrew/bin/flutter analyze
+    # 并发=4（2026-10-31 提速：12 核机原 2 并发闲置；golden 时序敏感——
+    # 若现间歇红先回 2 再查）
+    - /opt/homebrew/bin/flutter test --concurrency=4
+
+# ---- 夜间（仅 schedule 触发）。runner 每 job 后 git clean -ffdx 清未跟踪
+# 文件（.g.dart/build/web/node_modules 全不入库）——跨 job 工作区复用不成立
+# （首跑实锚：web 构建缺 .g.dart 编译失败）。因此夜间 job 一律自含前置步骤，
+# 产物经 artifacts 传递（needs 自动恢复，不受 clean 影响）。----
+
+web-nightly-build:
+  stage: nightly
+  tags: [mac]
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "schedule" || $NIGHTLY_FULL == "1"
+      # NIGHTLY_FULL=1：API/网页 Run pipeline 带变量即可全套夜间验证
+  timeout: 30m
+  # 共享 runner 环境重试（2026-11-05 实锚：pipeline 452 sqlite3 预编译件
+  # 下载经 gh-proxy 挂死 29min→超时杀；453 同码 88s 全绿=可恢复的瞬时
+  # 网络停滞，重试换新连接即过）
+  retry:
+    max: 1
+    when:
+      - script_failure
+  script:
+    - cd app
+    - /opt/homebrew/bin/flutter pub get
+    - /opt/homebrew/bin/flutter gen-l10n
+    - /opt/homebrew/bin/dart run build_runner build --delete-conflicting-outputs
+    - /opt/homebrew/bin/flutter build web --release
+    - /opt/homebrew/bin/flutter test test/keyboard_full_guard_test.dart test/keyboard_overlay_guard_test.dart
+  artifacts:
+    paths:
+      - app/build/web
+    expire_in: 3 days
+
+# S3MC wasm 加密 VFS PoC 复验（2026-10-23）：防 drift/sqlite3 升级破坏
+# multipleciphers-VFS 前缀行为；不依赖 server。
+s3mc-poc:
+  stage: nightly
+  tags: [mac]
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "schedule" || $NIGHTLY_FULL == "1"
+  timeout: 20m
+  script:
+    - test -f app/web/sqlite3mc.wasm || (echo 'sqlite3mc.wasm 不在仓' && exit 20)
+    - test -d .e2e-venv || python3 -m venv .e2e-venv
+    - .e2e-venv/bin/pip install -q -i https://pypi.tuna.tsinghua.edu.cn/simple "playwright==1.64.0" pillow
+    - PLAYWRIGHT_DOWNLOAD_HOST=https://cdn.npmmirror.com/binaries/playwright .e2e-venv/bin/python -m playwright install chromium
+    - .e2e-venv/bin/python scripts/e2e_s3mc_poc.py
+
+# Android 模拟器截图回归（2026-10-19）：7 场景像素比对。
+# 2026-10-19 收编主链（pipeline 237 双绿后）：失败即红，不再 allow_failure；
+# 历史波动根因：jniLibs 已由 native assets 替代；模拟器截图改真机。
+device-shot-nightly:
+  stage: nightly
+  tags: [mac]
+  # 与 iOS 段串行（同机双模拟器+build 并行=frame 调度拖慢→teardown 断言实锚）
+  resource_group: device-sim
+  # jniLibs 不入库且 job 后 git clean 清除——缓存 sqlite3mc 产物，
+  # 缓存未命中时 device_shot_ci.py 自动补拉（SHA 校验）
+  cache:
+    key: sqlite3mc-3.5.1
+    paths:
+      - app/android/app/src/main/jniLibs/
+    # 失败 job 也回写缓存：补拉成功后即使后续步骤失败，下轮不再依赖 GitHub
+    when: always
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "schedule" || $NIGHTLY_FULL == "1"
+  # 模拟器 adbd 随机掉线（preflight 一次 offline/一次 supported 实锚）：
+  # 整 job 重试最多 2 次（仍失败=红，不改变收编主链语义）
+  retry:
+    max: 2
+    when:
+      - script_failure
+      - runner_system_failure
+  timeout: 30m
+  # 唯一签名制（2026-11-13）：release 构建需要 key.properties + keystore。
+  # 公开仓不能入库密钥——由项目 CI 变量注入（masked；仅维护者 runner 的
+  # 夜间作业使用）。变量缺失时 Gradle 会以明确信息失败。
+  before_script:
+    - if [ -n "${ANDROID_KEYSTORE_B64:-}" ]; then printf '%s' "$ANDROID_KEYSTORE_B64" | base64 --decode > app/android/app/abscondix-release.jks; fi
+    - if [ -n "${ANDROID_KEY_PROPERTIES_B64:-}" ]; then printf '%s' "$ANDROID_KEY_PROPERTIES_B64" | base64 --decode > app/android/key.properties; fi
+    - chmod 600 app/android/app/abscondix-release.jks app/android/key.properties 2>/dev/null || true
+  script:
+    - test -d .e2e-venv || python3 -m venv .e2e-venv
+    - .e2e-venv/bin/pip install -q -i https://pypi.tuna.tsinghua.edu.cn/simple pillow
+    - .e2e-venv/bin/python scripts/device_shot_ci.py
+  # 收尾杀掉 USB 禁用态 adb server：用户/其他任务下次 adb 命令自行拉起
+  # （恢复物理设备扫描；job 失败也执行）。qemu 用 pkill 兜底——脚本被
+  # 超时击杀时 try/finally 不执行（2026-10-31 内存纪律：模拟器不常驻）
+  after_script:
+    - $HOME/Library/Android/sdk/platform-tools/adb kill-server || true
+    - pkill -f qemu-system || true
+  # 失败也上传截图：视觉基线更新/排障用
+  artifacts:
+    when: always
+    paths:
+      - app/build/device_shots/
+    expire_in: 7 days
+
+# iOS 模拟器截图回归（2026-10-19 A 方案：MLKit 移除后模拟器可构建——
+# Apple Vision OCR 替代）。2026-10-19 收编主链：失败即红，不再 allow_failure。
+ios-device-shot-nightly:
+  stage: nightly
+  tags: [mac]
+  # 与 Android 段串行（同机双模拟器+build 并行=frame 调度拖慢→teardown 断言实锚）
+  resource_group: device-sim
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "schedule" || $NIGHTLY_FULL == "1"
+  timeout: 30m
+  # 共享 runner 并发互踩重试（2026-11-05 实锚：pipeline 449 Xcode
+  # "build database is locked"——同机两处 iOS 构建撞同一 DerivedData；
+  # 锁为瞬态，重试即过）
+  retry:
+    max: 1
+    when:
+      - script_failure
+  script:
+    - test -d .e2e-venv || python3 -m venv .e2e-venv
+    - .e2e-venv/bin/pip install -q -i https://pypi.tuna.tsinghua.edu.cn/simple pillow
+    - .e2e-venv/bin/python scripts/device_shot_ci.py --ios
+  # 内存纪律（2026-10-31）：超时击杀时脚本 finally 不执行——after_script 兜底
+  after_script:
+    - xcrun simctl shutdown E136EC6B-2583-43C7-8F15-305CD7CF7899 || true
+  artifacts:
+    when: always
+    paths:
+      - app/build/device_shots/
+    expire_in: 7 days

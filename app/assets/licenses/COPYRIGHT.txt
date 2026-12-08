@@ -1,0 +1,35 @@
+Abscondix — Third-party assets notice
+====================================
+
+This distribution bundles the following third-party assets:
+
+1. Noto Sans SC (Regular & Bold, woff2)
+   Copyright The Noto Project Authors (https://github.com/notofonts)
+   Licensed under the SIL Open Font License, Version 1.1.
+   Full license text: OFL.txt (bundled alongside).
+
+2. Roboto (Regular & Bold, ttf)
+   Copyright Google LLC
+   Licensed under the Apache License, Version 2.0.
+   http://www.apache.org/licenses/LICENSE-2.0
+
+3. Material Icons (rendered via the Flutter SDK)
+   Copyright Google LLC
+   Licensed under the Apache License, Version 2.0.
+   http://www.apache.org/licenses/LICENSE-2.0
+
+4. hash-wasm (web/hash-wasm.umd.js)
+   Copyright 2021 Daninet
+   Licensed under the MIT License.
+   https://opensource.org/licenses/MIT
+
+5. SQLite (web/sqlite3.wasm)
+   The author disclaims copyright to this source code.
+   Public domain (https://www.sqlite.org/copyright.html).
+
+6. drift worker (web/drift_worker.js, from the drift Dart package)
+   Licensed under the Apache License, Version 2.0.
+   http://www.apache.org/licenses/LICENSE-2.0
+
+An in-repo provenance table with per-asset evidence is maintained at
+docs/brand/asset-licenses.md in the source repository.

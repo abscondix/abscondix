@@ -1,0 +1,2302 @@
+{
+  "@@locale": "en",
+  "appTitle": "Abscondix",
+  "navLedger": "Records",
+  "navItems": "Items",
+  "vltEmpty": "No credentials saved yet",
+  "vltSharedBadge": "Shared by family",
+  "vltSharedReadonly": "Family-shared entries are read-only; copying works. Edits are made by the owner (manage in Family Sharing)",
+  "sharedBadgeN": "{name} +{n}",
+  "sharedBadgeOwner": "by ",
+  "loadingCategories": "Loading categories…",
+  "shareTreeMemberHint": "Items marked \"Shared by owner\" are the group owner's shared scope (group-wide); you can tick your own content below to share",
+  "shareTreeReadOnlyHint": "Read-only member: you can view shared scopes but not change them",
+  "shareScopeBulkOnTitle": "Share “{name}”",
+  "shareScopeBulkOnConfirm": "All existing content and future additions in this scope will be shared with the group. Continue?",
+  "shareScopeBulkOffTitle": "Unshare “{name}”",
+  "shareScopeBulkOffConfirm": "All content in this scope will be removed from the group. Continue?",
+  "vltAdd": "Add",
+  "vltEdit": "Edit credential",
+  "vltSite": "Site (e.g. some shop)",
+  "vltUsername": "Username",
+  "vltPassword": "Password",
+  "vltTypePassword": "Password",
+  "vltTypeIdCard": "ID document",
+  "vltTypeTotp": "2FA",
+  "vltTypeBankCard": "Bank card",
+  "vltTypeSshKey": "SSH key",
+  "vltSiteIdCard": "Document name (e.g. passport)",
+  "vltSiteTotp": "Service",
+  "vltSiteBankCard": "Bank",
+  "vltSiteSshKey": "Purpose/host",
+  "vltUserHolder": "Name/holder",
+  "vltUserSsh": "Username",
+  "vltFieldNumber": "Document number",
+  "vltFieldTotpSecret": "TOTP secret (Base32)",
+  "vltFieldCardNo": "Card number",
+  "vltFieldPrivateKey": "Private key",
+  "vltValidUntil": "Valid until",
+  "vltIssuer": "Issuer",
+  "vltCardType": "Card type (debit/credit)",
+  "vltUrl": "URL (optional)",
+  "vltNote": "Note (optional)",
+  "vltGenerate": "Generate",
+  "vltCheckOne": "Check breach",
+  "vltCheckAll": "Check all",
+  "vltCheckNone": "No password entries to check",
+  "vltSafe": "Not found in known breaches",
+  "vltCopy": "Copy password",
+  "vltSaved": "Saved",
+  "vltUpdated": "Updated",
+  "vltLockedHint": "Vault locked — enter master passphrase",
+  "vltPlainWarning": "E2EE off: passwords stored in plaintext on this device. Enable E2EE in Manage.",
+  "vltPwnedCount": "{n} password(s) found in breaches!",
+  "@vltPwnedCount": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "vltPwned": "Pwned ({n} occurrences)",
+  "@vltPwned": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "vltCopied": "Copied — clipboard clears in {s}s",
+  "@vltCopied": {
+    "placeholders": {
+      "s": {}
+    }
+  },
+  "vltTotpWaitSecret": "Enter a valid secret to show the live code",
+  "vltTotpCopied": "Copied",
+  "vltHealthEntry": "Vault health check",
+  "vltHealthProgress": "Checking {n}/{m} …",
+  "@vltHealthProgress": {
+    "placeholders": {
+      "n": {},
+      "m": {}
+    }
+  },
+  "vltCheckNetFail": "{n} check(s) failed (network)",
+  "@vltCheckNetFail": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "schEmpty": "No schedules yet",
+  "schAdd": "Add",
+  "schEdit": "Edit schedule",
+  "schTitle": "Title",
+  "schTitleRequired": "Title cannot be empty",
+  "schNote": "Note (optional)",
+  "schKind": "Kind",
+  "schKindTodo": "To-do",
+  "schKindEvent": "Event",
+  "schKindAnniversary": "Anniversary",
+  "schRepeat": "Repeat",
+  "schRepeatLabel": "Repeats",
+  "schRepNone": "Never",
+  "schRepDaily": "Daily",
+  "schRepWeekly": "Weekly",
+  "schRepMonthly": "Monthly",
+  "schRepYearly": "Yearly",
+  "schRemind": "Remind (in-app)",
+  "schRemindOff": "Off",
+  "schRemindAt": "{m} min before",
+  "@schRemindAt": {
+    "placeholders": {
+      "m": {}
+    }
+  },
+  "schOverdue": "Overdue",
+  "schToday": "Today",
+  "schUpcoming": "Upcoming",
+  "schDone": "Done",
+  "schAllDay": "All day",
+  "schDatePick": "Date {d}",
+  "@schDatePick": {
+    "placeholders": {
+      "d": {}
+    }
+  },
+  "schCountdown": "in {d}d {h}h {m}m",
+  "@schCountdown": {
+    "placeholders": {
+      "d": {},
+      "h": {},
+      "m": {}
+    }
+  },
+  "schCountdownHm": "in {h}h {m}m",
+  "@schCountdownHm": {
+    "placeholders": {
+      "h": {},
+      "m": {}
+    }
+  },
+  "schCountdownM": "in {m}m",
+  "@schCountdownM": {
+    "placeholders": {
+      "m": {}
+    }
+  },
+  "schRemindTooClose": "Reminder time already passed or too close (lead {m} min) — no reminder set",
+  "schNotifyFail": "Failed to schedule the reminder (check notification/alarm permissions)",
+  "@schRemindTooClose": {
+    "placeholders": {
+      "m": {}
+    }
+  },
+  "monthShort": "{m}",
+  "@monthShort": {
+    "placeholders": {
+      "m": {}
+    }
+  },
+  "schStartsAt": "starts at {time}",
+  "@schStartsAt": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "schStartsAtDay": "on {date} (all day)",
+  "@schStartsAtDay": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "navSchedule": "Schedule",
+  "navVault": "Vault",
+  "privacyFirstAsk": "Take a one-minute privacy self-check? (Manage → Privacy defense)",
+  "privacyFirstAskGo": "Do it",
+  "privacyFirstAskLater": "Later",
+  "navManage": "Manage",
+  "navHealth": "Health",
+  "navDashboard": "Overview",
+  "navToday": "Today",
+  "cmdPaletteHint": "Search records… (Ctrl+K)",
+  "cmdActionsHeader": "Commands",
+  "cmdRecordsHeader": "Records",
+  "cmdNoResult": "No match",
+  "cmdGoPrivacy": "Data & security",
+  "cmdGoSovereignty": "Data sovereignty (export/transfer/trash)",
+  "cmdGoCategory": "Category hub",
+  "paletteJumpGroup": "Go to",
+  "paletteDomainSub": "domain",
+  "paletteSettingsSub": "settings",
+  "insightEnable": "Insight cards",
+  "insightEnableDesc": "Local rule engine (data never leaves this device); off by default — when on, hits appear on the overview page",
+  "insightParamDeficit": "Deficit streak months",
+  "insightParamShare": "Single-category share %",
+  "insightParamPile": "Overdue schedule pile",
+  "insightParamMeds": "Meds ending in days",
+  "insightSaved": "Saved and applied",
+  "insightParamsTitle": "Insight params",
+  "insRuleDeficit": "{cur} has been in deficit for {n} consecutive months — check your spending mix",
+  "@insRuleDeficit": {
+    "placeholders": {
+      "n": {},
+      "cur": {}
+    }
+  },
+  "insRuleShare": "「{cat}」takes {share}% of this month's spending — quite concentrated",
+  "@insRuleShare": {
+    "placeholders": {
+      "cat": {},
+      "share": {}
+    }
+  },
+  "insRuleWarranty": "{n} item(s) with warranty expiring soon — plan ahead",
+  "@insRuleWarranty": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "insRuleBorrow": "{n} lent-out item(s) due or overdue for return",
+  "@insRuleBorrow": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "insRulePile": "{n} schedule(s) overdue — clean up or reschedule",
+  "@insRulePile": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "insRuleMeds": "{n} medication plan(s) ending within {days} days",
+  "@insRuleMeds": {
+    "placeholders": {
+      "n": {},
+      "days": {}
+    }
+  },
+  "@aiConnOk": {
+    "placeholders": {
+      "r": {}
+    }
+  },
+  "@aiAuditRedacted": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@aiSendFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "@aiNoConsentDomain": {
+    "placeholders": {
+      "domain": {}
+    }
+  },
+  "accountsSectionTitle": "Ledger accounts",
+  "sectionBooks": "Books",
+  "newBook": "New Book",
+  "newBookHint": "e.g. Reimburse, Travel",
+  "sectionCategories": "Categories",
+  "kindExpense": "Expense",
+  "kindIncome": "Income",
+  "categoryWithKind": "{name} ({kind})",
+  "addSubOf": "Add subcategory of \"{name}\"",
+  "newSubUnder": "Add subcategory under \"{name}\"",
+  "newTopCategory": "New Top-level Category",
+  "categoryNameHint": "Category name",
+  "nameHint": "Name",
+  "renameCategory": "Rename Category",
+  "rename": "Rename",
+  "bookDeleteEntry": "Delete book",
+  "bookDeleteConfirm": "Delete this book? Transactions in it are kept (still visible under \"All\"); the book can be restored from trash.",
+  "disableKeepHistory": "Disable (history kept)",
+  "cancel": "Cancel",
+  "confirm": "OK",
+  "done": "Done",
+  "next": "Next",
+  "retry": "Retry",
+  "exportTitle": "Export data",
+  "exportEntry": "Export data",
+  "exportEntrySub": "Full JSON backup / ledger CSV, fully offline",
+  "exportAuditEntry": "Export audit",
+  "exportAuditEntrySub": "Local trail of data leaving this device",
+  "exportStepRange": "1. Scope",
+  "exportDomainLedger": "Ledger",
+  "exportDomainLedgerSub": "Books, categories, all transactions (incl. transfers/adjustments)",
+  "exportDomainItems": "Items",
+  "exportDomainItemsSub": "Items, events, item categories",
+  "exportDomainAccounts": "Accounts",
+  "exportDomainSchedule": "Schedules",
+  "exportDomainHealth": "Health",
+  "exportDomainVault": "Vault",
+  "exportDomainVaultSub": "Credentials are sensitive: exported in plaintext, keep the file safe",
+  "exportDomainChecklists": "Checklists",
+  "exportDomainPlaceFavs": "Favorite places",
+  "exportDomainNotes": "Quick notes",
+  "exportDomainAlbum": "Album",
+  "exportPackModeTitle": "Package contents",
+  "exportPackModeFull": "Full package (recommended)",
+  "exportPackModeFullSub": "Data + photo/attachment files, with an offline-readable report inside the zip",
+  "exportPackModeDataOnly": "Data only",
+  "exportPackModeDataOnlySub": "Rows only, no photo/attachment files (smaller)",
+  "exportVaultConfirmTitle": "Export the vault?",
+  "exportVaultConfirmBody": "Vault credentials in the export are plaintext — anyone with the file can read them. Include them?",
+  "exportXlsxDomainNote": "Excel supports ledger and items only; other domains will be skipped",
+  "exportXlsxNoDomain": "Excel supports ledger and items only — select at least one",
+  "exportTimeRange": "Time range",
+  "exportAllTime": "All time",
+  "exportCustomRange": "Custom range",
+  "exportRangeLedgerOnly": "Time filter applies to ledger transactions only",
+  "exportRangeRequired": "Pick a date range first",
+  "exportFrom": "From date",
+  "exportTo": "To date",
+  "exportStepFormat": "2. Format",
+  "exportFormatJson": "Data package (zip full backup)",
+  "exportFormatJsonSub": "Data + photo/attachment files and a readable report; fully restorable in Import page",
+  "exportFormatCsv": "CSV (ledger portable)",
+  "exportFormatCsvSub": "Income/expense rows, readable by the bill importer",
+  "exportCsvLedgerOnly": "CSV exports ledger only (transfers/adjustments exported as no-count rows)",
+  "exportFormatXlsx": "Excel full (.xlsx)",
+  "exportFormatXlsxSub": "One file, multiple sheets: ledger/books/categories/accounts/items — readable & re-importable",
+  "exportXlsxRangeNote": "Time range applies to the ledger sheet only; other sheets are always full.",
+  "exportRangePrecisionNote": "Precise to seconds, interpreted in your local timezone ({tz})",
+  "@exportRangePrecisionNote": {
+    "placeholders": {
+      "tz": {}
+    }
+  },
+  "exportDeleteOne": "Delete this record",
+  "backupFileLabel": "Abscondix backup (json/xlsx)",
+  "importBackupTab": "Import Abscondix backup",
+  "importExternalTab": "Import external bills",
+  "importZipTitle": "Abscondix data package (zip)",
+  "importZipModeFull": "Full package",
+  "importZipModeDataOnly": "Data only",
+  "importZipDomainsN": "{n} domains",
+  "@importZipDomainsN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "importZipFilesN": "{n} attachments",
+  "@importZipFilesN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "importZipAllNote": "Restores all domains in the package (merge semantics: insert or update only, never deletes local data).",
+  "pickBackupFile": "Pick backup file (.zip / .json / .xlsx)",
+  "pickBackupHint": "Data package (zip) / JSON / Excel from Manage → Export data. Pick the file first, then choose what to restore.",
+  "importPickDomains": "Choose what to import",
+  "domainLedgerSubJ": "Books, categories, all transactions (incl. transfers/adjustments)",
+  "domainLedgerSubX": "Books, categories + ledger sheet (transactions go through preview)",
+  "importApply": "Start restore",
+  "importBackupNote": "Merge semantics: same-name rows resolve by newest updated_at; nothing existing is deleted.",
+  "externalOnlyLedger": "External sources support ledger bills only (use Abscondix backup for items/accounts)",
+  "xlsxLedgerSheetBad": "Ledger sheet unrecognizable (incomplete header)",
+  "xlsxMergedSummary": "Items/accounts/books/categories merged: {merged} written, {skipped} kept as-is",
+  "@xlsxMergedSummary": {
+    "placeholders": {
+      "merged": {},
+      "skipped": {}
+    }
+  },
+  "fbTitle": "Report a bug / feedback",
+  "helpDocs": "User guide",
+  "apkDlTitle": "Download APK",
+  "apkDlQrHint": "Scan with another device to download",
+  "helpCheckUpdate": "Update / download APK",
+  "helpFeedback": "Report a bug / feedback",
+  "helpAbout": "About",
+  "helpPrivacy": "Privacy policy",
+  "termsTitle": "Terms of Service",
+  "termsSec1Title": "1. Nature of the service",
+  "termsSec1Body": "Abscondix provides personal and family record-keeping tools for ledger, inventory, health and more. Your data stays on your device by default; when you actively enable sync, data is uploaded to your connected server in end-to-end encrypted form, which the server cannot decrypt.",
+  "termsSec2Title": "2. Account and security",
+  "termsSec2Body": "Accounts are registered with an email address. The master passphrase is the sole key to your data: it never leaves your device and cannot be recovered by us. If you lose it without a usable recovery code, your encrypted data cannot be recovered — this is by design of end-to-end encryption. Keep your passphrase and recovery codes safe.",
+  "termsSec3Title": "3. Your conduct",
+  "termsSec3Body": "You agree to use the service lawfully and not to store or distribute unlawful information with it. You are responsible for the content you store and its legality; the app is a record-keeping tool.",
+  "termsSec4Title": "4. Intellectual property",
+  "termsSec4Body": "The software and related intellectual property belong to the developer. Open-source parts of the app follow their respective licenses. Content you store belongs to you; we claim no rights over it.",
+  "termsSec5Title": "5. Data and backup",
+  "termsSec5Body": "Your data belongs to you and can be exported from the app at any time. Regular backups are recommended. To the extent permitted by law, we are not liable for data loss caused by device loss, system failure, or a lost passphrase.",
+  "termsSec6Title": "6. Disclaimer",
+  "termsSec6Body": "The service is provided \"as is\". Health-domain records and reminders are for information organization only and do not constitute medical advice or diagnosis — consult qualified physicians for health decisions. To the maximum extent permitted by law, we are not liable for indirect damages.",
+  "termsSec7Title": "7. Service changes and termination",
+  "termsSec7Body": "The service may change or terminate as it evolves. If the hosted service is discontinued, we will notify you in advance and provide an export path; you may also migrate to a server you run yourself at any time.",
+  "termsSec8Title": "8. Governing law and contact",
+  "termsSec8Body": "These terms are governed by the laws of your applicable jurisdiction. For questions about the terms or the service, contact support@abscondix.com.",
+  "helpLicenses": "Open-source licenses",
+  "helpChecking": "Checking for updates…",
+  "iosUpdateHint": "In-app updates aren't available on iOS yet. During development, reinstall from your Mac. Once published on the App Store, updates will arrive through the store.",
+  "iosUpdateGoStore": "Open in App Store",
+  "updStart": "Start download",
+  "updBrowserDownload": "Download in browser",
+  "updLater": "Later",
+  "updCancelDl": "Cancel",
+  "updDownloading": "Downloading",
+  "updVerifying": "Verifying… (SHA256)",
+  "updReady": "Download complete & verified, ready to install",
+  "updInstall": "Install",
+  "updNeedGrant": "Allow installs from this app first (system settings, one time only), then come back and tap Install",
+  "updGoSettings": "Open settings",
+  "updVerifyFail": "Package checksum failed (SHA256 mismatch); file deleted, try again later",
+  "updNoSha": "Server did not provide a package checksum (SHA256); install refused",
+  "updDownloadFail": "Download failed: {reason}",
+  "@updDownloadFail": {
+    "placeholders": {
+      "reason": {}
+    }
+  },
+  "updWebHint": "Opened your browser to download; install it manually afterwards",
+  "helpUpdateAvailable": "New version {version} available",
+  "@helpUpdateAvailable": {
+    "placeholders": {
+      "version": {}
+    }
+  },
+  "helpUpdateUpToDate": "You're up to date ({version})",
+  "@helpUpdateUpToDate": {
+    "placeholders": {
+      "version": {}
+    }
+  },
+  "helpUpdateNotes": "Release notes",
+  "helpUpdateNoInfo": "Can't check for updates right now, please try later",
+  "helpUpdateNoServer": "Server not configured yet (Manage → Account first)",
+  "helpUpdateFetchFail": "Could not fetch version info from {base}, try again later",
+  "@helpUpdateFetchFail": {
+    "placeholders": {
+      "base": {}
+    }
+  },
+  "helpCurrentVersion": "Current version: {version}",
+  "@helpCurrentVersion": {
+    "placeholders": {
+      "version": {}
+    }
+  },
+  "helpLatestVersion": "Latest version: {version} (installer)",
+  "helpApkVersion": "Installer version: {version}",
+  "helpLocalNewer": "Current version is newer than the installer (local or beta build — no download needed)",
+  "@helpLatestVersion": {
+    "placeholders": {
+      "version": {}
+    }
+  },
+  "aboutTitle": "About",
+  "aboutAppName": "Abscondix",
+  "aboutVersion": "Version",
+  "aboutBuild": "Build",
+  "aboutServer": "Server",
+  "aboutE2ee": "End-to-end encryption",
+  "aboutE2eeOn": "Enabled",
+  "aboutE2eeOff": "Not enabled",
+  "helpDocIntroTitle": "Getting started",
+  "helpDocIntroBody": "Ready to use out of the box; data lives only on this device by default. Tabs: Ledger / Items / Health / Schedule / Manage. The bottom-right + logs a transaction; its badges add items, health records and events.",
+  "helpDocLedgerTitle": "Ledger",
+  "helpDocLedgerBody": "Multiple books, two-level categories, income/expense/transfer/opening/adjustment. Import CSV from Alipay/WeChat/Qianji/Suishouji/JD; scan receipts via OCR. Amounts are exact to the cent and history is append-only.",
+  "helpDocItemsTitle": "Items",
+  "helpDocItemsBody": "Track physical and virtual items: category tree, location dictionary, warranty & policy reminders, subscription detection; photos sync end-to-end encrypted.",
+  "helpDocHealthTitle": "Health records",
+  "helpDocHealthBody": "Visits, checkups, medications, metrics; ID photos and follow-up schedule links. Consent is required on first use.",
+  "helpDocScheduleTitle": "Schedule & reminders",
+  "helpDocScheduleBody": "List view (overdue/today/upcoming/done groups), recurrence rules, completion check-ins, and push notifications (optional sound).",
+  "helpDocVaultTitle": "Vault",
+  "helpDocVaultBody": "Store passwords, IDs, TOTP codes, bank cards, SSH keys; TOTP is computed on-device and secrets never leave it.",
+  "helpDocAccountsTitle": "Accounts & currencies",
+  "helpDocAccountsBody": "Manage accounts and currencies: transfers, balance snapshots, FX conversion; amounts stored in the smallest currency unit.",
+  "helpDocSyncTitle": "Sync & end-to-end encryption",
+  "helpDocSyncBody": "Works offline by default. With E2EE on, everything uploaded to the server stays encrypted (the server never sees plaintext). Keep your master passphrase and 12-word recovery code safe; the recovery code can reset a lost passphrase.",
+  "helpDocFamilyTitle": "Family sharing & data sovereignty",
+  "helpDocFamilyBody": "Create a family group and share books, items, schedules and photos by whole-domain/category/single item. Export, import, recycle bin and audit logs live under Manage → Data.",
+  "helpPrivIntroTitle": "Principles",
+  "helpPrivIntroBody": "Abscondix follows data minimization and privacy-first: collect nothing you don't have to, process on-device whenever possible.",
+  "helpPrivCollectTitle": "What we collect",
+  "helpPrivCollectBody": "Only when you actively register and enable sync is end-to-end encrypted ciphertext uploaded to the officially hosted server; the server cannot decrypt it. This app contains no third-party analytics or advertising SDKs.",
+  "helpPrivLocalTitle": "Local data",
+  "helpPrivLocalBody": "Data lives in a local database and is stored encrypted when full-database encryption is on. You can export or wipe it anytime under Data.",
+  "helpPrivCloudTitle": "Cloud & account",
+  "helpPrivCloudBody": "Your account token and master password identify the account and decrypt data; the master password never leaves the device (keys are derived locally). In-app feedback (text + screenshots) is sent to the server administrator only when you submit it — no third-party email involved. Feedback emails are received by the support inbox only when you send them yourself — they do not pass through the sync server.",
+  "helpPrivThirdTitle": "Third parties & sharing",
+  "helpPrivThirdBody": "We never sell or share your data with third parties; family sharing is visible only to group members you join.",
+  "helpPrivOcrTitle": "Recognition quality feedback",
+  "helpPrivOcrBody": "Photo recognition runs on your device; recognized content is never uploaded automatically. If you actively send a feedback email via \"Inaccurate? Help us improve\", the email content (including document photos you attach) is read by the team solely to improve the recognition algorithm. You can review or remove attachments in your mail app before sending.",
+  "helpPrivOcrTitle": "Recognition quality feedback",
+  "helpPrivOcrBody": "Photo recognition runs on your device; recognized content is never uploaded automatically. If you actively send a feedback email via \"Inaccurate? Help us improve\", the email content (including document photos you attach) is read by the team solely to improve the recognition algorithm. You can review or remove attachments in your mail app before sending.",
+  "helpPrivRightsTitle": "Your rights",
+  "helpPrivRightsBody": "You can export, edit or delete your data, or delete your account (server data is erased too) at any time.",
+  "helpPrivContactTitle": "Contact us",
+  "helpPrivContactBody": "For privacy questions, reach us via the Feedback entry.",
+  "exportRun": "Export",
+  "exportReadyHint": "Click Export to generate a local file",
+  "exportDone": "Export complete",
+  "exportFileName": "File",
+  "exportFileSize": "Size",
+  "exportRowCount": "Rows",
+  "exportSavedTo": "Saved to",
+  "exportJsonNote": "The data package is a full backup: all fields and soft-deleted records, viewable after unzip and restorable anytime via Import page.",
+  "exportCsvNote": "CSV is portable: only income/expense rows are re-importable; transfer/adjustment rows are for review only. Use JSON for full backup.",
+  "exportAuditNote": "This export has been recorded in the local audit log (Manage → Export audit).",
+  "exportAuditTitle": "Export audit",
+  "exportAuditEmpty": "No data outlet records yet",
+  "exportClearAudit": "Clear all records",
+  "exportClearConfirm": "Clear all export audit records?",
+  "e2eeOn": "On",
+  "e2eeEnableBtn": "Set master passphrase & enable",
+  "e2eeChangePassBtn": "Change passphrase",
+  "accRecoveryEntry": "Recovery code",
+  "accNewDeviceLogin": "New device sign-in",
+  "accRecoveryStatus": "Recovery code",
+  "accRecoveryOn": "Generated",
+  "accRecoveryOnHint": "Generated — cannot be viewed; tap to regenerate",
+  "accRecoveryCannotView": "The recovery code is shown only once, when it is generated. The server stores only the encrypted envelope, so no device — including the one that generated it — can display the words again.",
+  "accRecoveryOff": "Not generated",
+  "accRecoveryOffHint": "No recovery code yet. A lost master passphrase cannot be recovered — generate one now.",
+  "accRecoveryGenerate": "Generate recovery code",
+  "accRecoveryRegenerate": "Regenerate recovery code",
+  "accRecoveryRegenConfirm": "Regenerating invalidates the old recovery code immediately. Continue?",
+  "accRecoveryTitle": "Recovery code (write it down)",
+  "accRecoveryHint": "The recovery code is shown only once. Write it down and keep it safe; it can recover your data if the master passphrase is lost.",
+  "accRecoveryCopy": "Copy",
+  "accRecoveryCopied": "Copied",
+  "accRecoveryDone": "I have written it down",
+  "accRecoveryVerify": "Verify transcription",
+  "accRecoveryVerifyTitle": "Verify recovery code",
+  "accRecoveryVerifyHint": "Re-enter the 12 words in order; optional, just to confirm your transcription.",
+  "accRecoveryVerifyOk": "Recovery code verified",
+  "accRecoveryVerifyFail": "Recovery code does not match — please check and retry",
+  "accRecoveryUse": "Recover with recovery code",
+  "accRecoveryUseHint": "Enter the 12 words, then set a new master passphrase.",
+  "accRecoveryCodeLabel": "Recovery code (12 words)",
+  "accRecoveryNewPass": "New master passphrase (min 8 chars)",
+  "accRecoveryNewPassConfirm": "Confirm new passphrase",
+  "accRecoveryPassMismatch": "The two passphrases do not match",
+  "accRecoveryRestored": "Recovered — new master passphrase set",
+  "accRecoveryNeedPass": "Enter your current master passphrase to generate a recovery code",
+  "accRecoveryUploadWarn": "Recovery code was not uploaded to the server; retry from Account.",
+  "e2eePassLabel": "Master passphrase (min 8 chars)",
+  "e2eeNewPassLabel": "New passphrase (min 8 chars)",
+  "e2eeOldPassLabel": "Current passphrase",
+  "e2eePassConfirmLabel": "Repeat to confirm",
+  "e2eeEnableDesc": "Once enabled, the server stores only ciphertext and sync metadata (timestamps / soft-delete flags) — no content. A 12-word recovery code is generated on enable; write it down. A lost passphrase can be reset with the recovery code.",
+  "e2eePassChanged": "Passphrase changed (data not re-encrypted; envelope rewrapped)",
+  "syncE2eeKeyMissing": "E2EE key unavailable — restore it first",
+  "syncPlaintextDisabled": "Plaintext sync is disabled: enable E2EE below first, then sync (data will be end-to-end encrypted)",
+  "bkNeedKeyTitle": "Restore encryption",
+  "bkNeedKeyBody": "Decrypting the cloud backup needs the E2EE key. Enter the master passphrase (used on this device only, never uploaded).",
+  "manageGroupLedger": "Ledger",
+  "dataImportTitle": "Import",
+  "dataImportTile": "Import data",
+  "dataImportSub": "Abscondix database (JSON/ZIP/XLSX) — backup restore & migration",
+  "dataExportTitle": "Export",
+  "accQuotaManage": "Plan & quota",
+  "accStatusServer": "Server",
+  "accStatusUser": "User",
+  "accStatusSync": "Sync",
+  "accStatusE2ee": "Encryption",
+  "accE2eeMismatch": "Some encrypted data can't be decrypted",
+  "accE2eeMismatchHint": "{n} row(s) on the server can't be decrypted with this device's key. Two possibilities: ① this device is new, or you changed the master passphrase on another device — tap \"Unlock with master passphrase\" below to fix; ② these are legacy rows encrypted with an earlier master passphrase — no passphrase can decrypt them (the rest of your data is unaffected); tap \"Ignore legacy rows\" to dismiss.",
+  "@accE2eeMismatchHint": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "accE2eeRecoverBtn": "Unlock with master passphrase",
+  "accE2eeRecoverTitle": "Enter master passphrase",
+  "accE2eeRecoverHint": "Enter this account's master passphrase (the one set when encryption was first enabled). This device will regenerate its decryption key; if the local key can't be used, the key envelope stored on the server is used automatically.",
+  "accE2eeRecoverDone": "Unlocked, syncing…",
+  "accStatusTier": "Tier",
+  "accStatusUsage": "Total usage",
+  "accStatusQuota": "Quota",
+  "entQuotaUnlimited": "Unlimited",
+  "entQuotaGb": "{gb} GB",
+  "@entQuotaGb": {
+    "placeholders": {
+      "gb": {}
+    }
+  },
+  "e2eeEnabledToast": "End-to-end encryption enabled",
+  "entSection": "Membership & quota",
+  "entTierFree": "Free",
+  "entTierPro": "Pro",
+  "entTierFounder": "Founder",
+  "entQuotaLabel": "Storage capacity: {gb} GB",
+  "@entQuotaLabel": {
+    "placeholders": {
+      "gb": {}
+    }
+  },
+  "entRestore": "Restore purchase",
+  "entReceiptLabel": "Web receipt (base64 ticket)",
+  "entRestored": "Restored",
+  "entEditQuota": "Adjust quota",
+  "entEditQuotaHint": "Set your own storage capacity cap (whole GB; empty to cancel). Encrypted records, photos and backups count together.",
+  "entQuotaGbLabel": "Quota (GB)",
+  "entQuotaReset": "Reset to default",
+  "entPrivacyPromise": "Export, encryption and deletion are forever free — privacy essentials are never paywalled.",
+  "bkSection": "Cloud backup (E2EE)",
+  "bkAuto": "Auto backup (daily, checked on launch)",
+  "bkNever": "Never backed up",
+  "bkLast": "Last backup: {time}",
+  "@bkLast": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "bkBackupNow": "Back up now",
+  "bkRestore": "Restore from backup…",
+  "bkPrivacyNote": "Backups upload end-to-end encrypted; the server sees only ciphertext. Restore is never quota-limited.",
+  "bkDone": "Backup done: {kb} KB (pruned {pruned} old versions)",
+  "@bkDone": {
+    "placeholders": {
+      "kb": {},
+      "pruned": {}
+    }
+  },
+  "bkQuotaTitle": "Storage capacity full",
+  "bkQuotaBody": "Quota {quota} GB, used {used} GB (records/photos/backups combined). Upgrade your tier or adjust your self-set cap in Membership.",
+  "@bkQuotaBody": {
+    "placeholders": {
+      "quota": {},
+      "used": {}
+    }
+  },
+  "bkQuotaGoEnt": "Go to Membership",
+  "bkNoVersions": "No backup versions on the server yet",
+  "bkPickVersion": "Pick a version to restore",
+  "bkRestoreConfirmTitle": "Restore backup?",
+  "bkRestoreConfirmBody": "Backup content merges into the local DB (nothing is deleted; same-name rows resolve by newest updated_at).",
+  "bkRestored": "Restore done: {n} rows inserted/updated",
+  "@bkRestored": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "pvSection": "Privacy defense",
+  "pvBreachTitle": "Email breach check (HIBP)",
+  "pvBreachDesc": "Breach checks go straight to haveibeenpwned.com (BYOK: your own API key) — the Abscondix server never sees them. Manual trigger only, no background polling.",
+  "pvKeyOn": "API key configured (queries go direct to HIBP)",
+  "pvKeyOff": "No HIBP API key — breach check unavailable",
+  "pvKeyLabel": "HIBP API key",
+  "pvKeySave": "Save",
+  "pvKeyClear": "Clear",
+  "pvKeyHint": "Get a key at haveibeenpwned.com/API/Key (subscription from $3.95/mo); stored only in this device's secure storage, requests go direct from here to HIBP.",
+  "pvNoKey": "No HIBP API key configured — enter your own key above first (see the guide)",
+  "pvBreachMissingNoKey": "Score excludes the breach dimension (no HIBP key) — configure one and check to include it.",
+  "pvNotChecked": "Not checked — tap the row",
+  "pvBreachCount": "Found in {n} data breaches",
+  "@pvBreachCount": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "pvAddEmailLabel": "Add email",
+  "pvAdd": "Add",
+  "pvCheckAll": "Check all emails",
+  "pvCheckFailed": "Check failed: {msg}",
+  "@pvCheckFailed": {
+    "placeholders": {
+      "msg": {}
+    }
+  },
+  "pvQuizTitle": "Self assessment",
+  "pvQAuthCount": "Active third-party authorizations (apps/sites/devices)",
+  "pvQDeviceLevel": "Device permission check habit",
+  "pvDevLevel0": "Never check",
+  "pvDevLevel1": "Occasionally",
+  "pvDevLevel2": "Only when issues arise",
+  "pvDevLevel3": "Check permissions regularly",
+  "pvQEmail2fa": "Main email has 2FA",
+  "pvQPasswordManager": "Use a password manager",
+  "pvQAutolock": "Auto-lock enabled on devices",
+  "pvQBackupHabit": "Regular backup habit",
+  "pvQPublicWifi": "Careful with sensitive ops on public Wi-Fi",
+  "pvQBonus": "Have an off-app data backup copy (+5)",
+  "pvCompute": "Compute privacy score",
+  "pvGradeExcellent": "Excellent",
+  "pvGradeGood": "Good",
+  "pvGradePass": "Pass",
+  "pvGradeRisk": "At risk",
+  "pvCompare": "Last {last} → now {now}",
+  "@pvCompare": {
+    "placeholders": {
+      "last": {},
+      "now": {}
+    }
+  },
+  "pvMissing": "Not measured: {dims} (other dimensions normalized)",
+  "@pvMissing": {
+    "placeholders": {
+      "dims": {}
+    }
+  },
+  "pvDimBreach": "Breach",
+  "pvDimAuth": "Authorization",
+  "pvDimDevice": "Device",
+  "pvDimBehavior": "Behavior",
+  "pvRBreaches": "Email appears in breach corpora",
+  "pvRHighRisk": "High-risk platform breaches",
+  "pvRAuth": "Too many active authorizations",
+  "pvRDevice": "Insrequent permission checks",
+  "pvShareHint": "Screenshot & share your privacy score",
+  "importBill": "Import Bills (Alipay/WeChat CSV)",
+  "language": "Language",
+  "layoutLockedItem": "Required",
+  "bellPreview": "Preview",
+  "signOutTitle": "Sign out",
+  "signOutConfirm": "Signing out first confirms sync with the server: if synced, all local data is deleted (server copy kept); if not, you can lock instead or sign out (losing unsynced data).",
+  "signOutSyncChecking": "Confirming sync status with the server…",
+  "signOutWipeConfirm": "Your data is synced to the server. Signing out will delete ALL local data on this device (the server copy is kept). To use this device again, sign in and sync. Sign out?",
+  "signOutUnsyncedBody": "Some data has not been synced to the server (sync failed or photos not finished uploading). Signing out now will permanently lose that data. You can lock instead and sign out after syncing.",
+  "signOutNoServerBody": "No sync server is configured; local data has no cloud copy. Signing out now will permanently lose ALL data. You can lock instead, configure sync, and sign out later.",
+  "signOutLockBtn": "Lock instead (keep data)",
+  "signOutLockedToast": "Locked; data kept. Sign out again after the next successful sync",
+  "signOutExitAnywayBtn": "Sign out anyway (lose unsynced data)",
+  "signOutLoseConfirm": "Unsynced data will be permanently lost and cannot be recovered. Sign out anyway?",
+  "gateRecoverWithCode": "Recover with recovery code (forgot passphrase)",
+  "accRecoveryVerifyFailRetryTitle": "Verification failed",
+  "accRecoveryVerifyFailRetry": "The recovery code does not match — possibly a transcription error. Show it again for another check?",
+  "accRecoveryVerifyReshow": "Show again",
+  "screenshotAllowTitle": "Allow screenshots",
+  "screenshotAllowSub": "Off by default: Android blocks screenshots/recording; iOS masks content while recording. When on, content can be captured (the vault still forces protection while its plaintext is visible).",
+  "accSwitchUseRecovery": "Forgot passphrase? Recover with recovery code",
+  "accSwitchNeedUrlToken": "The recovery path needs the server address and account token first",
+  "accSwitchRecovered": "Recovered with the recovery code; a new passphrase is set",
+  "screenCaptureMask": "Screen recording detected — content hidden until recording stops",
+  "wipeLocalTitle": "Factory reset",
+  "wipeLocalDone": "Reset to fresh install",
+  "wipeInProgress": "Clearing local data, please wait…",
+  "wipeFailed": "Wipe failed: {e}\nPlease retry (no partial state is kept)",
+  "@wipeFailed": {
+    "placeholders": {
+      "e": {}
+    }
+  },
+  "wipeLocalFailed": "Factory reset failed: {err}",
+  "regPartialTitle": "Account created, encryption not enabled",
+  "regPartialBody": "Registration incomplete: {err}\n\nYour account was created (token saved), but the encryption key is not enabled. Tap \"Set passphrase & enable\" in Account management to finish; device migration QR is unavailable until then.",
+  "@regPartialBody": {
+    "placeholders": {
+      "err": {}
+    }
+  },
+  "cfgQrNeedE2ee": "Migration QR unavailable until encryption is enabled — use \"Set passphrase & enable\" first",
+  "@wipeLocalFailed": {
+    "placeholders": {
+      "err": {}
+    }
+  },
+  "layoutUseDefault": "Default layout",
+  "catTabExamKinds": "Exam kinds",
+  "catTabMetricKinds": "Metric kinds",
+  "kindListAdd": "Add kind",
+  "kindRemoveTitle": "Remove kind",
+  "kindDeleteAction": "Delete",
+  "kindRemoveConfirm": "Removed kinds no longer appear in form dropdowns; history keeps showing them. Remove?",
+  "kindListHint": "Kind dictionary (synced): added kinds appear in the matching form dropdown.",
+  "kindIdSubtitle": "id {id} (renames do not affect saved records)",
+  "kindNewNameLabel": "New name",
+  "catTabLocations": "Locations",
+  "locAddRoom": "New room",
+  "locAddSpot": "Add spot suggestion",
+  "locAddSpotOf": "Add spot under '{room}'",
+  "locRemoveRoom": "Remove room",
+  "locRemoveRoomConfirm": "Removing room '{room}' also removes its spot suggestions (saved items are not affected). Remove?",
+  "locRemoveSpot": "Remove spot suggestion",
+  "locRemoveSpotConfirm": "Remove spot suggestion '{spot}'? (saved items are not affected)",
+  "locDictHint": "Location dictionary (two-level suggestions): form suggestions only; removing entries never affects saved items.",
+  "appLockedHint": "Locked — enter master passphrase to unlock",
+  "appUnlock": "Unlock",
+  "newCategoryInline": "New category",
+  "themeTitle": "Theme",
+  "themeAuto": "Follow system",
+  "themeClassic": "Classic dark",
+  "themeLight": "Light",
+  "themeInk": "Ink",
+  "themeCeladon": "Celadon",
+  "bellSwitchTitle": "Reminder bell",
+  "bellSwitchSubtitle": "Rings at reminder time; tap the notification or open the app to stop (system alarm audio stream)",
+  "followSystem": "Follow System",
+  "notTranslated": "Not translated yet",
+  "sectionAccounts": "Accounts",
+  "accountNew": "New Account",
+  "accountEdit": "Edit Account",
+  "accountName": "Account Name",
+  "kindSavings": "Savings",
+  "kindCredit": "Credit Card",
+  "kindVirtualWallet": "Virtual Wallet",
+  "accountCurrency": "Currency",
+  "accountInstitution": "Institution (optional)",
+  "initialBalance": "Initial balance (CNY, can be negative)",
+  "targetBalance": "Target balance (difference is recorded as an adjustment entry)",
+  "accBalanceInvalid": "Invalid balance (negative allowed, up to 2 decimals)",
+  "accountDeleteTitle": "Delete Account",
+  "accountDeleteConfirm": "Delete \"{name}\"?\nIts transactions stay (account field cleared); the initial-balance entry is removed too.",
+  "toastAccountNameRequired": "Account name is required",
+  "setInitialBalance": "Initial balance",
+  "accountPicker": "Account",
+  "uncategorizedFunds": "Uncategorized",
+  "transferTab": "Transfer",
+  "transferFromAmount": "Amount ({symbol})",
+  "initialBalanceRow": "Initial balance",
+  "balanceAdjustRow": "Balance adjustment",
+  "balanceInline": "Balance {amount}",
+  "@balanceInline": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "transferToLine": "Transfer to {name}",
+  "rateInvalid": "Invalid rate (positive number)",
+  "transferRateLabel": "Rate (1 {from} = {to})",
+  "transferRateHint": "Auto-filled with today's rate when available; adjustable",
+  "transferReceiveEstimate": "Receive ≈ {symbol}{amount}",
+  "@transferFromAmount": {
+    "placeholders": {
+      "symbol": {}
+    }
+  },
+  "transferFrom": "From",
+  "transferTo": "To",
+  "transferSameAccount": "From and To cannot be the same account",
+  "transferDone": "Encrypted package created: {filename}",
+  "emptyMonth": "No records this month. Tap + to add one",
+  "amountInvalid": "Invalid amount (max 2 decimal places)",
+  "pickCategoryFirst": "Please pick a category",
+  "amountLabel": "Amount (CNY)",
+  "noteOptional": "Note (optional)",
+  "today": "Today",
+  "save": "Save",
+  "yearLabel": "{year}",
+  "balance": "Balance",
+  "ledgerSummaryIncome": "Income",
+  "ledgerSummaryExpense": "Expense",
+  "ledgerHeroSub": "{month} · {book} · {count} books",
+  "ledgerDomainSettings": "Ledger settings",
+  "ledgerBookAll": "All",
+  "ledgerDomainBooks": "Books · accounts · categories",
+  "ledgerDomainBooksSub": "Manage books, accounts and categories",
+  "itemsSegVault": "Vault {n}",
+  "@itemsSegVault": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "itemsDomainSettings": "Item settings",
+  "itemsDomainCats": "Item categories & places",
+  "itemsDomainCatsSub": "Manage item categories and place dictionary",
+  "todayHeroTitle": "Today",
+  "todayHeroSub": "{date} · {n} tasks · {m} to follow up",
+  "@todayHeroSub": {
+    "placeholders": {
+      "date": {},
+      "n": {},
+      "m": {}
+    }
+  },
+  "todayDigestExpense": "Spent this month: {amount}",
+  "todayTodoSummary": "{n} to-dos today ({m} overdue)",
+  "@todayTodoSummary": {
+    "placeholders": {
+      "n": {
+        "type": "num"
+      },
+      "m": {
+        "type": "num"
+      }
+    }
+  },
+  "todayViewAll": "See all (Schedule)",
+  "@todayDigestExpense": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "todayDigestRemind": "{n} item reminders",
+  "@todayDigestRemind": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "segChecklist": "Lists",
+  "segForget": "Notes",
+  "paletteSearchBtn": "Search",
+  "paletteRecordGroup": "Data",
+  "paletteRecordSub": "record",
+  "setGroupAccountData": "Account & data",
+  "setGroupMe": "Account",
+  "setGroupMyData": "Data",
+  "accDangerZone": "Danger zone",
+  "autoLockTitle": "Auto lock",
+  "autoLockEnable": "Auto lock",
+  "autoLockOnPause": "Lock when leaving the app",
+  "autoLockOnSystemLock": "Lock when screen locks",
+  "autoLockIdleLabel": "Lock when idle (app in foreground but unused)",
+  "autoLockIdleNever": "Never",
+  "autoLockIdleMinutes": "{n} min",
+  "@autoLockIdleMinutes": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "autoLockIdleCustom": "Custom",
+  "autoLockIdleMinUnit": "min",
+  "bioUnlockTitle": "Biometric quick unlock",
+  "bioUnlockSub": "Use fingerprint/face instead of the master passphrase (only an unlock key, not the passphrase, is stored)",
+  "bioUnlockNoLockHint": "No auto-lock is enabled (never locks), so quick unlock is not needed",  "bioUnlockEnableTitle": "Enable biometric unlock",
+  "categoryPickerTitle": "Choose a category",
+  "memberPicker": "Member",
+  "memberPickerNone": "Not specified",
+  "memberNameLabel": "Member name",  "bioUnlockEnableBody": "Enter the master passphrase to verify — only an unlock key (not the passphrase itself) will be stored in this device's secure storage, used for quick unlock after biometric check.",
+  "seedResetTitle": "Rebuild preset data",
+  "seedResetSub": "Rebuild preset books/categories/member names in the current language (your own data untouched)",
+  "seedResetConfirm": "Preset books/categories/members will be reset to the current language names (renamed presets and your own data stay). Continue?",
+  "seedResetDone": "Rebuilt {n} preset rows",
+  "@seedResetDone": {
+    "placeholders": {
+      "n": {}
+    }
+  },  "bioUnlockAuthReason": "Verify biometrics to enable quick unlock",
+  "bioUnlockOn": "Biometric unlock enabled",
+  "bioUnlockBtn": "Unlock with biometrics",
+  "bioUnlockNotAvail": "Biometrics not available on this device",
+  "itemsSegVaultPlain": "Vault",
+  "setGroupSafety": "Safety",
+  "setGroupLook": "Personalize",
+  "setGroupAbout": "Help center",
+  "setGroupSecurity": "Security & Behavior",
+  "setGroupSmart": "Smart",
+  "setGroupSub": "Subscription",
+  "setFabPos": "Add button position",
+  "setFabLeft": "Left",
+  "setFabLeftHint": "Move the \"Add\" button to the bottom-left (left-handed)",
+  "privacySectionName": "Privacy",
+  "healthDomainCats": "Health kinds",
+  "itemStatusInPlace": "In Place",
+  "itemStatusField": "Status",
+  "itemStatusLentOut": "Lent Out",
+  "itemStatusTransferred": "Transferred",
+  "itemStatusConfiscated": "Confiscated",
+  "itemStatusLost": "Lost",
+  "itemStatusDiscarded": "Discarded",
+  "itemStatusConsumed": "Consumed",
+  "itemStatusSold": "Sold",
+  "itemEventLend": "Lend",
+  "itemEventReturn": "Return",
+  "itemEventTransfer": "Transfer",
+  "itemEventConfiscate": "Confiscated",
+  "itemEventLose": "Reported Lost",
+  "itemEventDiscard": "Discarded",
+  "itemEventConsume": "Consumed",
+  "itemEventSell": "Sold",
+  "itemEventNote": "Note",
+  "reminderWarranty": "Warranty",
+  "reminderValid": "Valid Until",
+  "reminderReturnDue": "Return Due",
+  "reminderTrial": "Trial Ends",
+  "reminderPremium": "Auto-renewal due",
+  "reminderGrace": "Expired — confirm payment",
+  "reminderClaim": "Claim reporting deadline",
+  "warrantyFilterLabel": "Warranty",
+  "warrantyAll": "All items",
+  "warrantyIn": "In warranty",
+  "warrantyExpiring": "Expiring soon",
+  "warrantyExpired": "Expired",
+  "warrantyLeft": "{n} days of warranty left",
+  "warrantyExpiredAgo": "Expired {n} days ago",
+  "subTitle": "Subscriptions",
+  "subMonthlyTotal": "Monthly total",
+  "subYearlyTotal": "Yearly total",
+  "subCycleMonthly": "Monthly",
+  "subCycleQuarterly": "Quarterly",
+  "subCycleYearly": "Yearly",
+  "subLastCharge": "Last {date}",
+  "subNextExpected": "Next ~{date}",
+  "subChargeCount": "{n} charges",
+  "subEmpty": "No recurring charges detected",
+  "subEmptyHint": "Detected when the same note + amount appears at least twice at a stable interval. Put the merchant in the note (e.g. 'video membership') for better detection.",
+  "subToItem": "Create as item",
+  "subIgnore": "Ignore",
+  "subCreated": "Subscription item created (renewal reminders active)",
+  "subEntryTooltip": "Subscriptions",
+  "kindPhysical": "Physical",
+  "kindVirtual": "Virtual",
+  "itemsTitle": "Items",
+  "filterAll": "All",
+  "showTerminal": "Show moved out (transferred/discarded)",
+  "hideTerminal": "Hide moved out",
+  "itemsEmpty": "No items yet. Tap + to add",
+  "filterCategory": "Category",
+  "filterAllCategories": "All Categories",
+  "filterStatus": "Status",
+  "filterAllStatuses": "All Statuses",
+  "menuReturn": "Return",
+  "menuGiveAway": "Give Away",
+  "menuReportLost": "Report Lost",
+  "menuDiscard": "Discard",
+  "menuRestore": "Restore to In Place",
+  "menuAddNote": "Add Note",
+  "menuHistory": "Event History",
+  "restoreConfirm": "\"{name}\" is currently {status}. Restore it to the main list? Original history is kept and a restore note is added automatically.",
+  "restoreDone": "Restored",
+  "daysOverdue": "{n} days overdue",
+  "dueToday": "Due today",
+  "daysLeft": "{n} days left",
+  "itemNew": "New Item",
+  "itemEdit": "Edit Item",
+  "kindHint": "Create new kinds in Manage → Item Categories first",
+  "fieldName": "Name",
+  "fieldCategory": "Category",
+  "fieldQuantity": "Qty",
+  "fieldPrice": "Price (CNY)",
+  "fieldReturnDays": "Trial (days)",
+  "fieldAcquiredDate": "Acquired Date",
+  "fieldLocationRoom": "Location · Where",
+  "fieldLocationSpot": "Location · Where Exactly",
+  "suggestionsHint": "Tap to fill · Long-press to remove",
+  "noMatchHint": "No preset matches. Type freely (remembered on save)",
+  "removeRoomConfirm": "Remove \"{name}\" suggestion?",
+  "removeRoomImpact": "Its \"Where Exactly\" suggestions are removed too. Only affects suggestions, not recorded items.",
+  "removeSpotConfirm": "Remove \"{name}\" suggestion?",
+  "removeSpotImpact": "Only affects suggestions under \"{room}\", not recorded items.",
+  "pickRoomFirst": "Pick \"Where\" on the left first; \"Where Exactly\" follows it",
+  "fieldWarranty": "Warranty Until",
+  "photoSectionTitle": "Photos",
+  "photoAdd": "Add",
+  "photoMissing": "Not on this device",
+  "photoMissingHint": "Photos sync end-to-end encrypted; this one hasn't arrived yet — sync on the device that added it, then retry",
+  "photoPreviewTitle": "Photo",
+  "photoDelete": "Delete Photo",
+  "photoDeleteTitle": "Delete Photo",
+  "photoDeleteConfirm": "Delete this photo? The item thumbnail goes with it.",
+  "photoFileMissing": "Photo not on this device and not found in the encrypted cloud channel (pull was attempted; sync on the device that added it, then retry)",
+  "fieldIssuer": "Issuer",
+  "fieldValidUntil": "Valid Until",
+  "unlimited": "No Expiry",
+  "unlimitedLabel": "No expiry (long-term)",
+  "unset": "Not set",
+  "fieldWebsite": "Website",
+  "websiteHint": "e.g. www.iqiyi.com",
+  "fieldAccountRef": "Linked Account",
+  "accountRefHint": "Username / phone / email (never store passwords; use a password manager)",
+  "fieldBalance": "Balance (CNY)",
+  "autoRenew": "Auto-renew",
+  "toastNameRequired": "Name is required",
+  "toastCategoryRequired": "Please pick a category",
+  "toastPriceInvalid": "Invalid price (max 2 decimal places)",
+  "toastBalanceInvalid": "Invalid balance",
+  "btnUpdate": "Update",
+  "deleteItem": "Delete",
+  "deleteItemTitle": "Delete Item",
+  "deleteItemConfirm": "Delete \"{name}\"?\nIt disappears from the list (event history stays in the database).",
+  "recordEventTitle": "{name} · Record Event",
+  "eventTypeLabel": "Event Type",
+  "eventOther": "Other (custom)",
+  "customTypeLabel": "Custom Type",
+  "customTypeHint": "e.g. Repair / Cleaning",
+  "eventDateLabel": "Event Date",
+  "counterpartyLabel": "Person",
+  "counterpartyRequired": "Person",
+  "counterpartyHint": "Lent to / Given to / Confiscated by",
+  "expectedReturnLabel": "Expected Return",
+  "toastTypeRequired": "Please pick or type an event type",
+  "toastCounterpartyRequired": "Person is required (lent to / given to / confiscated by)",
+  "toastReturnDateRequired": "Please pick the expected return date",
+  "btnRecord": "Record",
+  "noteLabel": "Note",
+  "itemCategoriesTitle": "Item Categories",
+  "newKind": "New Kind",
+  "categoryWithCount": "{name} ({n})",
+  "newTopCategoryKind": "New Top-level ({kind})",
+  "newKindTitle": "New Kind Name",
+  "disableKeepHistoryItems": "Disable (items kept)",
+  "defaultCategoryName": "Other",
+  "eventsHistoryTitle": "Event History · {name}",
+  "noEvents": "No events yet",
+  "loadFailed": "Failed to load: {e}",
+  "expectedReturnOn": "Return by {date}",
+  "cfgShowQr": "Device migration QR",
+  "cfgQrNeedSaved": "Fill in server URL & token first",
+  "cfgQrHint": "Scan the code (or type the 8-digit pairing code below), then enter the master passphrase on the new device. The code is single-use and valid for 10 minutes.",
+  "cfgQrInvalid": "Not a valid config code",
+  "cfgQrExpiry": "Valid until {t} (single-use; regenerate after expiry)",
+  "@cfgQrExpiry": {
+    "placeholders": {
+      "t": {}
+    }
+  },
+  "cfgQrLegacyHint": "Legacy config code imported (it carried credentials). Prefer the new pairing code for migration so devices stay individually identifiable.",
+  "cfgQrImported": "Filled in — check and tap Save",
+  "cfgQrScanHint": "Point at the config QR shown on the other device",
+  "scanCameraFailed": "Camera initialization failed: {detail}",
+  "@scanCameraFailed": {
+    "placeholders": {
+      "detail": {}
+    }
+  },
+  "syncSaved": "Saved",
+  "syncUnsaved": "Unsaved",
+  "syncNow": "Sync Now",
+  "syncNever": "Never synced",
+  "syncSyncing": "Syncing...",
+  "syncNotConfigured": "Server not configured",
+  "syncOk": "OK: pushed {pushed} / pulled {pulled}",
+  "syncFailed": "Failed: {error}",
+  "importTitle": "Import Bills",
+  "csvFileLabel": "CSV bills",
+  "pickCsv": "Pick a CSV bill file",
+  "repick": "Re-pick file",
+  "importHint": "Supports Alipay / WeChat / Qianji / SuiShouJi / JD Finance CSV exports (GBK & UTF-8).\nRefunds, pending, transfers and excluded rows are skipped automatically; re-importing the same file reports 0 new.",
+  "importUnrecognized": "Unrecognized bill format: no supported source header found.\nCurrently supported: Alipay / WeChat / Qianji / SuiShouJi / JD Finance.\nMake sure you exported the original CSV (not re-saved by Excel).",
+  "readFileFailed": "Failed to read file: {e}",
+  "noBook": "No book available. Create one in Manage first",
+  "missingCategory": "{n} rows have no category picked (default mapping missed). Pick each or use another category.",
+  "confirmImport": "Import",
+  "importDone": "Done: added {added}, skipped duplicates {dup}, skipped invalid {invalid}",
+  "summarySource": "Source: {src}",
+  "summaryImportable": "{n} importable",
+  "summaryDup": "{n} duplicates",
+  "summaryNoMap": "{n} need category",
+  "summarySkipped": "{n} auto-skipped (refund/pending/excluded etc.)",
+  "noCategoryLabel": "No category",
+  "skipPrefix": "Skip: {reason}",
+  "dupRow": "Duplicate (same fingerprint exists)",
+  "suspectedDup": "Suspected duplicate: same time & amount as an existing record (different note) — cancel import if it is the same one",
+  "txnDetailTitle": "Transaction details",
+  "detailKind": "Type",
+  "detailCategory": "Category",
+  "detailAmount": "Amount",
+  "detailAccount": "Account",
+  "detailBalanceAfter": "Balance after",
+  "detailTransferTo": "To account",
+  "detailReceived": "Received",
+  "detailRate": "Rate",
+  "rateOneTo": "1 {from} = {rate} {to}",
+  "detailCurrency": "Currency",
+  "detailNote": "Note",
+  "detailTags": "Tags",
+  "detailOccurredAt": "Occurred at",
+  "detailCreatedAt": "Recorded at",
+  "detailUuid": "ID",
+  "noNote": "No note",
+  "kindTransferRow": "Transfer",
+  "detailDelete": "Delete this transaction",
+  "currentBalanceLabel": "Current balance",
+  "accountTxns": "Transactions",
+  "accountTxnsEmpty": "No transactions yet",
+  "fromAccountLine": "From {name}",
+  "trashTitle": "Trash",
+  "trashScopeLedger": "Ledger trash",
+  "trashScopeItems": "Items trash",
+  "trashScopeHealth": "Health trash",
+  "trashScopeToday": "Schedule trash",
+  "trashEmpty": "Trash is empty",
+  "addFirstTxn": "Add first entry",
+  "trashCount": "{n} deleted record(s)",
+  "trashSub": "Deleted records live here and can be restored anytime",
+  "restore": "Restore",
+  "movedToTrash": "Moved to trash",
+  "selectionCount": "{n} selected",
+  "@selectionCount": {
+    "placeholders": {
+      "n": {
+        "type": "num"
+      }
+    }
+  },
+  "selectionAll": "Select all",
+  "deletedAtLine": "Deleted at {time}",
+  "trashTabDeleted": "Deleted",
+  "trashTabConflicts": "Conflicts",
+  "conflictEmpty": "No conflict snapshots",
+  "conflictSub": "Versions overwritten by sync conflicts are kept here for 30 days and can be restored",
+  "conflictLine": "Version of {loser} · overwritten at {winner}",
+  "healthEmpty": "No visit records yet",
+  "healthAdd": "Add visit",
+  "healthEdit": "Edit visit",
+  "healthDatePick": "Visit date {date}",
+  "@healthDatePick": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "healthOrg": "Facility",
+  "healthDepartment": "Department",
+  "healthDoctor": "Doctor",
+  "healthChiefComplaint": "Chief complaint",
+  "healthDiagnosis": "Diagnosis (as told by doctor)",
+  "healthTreatment": "Treatment & prescriptions",
+  "healthFollowupPick": "Follow-up date (optional)",
+  "healthFollowupOn": "Follow-up {date}",
+  "@healthFollowupOn": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "healthFollowupClear": "Clear follow-up date",
+  "healthNote": "Note",
+  "healthVisitFallback": "Visit",
+  "healthFollowupGen": "Create follow-up schedule",
+  "healthFollowupDone": "Follow-up schedule created",
+  "healthFollowupSchTitle": "Follow-up: {where}",
+  "@healthFollowupSchTitle": {
+    "placeholders": {
+      "where": {}
+    }
+  },
+  "healthYearLabel": "{y}",
+  "@healthYearLabel": {
+    "placeholders": {
+      "y": {}
+    }
+  },
+  "healthConsentTitle": "Enable health records",
+  "healthConsentAgree": "Agree & enable",
+  "healthConsentLater": "Not now",
+  "healthConsentP1": "What is stored: visit records, medication plans and health metrics, all entered by you manually.",
+  "healthConsentP2": "Where it is stored: on this device only (locally encrypted); cloud sync of health data always requires end-to-end encryption.",
+  "healthConsentP3": "Retention: fully under your control — delete any record or wipe all health data at any time.",
+  "healthConsentP4": "Abscondix does not provide medical advice, diagnosis or treatment. This feature is for recording and reminders only.",
+  "healthTabVisits": "Visits",
+  "healthTabMetrics": "Metrics",
+  "metricEmpty": "No metrics yet — add one to filter by type",
+  "metricAdd": "Add metric",
+  "metricTrendTitle": "Trends",
+  "metricEdit": "Edit metric",
+  "metricDatePick": "Measured on {date}",
+  "@metricDatePick": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "metricTypeLabel": "Metric type",
+  "metricTypeBp": "Blood pressure",
+  "metricTypeGlucose": "Blood glucose",
+  "metricTypeWeight": "Weight",
+  "metricTypeHeight": "Height",
+  "metricTypeHr": "Heart rate",
+  "metricTypeTemp": "Temperature",
+  "metricUnitBp": "mmHg",
+  "metricUnitGlucose": "mmol/L",
+  "metricUnitWeight": "kg",
+  "metricUnitHeight": "cm",
+  "metricUnitHr": "bpm",
+  "metricUnitTemp": "°C",
+  "metricValueLabel": "Value",
+  "metricValueRequired": "Value cannot be empty",
+  "metricValueHint": "e.g. 120/80 or 65.5",
+  "metricAll": "All",
+  "metricLatest": "Latest",
+  "metricEarliest": "Earliest",
+  "metricCount": "Count",
+  "metricCountN": "{n} entries",
+  "@metricCountN": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "syncWarnBadCipherSkip": "Skipped {n} row(s) encrypted with an old key (data from before a key change on the server; unreadable by this device's key, ignored)",
+  "@syncWarnBadCipherSkip": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "syncWarnGatedStalePush": "New routes (schedules/vault/health) push failed — will recover automatically after the server is upgraded, no action needed",
+  "syncWarnGatedStalePull": "New routes (schedules/vault/health) pull failed — will recover automatically after the server is upgraded, no action needed",
+  "syncWarnPhotoBlobFailed": "Photo channel failed: {detail}",
+  "@syncWarnPhotoBlobFailed": {
+    "placeholders": {
+      "detail": {}
+    }
+  },
+  "syncWarnPhotoBlobDropped": "Photo channel dropped {n} blob(s) that failed hash verification",
+  "@syncWarnPhotoBlobDropped": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "healthTabMeds": "Meds",
+  "medEmpty": "No medication plans yet",
+  "medAdd": "Add medication",
+  "medEdit": "Edit medication",
+  "medName": "Medicine",
+  "medDosage": "Dosage (e.g. 1 tablet 250mg)",
+  "medTimes": "Daily times",
+  "medAddTime": "Add time",
+  "medStartPick": "Starts {date}",
+  "@medStartPick": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "medEndPick": "End date (empty = ongoing)",
+  "medEndsOn": "until {date}",
+  "@medEndsOn": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "medEndClear": "Clear end date",
+  "medOngoing": "Ongoing",
+  "medRemind": "Remind at times",
+  "medRemindOn": "Reminder on",
+  "healthTabExams": "Exams",
+  "examEmpty": "No exam records yet",
+  "examAdd": "Add exam",
+  "examEdit": "Edit exam",
+  "examDatePick": "Exam date {date}",
+  "@examDatePick": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "examKind": "Exam type",
+  "examKindExam": "Checkup",
+  "examKindBlood": "Blood test",
+  "examKindImaging": "Imaging",
+  "examKindOther": "Other",
+  "examOrg": "Facility",
+  "examItems": "Items & results (one per line)",
+  "examConclusion": "Conclusion",
+  "examPhotoN": "{n} photo(s)",
+  "exportRowsN": "{n} rows",
+  "photoImageFilter": "Images",
+  "photoSourceTakeCamera": "Take photo",
+  "photoSourceFromGallery": "Choose from library",
+  "photoSourceTitle": "Add photo",
+  "kitTitle": "Emergency kit",
+  "kitIntro": "Pre-package important data for a trusted contact to receive if an accident ever leaves you unable to access your account. Requests trigger a waiting period; you can veto anytime, and your normal usage automatically postpones the release. Packages are end-to-end encrypted — the server cannot decrypt them.",
+  "kitWaitDays": "Waiting period",
+  "kitWaitDaysCustom": "Custom days",
+  "kitWaitDaysInvalid": "Custom waiting period must be {min}-{max} days",
+  "@kitWaitDaysInvalid": {
+    "placeholders": {
+      "min": {},
+      "max": {}
+    }
+  },
+  "kitMaterialBody": "Abscondix Emergency Kit claim material\nClaim link: {url}\nClaim code: {code}\nOpen the link and enter the code (after the waiting period).",
+  "@kitMaterialBody": {
+    "placeholders": {
+      "url": {},
+      "code": {}
+    }
+  },
+  "kitWaitDaysHint": "Contacts must wait N days after requesting; any time you open the app postpones it.",
+  "kitDaysUnit": "days",
+  "kitDomains": "Package scope",
+  "kitVaultPick": "Vault entries (off by default; contacts will hold those credentials in plaintext permanently)",
+  "kitVaultEmpty": "No vault entries yet",
+  "kitNote": "Message",
+  "kitNoteHint": "Notes for your contacts (optional)",
+  "kitContacts": "Contacts (1-3, each with own tier)",
+  "kitAddContact": "Add contact",
+  "kitClaimCode": "Claim code",
+  "kitRegenerate": "Regenerate",
+  "kitSave": "Pack & save",
+  "kitSavedTitle": "Packed — deliver claim materials now",
+  "kitClaimMaterialHint": "Deliver the claim materials (claim link + claim code) to contacts out-of-band; opening the link and entering the code is all it takes (after the waiting period). The code can be regenerated when editing a contact — keep the latest materials safe.",
+  "kitLoadFail": "Failed to load emergency kit data (network or server unavailable)",
+  "kitSlotLabel": "Slot",
+  "kitMaterialCopied": "Delivered, close",
+  "kitErrNoContact": "Add at least one contact",
+  "kitErrNoContent": "Select at least one scope or vault entry",
+  "kitStatusTitle": "Kit status",
+  "kitBlobSize": "Package size",
+  "kitUpdatedAt": "Updated",
+  "kitRequests": "Access requests",
+  "kitNoRequests": "No pending requests",
+  "kitRequestedAt": "Requested",
+  "kitReadyAt": "Releases",
+  "kitVeto": "Veto",
+  "kitVetoDone": "Request vetoed",
+  "kitVetoFail": "Veto failed, retry",
+  "kitClaimMaterialTitle": "Claim materials",
+  "kitMaterialsLocked": "Vault locked — materials unavailable",
+  "kitRepack": "Repack",
+  "kitDelete": "Delete kit",
+  "kitConfirmDelete": "Contacts will no longer be able to claim (already claimed content cannot be revoked). Delete?",
+  "kitDeleted": "Kit deleted",
+  "kitDeleteFail": "Delete failed, retry",
+  "kitShareButton": "Share / Save image",
+  "kitCopyButton": "Copy text",
+  "kitCopiedDone": "Claim materials copied",
+  "kitShareUnsupported": "System share unavailable here — use Copy text",
+  "kitContentTitle": "Package contents",
+  "kitRowsUnit": "rows",
+  "kitVaultPickShort": "Vault",
+  "kitFilesSection": "Package files (shared by all kits)",
+  "kitFilesEmpty": "Attach arbitrary files such as wills or contracts — stored encrypted; recipients get the originals in files/ after claiming",
+  "kitFilesAdd": "Add files",
+  "kitContentHint": "Live counts of your library; auto-repack keeps the package in sync (renames, additions, deletions, photos all trigger).",
+  "kitAddNew": "New emergency kit",
+  "visitEmptyLight": "No visits yet (exam records below)",
+  "kitEmptyHint": "No emergency kits yet — tap + at the bottom right to create your first",
+  "kitLimitHint": "Emergency kit limit reached",
+  "kitContactsUnit": "contacts",
+  "kitPendingN": "{n} pending request(s) (earliest {date})",
+  "@kitPendingN": {
+    "placeholders": {
+      "n": {},
+      "date": {}
+    }
+  },
+  "kitConfigure": "Set up emergency kit",
+  "kitEdit": "Edit",
+  "kitRepacked": "Repacked",
+  "kitUnlockToView": "Unlock to view",
+  "kitUnlockPassphraseLabel": "Master passphrase",
+  "kitUnlocked": "Unlocked",
+  "kitUnlockFail": "Wrong passphrase or unlock failed",
+  "kitClaimedOn": "claimed on",
+  "kitVetoedOn": "vetoed on",
+  "receiptScanTooltip": "Scan receipt to add transaction",
+  "receiptScanBtn": "Scan receipt",
+  "regNickLabel": "Nickname",
+  "regAvatarLabel": "Avatar",
+  "accProfileEntry": "Nickname & avatar",
+  "accProfileRefreshServer": "Refresh profile from server",
+  "accProfileRefreshConfirm": "This only deletes the local profile cache and re-pulls nickname/avatar from the server. Other data is untouched. Continue?",
+  "accProfileRefreshDone": "Profile refreshed from server",
+  "accProfileRefreshMissing": "No profile on the server; save it on another device first",
+  "accProfileSaved": "Profile updated",
+  "accProfileNeedName": "Nickname cannot be empty",
+  "layoutEditEntry": "Edit layout",
+  "avatarNotImage": "Not a valid image, please pick another",
+  "storageUsageTitle": "Storage (device / cloud)",
+  "storageLabelRecords": "Encrypted records",
+  "storageLabelFiles": "Files",
+  "storageLabelBackup": "Backups",
+  "storageLabelSpace": "Space used",
+  "storagePieTitle": "Cloud storage breakdown",
+  "storageCountHint": "Counts include trash pending cleanup; cloud totals are account-wide (all devices)",
+  "noteTitle": "Quick note",
+  "noteFieldTitle": "Title (optional)",
+  "noteFieldContent": "Content",
+  "noteEmpty": "No notes yet — tap + to write one",
+  "dataAddMedia": "Photo / video / audio / file",
+  "dataAddVault": "Password / ID / bank card…",
+  "dataAddPlace": "Place",
+  "dataCatPhoto": "Photos",
+  "dataCatVideo": "Videos",
+  "dataCatAudio": "Audio",
+  "dataCatFile": "Files",
+  "dataCatPlace": "Places",
+  "dataCatAdd": "Add",
+  "dataCatOrderEdit": "Library category order",
+  "vaultBoxEmpty": "Vault is empty — pick entries from tabs to lock them here",
+  "vaultBoxMoveOut": "Move out of vault",
+  "vaultBoxPickTitle": "Pick an entry to move into vault",
+  "dataEmptyTitle": "Your library is empty",
+  "dataEmptyHint": "Photos, passwords, IDs, bank cards, places, notes… store them here; move items into the vault for extra protection.",
+  "singleTabTitle": "Already open in another tab",
+  "singleTabBody": "For data safety, only one tab per browser is supported. Please return to the open tab; after closing it, refresh this page to open here.",
+  "storageTotalUsed": "Total used",
+  "storageUnlimited": "unlimited",
+  "storageCloudUnavailable": "Cloud usage needs a signed-in account (older servers unsupported)",
+  "receiptScanEmpty": "No receipt text recognized",
+  "receiptScanNoAmount": "Amount not recognized, please fill in manually",
+  "bellStyleTitle": "Bell sound",
+  "bellStyleMarimba": "Marimba (default)",
+  "bellStyleAlarm": "Crescendo alarm",
+  "bellStyleAscending": "Bright ascending",
+  "bellStyleBouncy": "Bouncy staccato",
+  "bellStyleDuet": "Marimba duet",
+  "bellStyleLullaby": "Gentle kalimba",
+  "@examPhotoN": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "ocrTurnToText": "To text",
+  "ocrResultTitle": "Recognized text",
+  "ocrWriteIn": "Write to record",
+  "ocrCopy": "Copy",
+  "ocrEmpty": "No text recognized",
+  "ocrFailed": "Recognition failed; retry or enter manually",
+  "ocrNotSupported": "Text recognition is not supported on this device",
+  "ocrFbLink": "Inaccurate? Help us improve",
+  "ocrFbDialogTitle": "Help improve recognition",
+  "ocrFbDialogBody": "The feedback email is read by our support team; attached receipt photos are used solely to improve the recognition algorithm. You can review or remove attachments in your mail app before sending. Recognition content is never uploaded automatically — only emails you send yourself leave your device.",
+  "ocrFbGo": "Continue",
+  "ocrFbMailSubject": "[OCR] Recognition quality feedback",
+  "ocrFbMailBody": "Please describe the recognition issue (document type, what was wrong):\n\n\nPlease attach the original document photo (add it in your mail app) — used solely to improve the recognition algorithm.\n\n—\nApp version: {version}\nPlatform: {platform}",
+  "ocrFbLink": "Inaccurate? Help us improve",
+  "ocrFbDialogTitle": "Help improve recognition",
+  "ocrFbDialogBody": "The feedback email is read by our support team; attached receipt photos are used solely to improve the recognition algorithm. You can review or remove attachments in your mail app before sending. Recognition content is never uploaded automatically — only emails you send yourself leave your device.",
+  "ocrFbGo": "Continue",
+  "ocrFbMailSubject": "[OCR] Recognition quality feedback",
+  "ocrFbMailBody": "Please describe the recognition issue (document type, what was wrong):\n\n\nPlease attach the original document photo (add it in your mail app) — used solely to improve the recognition algorithm.\n\n—\nApp version: {version}\nPlatform: {platform}",
+  "groupSectionTitle": "Family sharing",
+  "groupPageTitle": "Family sharing",
+  "groupEmpty": "No family groups yet",
+  "groupCreate": "Create family group",
+  "groupCreateHint": "Group name (e.g. Our home)",
+  "groupJoin": "Join family group",
+  "groupJoinHint": "Enter invite code",
+  "groupRoleReadwrite": "Read & write",
+  "groupRoleReadonly": "Read only",
+  "groupMembersTitle": "Members",
+  "groupInvite": "Invite member",
+  "groupInviteTitle": "Invite member",
+  "groupInviteHint": "Send this code or QR to your family. One-time, valid 7 days.",
+  "groupInviteRoleLabel": "New member permission",
+  "groupCopyCode": "Copy code",
+  "groupCopied": "Copied",
+  "groupCreated": "Family group created",
+  "groupJoined": "Joined family group",
+  "groupLeave": "Leave group",
+  "groupLeaveConfirm": "You will no longer see this group's shared data.",
+  "groupDissolve": "Dissolve group",
+  "groupDissolveConfirm": "All members will lose access to this group's shared data, irreversibly.",
+  "groupRemoveMember": "Remove member",
+  "groupRemoveConfirm": "The member will no longer see the shared data.",
+  "groupMakeReadwrite": "Set read & write",
+  "groupMakeReadonly": "Set read only",
+  "groupMeSuffix": " (me)",
+  "groupOwnerBadge": "Owner",
+  "bookShare": "Share to family group",
+  "bookSharedTooltip": "Shared with family",
+  "ledgerPickBook": "Choose book",
+  "ledgerMyBooks": "My books",
+  "ledgerFamilyBooks": "Family books",
+  "groupInvitesManage": "Manage invites",
+  "groupInviteRevoke": "Revoke",
+  "groupInviteRevokeConfirm": "This invite code will be invalidated immediately.",
+  "groupInviteNone": "No active invites",
+  "groupInviteUsed": "Used {used}/{max}",
+  "@groupInviteUsed": {
+    "placeholders": {
+      "used": {},
+      "max": {}
+    }
+  },
+  "groupRotating": "Rotating shared key…",
+  "groupRotatedDone": "Shared key rotated",
+  "groupRotateFailed": "Key rotation failed: {error}",
+  "@groupRotateFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "groupShareScope": "Shared scope",
+  "shareTreeEmpty": "Nothing here yet",
+  "shareRowInheritedTooltip": "Covered by a parent sharing scope (domain/category) — unshare the parent first to adjust this entry",
+  "shareTreeRecentLimit": "Showing the latest 50 entries only",
+  "groupJoinOpenTitle": "Allow new members to join",
+  "groupJoinOpenSub": "When off, all invite codes are suspended; existing members are unaffected",
+  "inviteStatusActive": "Active",
+  "inviteStatusUsed": "Fully used",
+  "inviteStatusExpired": "Expired",
+  "inviteStatusRevoked": "Revoked",
+  "groupRoleReadwriteSub": "Can add records, edit and share their own content",
+  "groupRoleReadonlySub": "View shared content only",
+  "groupScanJoin": "Scan to join",
+  "inviteShowQr": "Show QR code",
+  "groupMembersLoadError": "Failed to load members — if you were removed from this group, local copies are for reference only (clear them in Data management)",
+  "@@admUserViaInvite": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "regModeInvite": "Invite code",
+  "regEmail": "Email",
+  "regSendCode": "Send code",
+  "regModeOpen": "Open sign-up",
+  "regVCodeLabel": "Email code",
+  "regOpenModeHint": "Code sent. Enter the code you received to finish registration; failures show the server reason (window closed / quota full).",
+  "accRegisterBody": "Server URL + invite code (a one-time code issued by the admin) + set a master password. Auto-configures sync and encryption in one go.",
+  "regSubmit": "Register",
+  "regDoneTitle": "Registered — sync configured",
+  "regDoneUser": "User ID: {id}",
+  "@regDoneUser": {
+    "placeholders": {
+      "id": {}
+    }
+  },
+  "regDoneNext": "Token saved (copy above; retrieve later via Manage → Account → Pairing code settings). Encryption is enabled and the first sync is done — nothing else to do.",
+  "regDoneNextV2": "Password set, encryption enabled, first sync complete.\n\nTo sign in on another device, generate a pairing code in My Devices.",
+  "regSwitchTitle": "Switch account? Local data exists",
+  "regSwitchBody": "This device still holds the current account's data and keys. Switching now would push that data to the new account on next sync. Recommended: wipe local data (server copy of the old account is untouched), then set a new master passphrase and sync.",
+  "regSwitchWipe": "Wipe & switch",
+  "accRegister": "Register new account",
+  "accCodeHint": "One-time invite code issued by the admin in the management console — used to create a new account",
+  "accNewPassHint": "Min 8 chars; encrypts your data — reset with the recovery code if lost",
+  "accFieldUrl": "Server URL",
+  "accFieldInviteCode": "Invite code",
+  "accFieldToken": "Account token",
+  "accFieldMasterPass": "Master password",
+  "accScanLogin": "Scan to log in",
+  "accPairGenerate": "Sign in on Web (pairing code)",
+  "accPairLoginWeb": "Sign in with pairing code",
+  "accPairCodeLogin": "Sign in",
+  "accPairCodeLabel": "Pairing code",
+  "accPairCodeHint": "Generate an 8-digit code on a signed-in phone. Valid for 10 minutes, single use.",
+  "accPairLoginBody": "Enter the pairing code from your phone and the master passphrase. The pairing code only exchanges for a session token; data still requires the master passphrase to decrypt. Local data of the current account will be wiped (server untouched), then the account is restored.",
+  "accPairCodeTitle": "Web pairing code",
+  "accPairCodeExpires": "Valid until {time}",
+  "@accPairCodeExpires": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "accPairCodeCopy": "Copy",
+  "accPairCodeCopied": "Pairing code copied",
+  "accPairCodeRefresh": "Refresh code",
+  "accPairCodeInvalid": "Invalid pairing code; generate a new one",
+  "accPairCodeExpired": "Pairing code expired; refresh and try again",
+  "accPairLocked": "Too many attempts. Try again in 15 minutes.",
+  "accNeedFields": "Fill in all fields (passphrase ≥ 8 chars)",
+  "accLoginTitle": "Sign in",
+  "accLoginNeedFields": "Please fill all fields",
+  "accLoginBody": "Enter master password to sign in (credentials from QR)",
+  "accResendIn": "Resend in {s}s",
+  "@accResendIn": {
+    "placeholders": {
+      "s": {
+        "type": "Object"
+      }
+    }
+  },
+  "accCodeSent": "Code sent ({delivery})",
+  "@accCodeSent": {
+    "placeholders": {
+      "delivery": {
+        "type": "Object"
+      }
+    }
+  },
+  "accSwitch": "Switch account",
+  "devicesPairCodeExpires": "Valid until",
+  "accAddDevice": "Add device",
+  "devicesTitle": "My devices",
+  "devicesEmpty": "No paired devices (this device has not signed in via a pairing code, or the server is outdated)",
+  "devicesLoadFail": "Load failed: {e}",
+  "@devicesLoadFail": {
+    "placeholders": {
+      "e": {}
+    }
+  },
+  "devicesUnsupported": "Server version is too old; device management is not supported",
+  "deviceCurrent": "Current",
+  "deviceLastUsed": "Last active: {t}",
+  "@deviceLastUsed": {
+    "placeholders": {
+      "t": {}
+    }
+  },
+  "deviceRevoke": "Revoke",
+  "deviceRevokeTitle": "Revoke device session",
+  "deviceRevokeBody": "After revoking, sync on this device stops immediately; its local data (photos and keys included) will be erased automatically the next time it comes online (irreversible). The device must come online for the erase to run.",
+  "deviceRevokeCurrentBody": "This is the CURRENT device! After revoking, sync stops and ALL local data (photos and keys included) will be erased the next time it comes online (irreversible). Make sure nothing local is still needed.",
+  "deviceRevoked": "Device revoked",
+  "deviceRevokeCurrentDone": "Current device revoked — local data will be erased on next online sync; re-pair to continue",
+  "syncLocked": "Locked — unlock with your master passphrase to resume syncing",
+  "syncSessionRevoked": "This device was remotely revoked — local data has been erased; re-pair or sign in again",
+  "accRecoverTitle": "Recover sync token",
+  "accRecoverBody": "Recover your sync token via a code sent to your bound email (old token is revoked; data still requires your master passphrase)",
+  "accRecoverSendCode": "Send code",
+  "accRecoverCodeHint": "Enter the 6-digit code from your email",
+  "accRecoverCodeSent": "Code sent (if that email has an account)",
+  "accRecoverSubmit": "Verify & reissue",
+  "accRecoverDone": "New token issued — enter your master passphrase in the next step",
+  "accEmailLoginWrongPass": "Incorrect password, please try again",
+  "accEmailLoginTitle": "Sign in via email",
+  "accEmailLoginSend": "Send pairing code",
+  "accEmailLoginBody": "Enter your bound email; a pairing code will be sent (valid for 10 minutes)",
+  "accEmailLoginCodeSent": "Pairing code sent; please check your inbox",
+  "accEmailLoginCodeHint": "Pairing code from email (valid for 10 minutes)",
+  "accEmailLoginStep2Body": "Enter the pairing code from your email and your master password",
+  "accLoginDone": "Signed in",
+  "accRecoverEntry": "Recover token",
+  "accSwitchBody": "Local data of the current account will be wiped (server untouched); then configure the new account, restore its key with the master passphrase and sync.",
+  "accSwitchTokenHint": "The account's token: shown once at registration, copyable via \"Pairing code settings\" on the old device, or brought in by scanning its migration QR",
+  "accSwitchPassHint": "Master passphrase of that account",
+  "accSwitchDone": "Account switched and encryption restored",
+  "accDelete": "Delete account",
+  "accDeletePassHint": "Enter current master passphrase to verify",
+  "accDeleteWrongPass": "Wrong master passphrase",
+  "accDeleteWarning": "WARNING: ① ALL data of this account on the server (sync data / photos / backups / shared groups) will be permanently deleted; ② purchased entitlements (tier, term) are reset to zero, non-recoverable; ③ local data & config wiped too. Delete anyway?",
+  "accDeleteNoConfig": "No account configured on this device",
+  "accDeleteDone": "Account deleted; device reset to fresh state",
+  "accLock": "Lock",
+  "accSignOutDone": "Signed out: local data on this device has been wiped",
+  "wipeLocalConfirmNew": "Wipes ALL local data and config, restoring fresh-install state. Server data is untouched. Continue?",
+  "gateSwitchRecover": "Recover with account token (switch account)",
+  "gateSwitchRecoverHint": "Have your account token & master password? Restore this device from the server directly — no reset needed.",
+  "gateNoRecoveryHint": "No recoverable key on this device (local envelope and server config both missing); the passphrase cannot unlock.",
+  "gateResetTitle": "Reset device",
+  "gateResetBody": "Wipes all local data & config back to fresh install (server untouched). This is the only way out. Reset?",
+  "subCloudBackup": "Cloud Backup",
+  "accBadToken": "Invalid token or server unreachable; check the server URL and the account token",
+  "accAdminTokenRejected": "That is the admin token (SYNC_TOKEN) and cannot log in as an account — use a user token (from console/registration)",
+  "quickCaptureTxn": "Add record",
+  "quickCaptureItem": "Add item",
+  "quickCaptureVault": "Add vault entry",
+  "placeFavAdd": "Add place",
+  "clNew": "New list",
+  "shareTreeOwnerScoped": "Shared by owner",
+  "quickCaptureSchedule": "Add schedule",
+  "quickCaptureHealthVisit": "Visit",
+  "quickCaptureHealthMetric": "Metric",
+  "quickCaptureHealthMed": "Medication",
+  "quickCaptureHealthExam": "Exam",
+  "segBasic": "Basics",
+  "segDetail": "Details",
+  "segExtra": "More",
+  "segLink": "Linked & reminders",
+  "emptyTasksHint": "This task card disappears once you have your first record",
+  "importBillTask": "Import bills",
+  "accStatusTitle": "Account status",
+  "accAccountManage": "Account management",
+  "errAccNameEmpty": "Account name is required",
+  "errAccKindUnknown": "Unknown account type",
+  "errAccCurrencyUnknown": "Unknown currency (common set)",
+  "errAccNotFound": "Account not found or deleted",
+  "errAccTransferSame": "Transfer accounts must differ",
+  "errAccAmountPositive": "Amount must be positive",
+  "errAccToAmountPositive": "Received amount must be positive",
+  "errTxnKindInvalid": "Must be expense|income",
+  "errTxnAmountPositiveInt": "Amount must be a positive integer (cents)",
+  "errTxnRefMissing": "Book/category is required",
+  "errBookNameEmpty": "Book name is required",
+  "errCatNameEmpty": "Category name is required",
+  "errCatKindInvalid": "Category kind must be expense|income",
+  "errShareConflictAncestor": "This item is covered by a higher-level share scope (domain/category) — remove the higher-level share first",
+  "errHibpKeyInvalid": "HIBP API key is invalid (check subscription and key)",
+  "errHibpRateLimited": "HIBP rate limited — try again later",
+  "errHibpQueryFailed": "Breach lookup failed (HTTP {status})",
+  "@errHibpQueryFailed": {
+    "placeholders": {
+      "status": {}
+    }
+  },
+  "errHibpPasswordCheckFailed": "Password check failed (HTTP {status})",
+  "@errHibpPasswordCheckFailed": {
+    "placeholders": {
+      "status": {}
+    }
+  },
+  "errHibpEmailInvalid": "Invalid email format",
+  "errKitContactsRange": "Contacts must be between 1 and {max}",
+  "@errKitContactsRange": {
+    "placeholders": {
+      "max": {}
+    }
+  },
+  "errKitSlotDuplicate": "Duplicate contact slots — adjust and retry",
+  "errKitConfigUnavailable": "Local config unavailable (key locked or not configured)",
+  "errFcDirectionUnknown": "Direction must be expense|income",
+  "errFcAmountPositive": "Amount must be a positive integer (cents)",
+  "errFcDateFormat": "Date must be yyyy-MM-dd",
+  "errFcRepeatUnknown": "Unknown repeat",
+  "errFcUntilFormat": "Repeat-until must be yyyy-MM-dd",
+  "errFcUntilBeforeDate": "Repeat-until cannot be earlier than the expected date",
+  "errFcCertaintyUnknown": "Unknown certainty level",
+  "trashDomainForecast": "Budget",
+  "ledgerSegBudget": "Budget",
+  "quickCaptureForecast": "Add forecast",
+  "fcHint": "Forecasts are estimates only and may differ from actual results; they are never auto-recorded as transactions.",
+  "fcPeriodTitle": "Expected this period",
+  "fcExpectedNet": "Expected net",
+  "fcProjectionTitle": "Balance projection",
+  "fcScenarioConservative": "Conservative",
+  "fcScenarioNeutral": "Neutral",
+  "fcScenarioOptimistic": "Optimistic",
+  "fcLowestAt": "Lowest {date} · {amount}",
+  "@fcLowestAt": {
+    "placeholders": {
+      "date": {},
+      "amount": {}
+    }
+  },
+  "fcShortfall": "Projected shortfall of {amount} on {date} — committed outflows may exceed your balance",
+  "@fcShortfall": {
+    "placeholders": {
+      "date": {},
+      "amount": {}
+    }
+  },
+  "fcHorizonDays": "Next {n} days",
+  "@fcHorizonDays": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "fcGroupExpired": "Expired",
+  "fcGroupSoonDays": "Next {n} days",
+  "@fcGroupSoonDays": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "fcGroupPeriod": "This period",
+  "fcGroupLater": "Later",
+  "fcCertaintyCommitted": "Fixed",
+  "fcCertaintyLikely": "Likely",
+  "fcCertaintyPossible": "Possible",
+  "fcRepeatNone": "Once",
+  "fcRepeatWeekly": "Weekly",
+  "fcRepeatMonthly": "Monthly",
+  "fcRepeatQuarterly": "Quarterly",
+  "fcRepeatYearly": "Yearly",
+  "fcFormNew": "New forecast",
+  "fcFormEdit": "Edit forecast",
+  "fcFieldAmount": "Amount (yuan)",
+  "fcFieldCategory": "Category",
+  "fcCategoryUnset": "Unclassified",
+  "fcFieldExpectedDate": "Expected date",
+  "fcFieldRepeat": "Repeat",
+  "fcFieldRepeatUntil": "Repeat until",
+  "fcRepeatUntilUnset": "No end date",
+  "fcFieldCertainty": "Certainty",
+  "fcFieldAccount": "Account",
+  "fcAccountUnset": "Unspecified",
+  "fcFieldNote": "Note",
+  "fcAmountInvalid": "Amount must be a positive number",
+  "fcFixedHint": "Fixed expenses usually recur monthly — a monthly repeat fits best",
+  "fcDeleteTitle": "Delete forecast",
+  "fcDeleteConfirm": "It will be moved to trash and can be restored anytime.",
+  "fcDetailTitle": "Forecast detail",
+  "fcNextOccurrence": "Next occurrence",
+  "fcRecordNow": "Record now",
+  "fcRecordHint": "Prefills the transaction form — nothing is recorded until you confirm.",
+  "fcEmpty": "No forecasts yet. Tap + to add rent, salary, bonus and more.",
+  "fcPurge": "Clear expired",
+  "fcPurgeDone": "Cleared {n}",
+  "@fcPurgeDone": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "fcPurgeNone": "Nothing expired",
+  "fcExpiredTag": "Expired (not recorded)",
+  "errVisitDateFormat": "Visit date must be yyyy-MM-dd",
+  "errVisitFollowupDateFormat": "Follow-up date must be yyyy-MM-dd",
+  "errMetricDateFormat": "Measure date must be yyyy-MM-dd",
+  "errMetricTypeEmpty": "Metric type is required",
+  "errMetricValueEmpty": "Value is required",
+  "errMedTimesCount": "Daily times must be 1~{max}",
+  "errMedTimeFormat": "Time must be HH:mm",
+  "errMedStartDateFormat": "Start date must be yyyy-MM-dd",
+  "errMedEndDateFormat": "End date must be yyyy-MM-dd",
+  "errMedEndBeforeStart": "End date cannot be before start date",
+  "errExamDateFormat": "Exam date must be yyyy-MM-dd",
+  "errExamKindEmpty": "Exam kind is required",
+  "errItemKindEmpty": "Kind is required",
+  "errItemRefEmpty": "Item is required",
+  "errItemNameEmpty": "Item name is required",
+  "errItemCategoryEmpty": "Category is required",
+  "errItemQuantityMin": "Quantity must be ≥ 1",
+  "errItemReturnDaysMin": "Return/trial days must be ≥ 1",
+  "errItemStatusEmpty": "Status is required",
+  "errItemNotFound": "Item not found or deleted",
+  "errEventTypeEmpty": "Event type is required",
+  "errEventDateFormat": "Date must be yyyy-MM-dd",
+  "errEventReturnDateFormat": "Expected return date must be yyyy-MM-dd",
+  "errIcatNameEmpty": "Category name is required",
+  "errIcatKindEmpty": "Kind is required",
+  "errSchTitleEmpty": "Title is required",
+  "errSchDateFormat": "Date must be yyyy-MM-dd",
+  "errSchTimeFormat": "Time must be HH:mm",
+  "errSchKindUnknown": "Unknown type",
+  "errSchRepeatUnknown": "Unknown repeat",
+  "errVltSiteEmpty": "Name is required",
+  "errVltUserEmpty": "Account is required",
+  "errVltSecretEmpty": "Secret/number is required",
+  "errVltTypeUnknown": "Unknown entry type",
+  "errVltTotpBase32": "TOTP secret must be Base32",
+  "errMkPassSet": "Master passphrase already set (use Change passphrase)",
+  "errMkPassUnset": "Master passphrase not set yet",
+  "errMkUnavailable": "Encryption not ready — restore with master passphrase",
+  "errGkInviteBad": "Invite code incorrect or envelope damaged",
+  "errGkEnvelopeBad": "Group envelope failed to open (key mismatch or not a recipient)",
+  "errGkContentBad": "Group envelope content invalid",
+  "errCbKeyUnavailable": "Encryption not ready (restore with passphrase first)",
+  "errCbFormatBad": "Backup content format mismatch",
+  "errNetUnreachable": "Cannot reach the server. Check your network connection and the server address. If this keeps failing right after installing the app, allow it network access in system settings (Wireless Data / Local Network) and try again.",  "errMedNameEmpty": "Medication name is required",
+  "errMemberNameEmpty": "Member name cannot be empty",  "errGkPhotoFekFail": "Photo key unwrap failed (local key mismatch) — restore keys before sharing",
+  "errSyncNotConfigured": "Please configure the server address and token first",
+  "errE2eeAlreadyEnabled": "E2EE is already enabled on the server — tap \"Unlock with master passphrase\" and enter the original passphrase. Re-enabling would generate a new key and make old data undecryptable",
+  "errE2eeLocalDataNoEnvelope": "This device holds data encrypted with an old key, but the server has no matching key envelope. Re-enabling would make this data permanently undecryptable. Connect to the original server to restore the key (switch account and enter the original passphrase), or choose \"Wipe local data\" to discard it",
+  "errE2eeOtherDeviceEnabled": "Another device enabled E2EE first. Tap \"Unlock with master passphrase\" and use the original passphrase — re-enabling would make old data undecryptable",
+  "errE2eeEnvelopeMissing": "No key envelope on the server (enable it on the original device first)",
+  "errE2eeEnvelopeIncomplete": "Server key envelope is incomplete (missing wrapped_dek)",
+  "errE2eeRecoveryUnsupported": "Server version does not support recovery codes — upgrade the server first",
+  "errE2eeRecoveryEnvelopeMissing": "No recovery code envelope on the server (generate one on the original device first)",
+  "errE2eeRecoveryEnvelopeIncomplete": "Server recovery envelope is incomplete (missing wrapped_dek)",
+  "errE2eeNoLocalRecoveryEnvelope": "No recovery code envelope on this device",
+  "errE2eeKeyMismatchServer": "The local key does not match the server envelope and the passphrase cannot decrypt it. The old local key is now disabled; unlock with the server\\u2019s current master passphrase or use a recovery code",
+  "errE2eePassWrong": "Incorrect passphrase (the server envelope was also tried). If you recently changed the passphrase on another device, enter the latest one; if it still fails, check the network and retry",
+  "errE2eeLockedHint": "Locked — enter the master passphrase to unlock and sync automatically",
+  "errE2eeDecryptMismatch": "Decryption failed: local key does not match server ciphertext — on a new device or after reinstall, use \"Unlock with master passphrase\" to restore the key",
+  "errGroupKeyEnvelopeMissing": "This device is missing the group key envelope — rejoin with an invite code",
+  "errGroupMemberKeysMissing": "Member identity public keys missing ({count}) — rotation aborted",
+  "errGroupMemberKeysUnavailable": "Cannot fetch member identity public keys — rotation unavailable",
+  "errGroupInviteEnvelopeMissing": "The invitation is missing its key envelope",
+  "errGroupKeyNotReady": "Joined the group, but the group key is not ready yet",
+  "errGroupKeyUnavailable": "Group key unavailable — please re-enter the group",
+  "errSubCategoryCreateFailed": "Failed to create category",
+  "errGkInviteNoEnvelope": "Invite has no key envelope — ask the group owner to create a new invite",
+  "errGkJoinKeysPending": "Joined the group, but its key is not ready yet — retry sync, or ask the owner to rotate and re-invite",
+  "errGkRotateMembersMissing": "Some members have no identity public key; rotation aborted — ask them to finish key setup first",
+  "forgetTitle": "Forget Notes",
+  "forgetLocalOnly": "This device only",
+  "forgetHint": "Jot it down — it burns when due…",
+  "forgetAdd": "Jot (default TTL)",
+  "forgetOptions": "Note options",
+  "forgetDirectionLabel": "Direction",
+  "forgetDirNone": "None",
+  "forgetDirOut": "Lent out",
+  "forgetDirIn": "Borrowed",
+  "forgetAmountLabel": "Amount (optional)",
+  "forgetAmountInvalid": "Invalid amount",
+  "forgetNeedContent": "Write something first",
+  "forgetSave": "Save",
+  "forgetTtlLabel": "Keep for",
+  "forgetTtlDays": "{days} d",
+  "@forgetTtlDays": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "forgetTtlCustom": "Custom",
+  "forgetTtlCustomLabel": "Days (1-{max})",
+  "@forgetTtlCustomLabel": {
+    "placeholders": {
+      "max": {}
+    }
+  },
+  "forgetTtlInvalid": "Days must be within 1-{max}",
+  "@forgetTtlInvalid": {
+    "placeholders": {
+      "max": {}
+    }
+  },
+  "forgetSaveOptions": "Save options",
+  "forgetEmpty": "Nothing pending — jot a line; it burns when due",
+  "forgetBurnToday": "Burns today",
+  "forgetBurnTomorrow": "Burns tomorrow",
+  "forgetBurnInDays": "{days} d left",
+  "@forgetBurnInDays": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "forgetBurnNow": "Burning",
+  "forgetSettleTooltip": "Settle (burn now)",
+  "forgetBurned": "Burned",
+  "forgetAdded": "Noted — burns in {days} d",
+  "@forgetAdded": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "vltTypePasskey": "Passkey",
+  "vltSitePasskey": "Website or service",
+  "vltFieldRecovery": "Recovery codes (optional)",
+  "vltAuthenticator": "Passkey stored in",
+  "vltAuthIcloud": "iCloud Keychain",
+  "vltAuthBrowser": "Browser or phone",
+  "vltAuthHardware": "Hardware security key",
+  "vltAuthManager": "Password manager",
+  "vltAuthOther": "Other",
+  "accE2eeIgnoreBtn": "Ignore legacy rows",
+  "placeKindName": "Places",
+  "placeAddAction": "Add place",
+  "placeEmpty": "No saved places yet — restaurants, secret spots, anywhere you love",
+  "placeGroupUngrouped": "Ungrouped",
+  "placeFormAdd": "Add place",
+  "placeFormEdit": "Edit place",
+  "placeFieldName": "Place name",
+  "placeFieldNote": "Note (optional)",
+  "placeFieldGroup": "Group (optional)",
+  "placeAdded": "Saved",
+  "placeUpdated": "Updated",
+  "placeDeleted": "Deleted",
+  "placeDeleteConfirm": "Delete \"{name}\"?",
+  "@placeDeleteConfirm": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "placeDeleteImpact": "Only this favorite is removed; other data is unaffected.",
+  "clPageTitle": "Checklists",
+  "clCreate": "New checklist",
+  "clPresetSection": "Preset checklists",
+  "clMySection": "My checklists",
+  "clMyEmpty": "No custom checklists yet — trip prep, project review… tap below to create",
+  "clSubtitle": "{n} items",
+  "@clSubtitle": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "clSubtitleRich": "{n} items · with how-to notes",
+  "@clSubtitleRich": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "clCreateTitle": "New checklist",
+  "clEditTitle": "Edit \"{t}\"",
+  "@clEditTitle": {
+    "placeholders": {
+      "t": {}
+    }
+  },
+  "clFieldTitle": "Checklist title",
+  "clFieldItem": "Item",
+  "clFieldDetail": "Note (optional — how to / cautions)",
+  "clAddItem": "Add item",
+  "clEdit": "Edit checklist",
+  "clResetChecks": "Reset checks",
+  "clResetDone": "Reset — ready for the next run-through",
+  "clCreated": "Checklist created",
+  "clSaved": "Checklist saved",
+  "clGone": "Checklist not found (may have been deleted)",
+  "clErrTitleEmpty": "Title cannot be empty",
+  "clErrNoItems": "At least one item is required",
+  "placeFieldAddress": "Address (optional)",
+  "placeFieldAddressHint": "e.g. 88 Zhongshan Rd (tap to navigate)",
+  "placeFieldCoord": "Coordinates (optional)",
+  "placeFieldCoordHint": "Paste a map share link or coordinates, e.g. 39.9042, 116.4074",
+  "albumTitle": "Library",
+  "albumEmpty": "Nothing yet — tap + to add (photo / video / audio / file, end-to-end encrypted)",
+  "albumAddPhoto": "Add keepsake",
+  "albumRecStart": "Start recording",
+  "albumRecRunning": "Recording… tap \"Stop\" to save",
+  "albumRecHint": "Recording is encrypted and kept in Keepsakes (visible only on this device and synced devices)",
+  "albumFormatsHint": "Files: PDF / Word / Excel / PPT / TXT / Markdown / CSV / JSON / ZIP; audio & video: MP3 / M4A / WAV / MP4 / MOV and more; up to 128MB each, end-to-end encrypted",
+  "attachSectionTitle": "Attachments (end-to-end encrypted)",
+  "attachOcrHint": "Tap a photo to preview — text recognition available in preview",
+  "attachAddPhoto": "Photo",
+  "attachAddVideo": "Video",
+  "attachAddRec": "Audio",
+  "attachAddFile": "File",
+  "attachAdd": "Add attachment",
+  "attachOpen": "Open",
+  "attachBadType": "Unsupported type .{ext} (PDF/Office/TXT/ZIP etc. supported)",
+  "attachRec": "Record",
+  "attachRecStop": "Stop",
+  "attachMicDenied": "Microphone permission denied (allow in system settings and retry)",
+  "attachVideo": "Video",
+  "attachTooLarge": "File exceeds the 128MB limit (pick a shorter clip or compress)",
+  "videoSourceTitle": "Choose video source",
+  "videoSourceRecord": "Record video",
+  "videoSourceFromGallery": "From gallery",
+  "videoSourceFilter": "Video files",
+  "mapOpenIn": "Open \"{a}\" in maps",
+  "@mapOpenIn": {
+    "placeholders": {
+      "a": {}
+    }
+  },
+  "mapOpenFailed": "Failed to open maps (app not installed?)",
+  "mapAmap": "Amap",
+  "mapBaidu": "Baidu Maps",
+  "mapApple": "Apple Maps",
+  "mapGoogle": "Google Maps",
+  "notifyTapStopBell": "Tap this notification to stop the bell",
+  "@notifyTapStopBell": {},
+  "rebootHintTitle": "About reminders after a restart",
+  "rebootHintBody": "Some phone systems (e.g. Xiaomi/Redmi) restrict apps from starting automatically after a restart, so scheduled reminders may stop showing notifications or ringing. If this happens, allowing this app to auto-start in system settings restores them. Reminders work normally as long as the phone is not restarted. The choice is yours.",
+  "clCopy": "Copy list",
+  "clCopied": "Copied to My lists — rename as you like",
+  "clCopySuffix": " (copy)",
+  "clExpandAll": "Expand all",
+  "clCollapseAll": "Collapse all",
+  "clResetPreset": "Reset to preset",
+  "clResetPresetConfirm": "Only this list is reset: title and items restore to factory preset; current checks and your edits will be discarded.",
+  "overviewIncomeStructure": "Income Structure",
+  "overviewExpenseLayers": "Expense Layers",
+  "overviewFixedExpense": "Fixed Expenses",
+  "overviewVariableExpense": "Variable Expenses",
+  "overviewFixedTag": "Fixed",
+  "overviewTrend": "Trends",
+  "overviewCashFlow": "Cash Flow",
+  "overviewNetWorth": "Net Worth",
+  "accountsAssets": "Assets",
+  "accountsLiabilities": "Liabilities",
+  "kindCounterparty": "Counterparty",
+  "ledgerSegOverview": "Overview",
+  "ledgerSegDetail": "Detail",
+  "ledgerSegAccounts": "Accounts",
+  "filterBooks": "Books",
+  "filterAccounts": "Accounts",
+  "filterPeriodWeek": "Week",
+  "filterPeriodMonth": "Month",
+  "filterPeriodQuarter": "Quarter",
+  "filterPeriodYear": "Year",
+  "bookHidden": "Hidden",
+  "bookShow": "Show",
+  "bookHide": "Hide",
+  "accHidden": "Hidden",
+  "accShow": "Show",
+  "accHide": "Hide",
+  "bookClosed": "Closed",
+  "prefWeekStart": "Week starts on",
+  "prefWeekStartMon": "Monday",
+  "prefWeekStartSun": "Sunday",
+  "admCancel": "Cancel",
+  "admCopy": "Copy",
+  "admOk": "OK",
+  "admUserEmail": "Email",
+  "formDiscardChangesHint": "This form has unsaved changes. Discard them?",
+  "formDiscardChangesConfirm": "Discard",
+  "@formDiscardChangesHint": {
+    "type": "text"
+  },
+  "@formDiscardChangesConfirm": {
+    "type": "text"
+  },
+  "categoryTier1": "Category",
+  "hierarchyCardTitle": "Needs-hierarchy breakdown",  "categoryTier2": "Subcategory (optional)",
+  "categoryTier2None": "Top-level only",
+  "@categoryTier1": {
+    "type": "text"
+  },
+  "@categoryTier2": {
+    "type": "text"
+  },
+  "@categoryTier2None": {
+    "type": "text"
+  },
+  "regConfiguring": "Setting up end-to-end encryption…",
+  "accStatusTierExpiry": "Valid Until",
+  "entTierNoExpiry": "Permanent",
+  "loginProgress": "Signing in…",
+  "syncProgressBanner": "Syncing data… ({count} rows downloaded)",
+  "@syncProgressBanner": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "helpDataCollectionTitle": "Personal Information Collection",
+  "helpDataSharingTitle": "Third-Party Data Sharing",
+  "helpPermissionsTitle": "System Permissions",
+  "helpDisclaimerTitle": "Disclaimer",
+  "helpDcCollectGroup": "Information we collect",
+  "helpDcNotCollectGroup": "Information we never collect",
+  "helpDcLogsGroup": "Logs (rolling 30 days)",
+  "helpDcRowEmail": "Email address",
+  "helpDcRowEmailP": "Registration, login verification, account recovery, service notices",
+  "helpDcRowUsage": "Usage (storage bytes / row count)",
+  "helpDcRowUsageP": "Quota management and usage display",
+  "helpDcRowActive": "Last active time",
+  "helpDcRowActiveP": "Service operation, emergency kit waiting-period calculation",
+  "helpDcRowDevice": "Device platform and name",
+  "helpDcRowDeviceP": "Device management (shown in \"My Devices\")",
+  "helpDcRowProfile": "Nickname and avatar",
+  "helpDcRowProfileP": "Member recognition in family sharing (stored end-to-end encrypted)",
+  "helpDcRowOcr": "Recognition quality feedback",
+  "helpDcRowOcrP": "Only when you actively send a feedback email — attached documents are used solely to improve recognition",
+  "helpDcRowOcr": "Recognition quality feedback",
+  "helpDcRowOcrP": "Only when you actively send a feedback email — attached documents are used solely to improve recognition",
+  "helpDcNoContent": "Your data content",
+  "helpDcNoContentP": "End-to-end encrypted — the server cannot read it",
+  "helpDcNoContacts": "Contacts / location / photo info",
+  "helpDcNoContactsP": "Never collected or uploaded",
+  "helpDcNoTrackers": "Advertising identifiers / device IDs",
+  "helpDcNoTrackersP": "Never collected",
+  "helpDcNoBehavior": "Behavior tracking / click streams",
+  "helpDcNoBehaviorP": "Never collected; no third-party analytics",
+  "helpDcRowLog": "IP address and request path",
+  "helpDcRowLogP": "Security troubleshooting only; auto-deleted after 30 days",
+  "helpDcRequired": "Required",
+  "helpDcOptional": "Optional",
+  "helpDcFooter": "This list is provided per Article 17 of the Personal Information Protection Law of the PRC. See the Privacy Policy for details.",
+  "helpDsIntro": "Except for the cases below, we do not disclose your personal information to any third party.",
+  "helpDsMail": "Email delivery (Aliyun)",
+  "helpDsMailP": "Purpose: sending verification codes, pairing codes, and emergency kit notices. Shared: recipient email address. We use Aliyun DirectMail as our email delivery channel.",
+  "helpDsPay": "Payment providers (Apple / Google / Paddle)",
+  "helpDsPayP": "Purpose: processing subscription payments. Shared: order information (never your data content). Payments are handled directly by the provider; we do not store payment credentials.",
+  "helpDsNoSell": "No selling data",
+  "helpDsNoSellP": "We never sell or trade your personal information to anyone.",
+  "helpDsNoAds": "No advertising",
+  "helpDsNoAdsP": "No ads, no third-party analytics SDKs, no behavior tracking.",
+  "helpDsNoTrain": "No AI training",
+  "helpDsNoTrainP": "Your data is end-to-end encrypted; we cannot access it, let alone use it for model training.",
+  "helpPermCamera": "Camera (take photo)",
+  "helpPermCameraP": "Used only when you take a photo for an attachment — never in the background.",
+  "helpPermPhotos": "Photo library (pick photo)",
+  "helpPermPhotosP": "Used when adding photo attachments — only the photos you pick, never a full scan.",
+  "helpPermNotif": "Notifications (schedule / medication reminders)",
+  "helpPermNotifP": "Local reminders triggered on-device — no network communication involved.",
+  "helpPermNetwork": "Network (data sync)",
+  "helpPermNetworkP": "Communicates with the cloud sync server — for end-to-end encrypted sync and backup.",
+  "helpPermBiometric": "Biometrics (Face ID / fingerprint)",
+  "helpPermBiometricP": "Calls the system biometric prompt only — the app never collects or stores fingerprint or face data and only receives a pass/fail result; the unlock credential stays in system secure storage.",
+  "helpPermFooter": "These are all the system permissions this app requests. We never request: contacts, background location, or background clipboard access.",
+  "helpDiscHealth": "Health records",
+  "helpDiscHealthP": "The health features only record, remind, and archive your visits, medications, and test results. They do not provide medical advice, diagnosis, or treatment. Consult a licensed physician for any health concerns.",
+  "helpDiscSecurity": "Data security",
+  "helpDiscSecurityP": "Your data is protected by end-to-end encryption. Keep your master passphrase and recovery phrase safe — if lost, server-side data cannot be recovered. Export regular backups to local secure storage.",
+  "helpDiscAvail": "Service availability",
+  "helpDiscAvailP": "Your data lives on your device by default; a cloud outage does not affect recording or viewing data on this device. Liability for service downtime is capped at the fees you paid in the previous 12 months.",
+  "helpDiscUser": "Your responsibility",
+  "helpDiscUserP": "You are responsible for the accuracy of the data you enter. Do not use this app to store unlawful content.",
+  "helpDiscScope": "Scope of disclaimer",
+  "helpDiscScopeP": "To the maximum extent permitted by law, we are not liable for indirect or consequential damages or lost profits. Data loss caused by a lost passphrase is a design property of end-to-end encryption and is not compensable.",
+  "helpDocBackupTitle": "Backup & export",
+  "helpDocBackupBody": "All data can be exported anytime as JSON/CSV files kept on your device. Cloud data is end-to-end encrypted and unreadable by the server; exported files are not encrypted — store them somewhere safe.",
+  "helpDocSubTitle": "Subscription & quota",
+  "helpDocSubBody": "All data lives on your device by default — the app works out of the box. Cloud sync and backup come with the hosted subscription, with storage tiers. Check your tier and usage under Manage → Subscription.",
+  "storageRowsCountN": "{n} records",
+  "consentGateTitle": "Welcome to Abscondix",
+  "consentGatePrivacy": "Privacy Policy Highlights",
+  "consentGateP1": "We only collect your email (for registration) and usage metadata — your data content is encrypted on your device, unreadable by the server",
+  "consentGateP2": "No ads, no tracking, no third-party analytics, no data selling",
+  "consentGateP3": "This app includes health records (sensitive personal data, separate consent required on first use)",
+  "consentGateWarn": "Important Notice",
+  "consentGateWarnBody": "Your master passphrase and 12-word recovery code exist only on your devices — if lost, cloud data cannot be recovered (a design property of end-to-end encryption). Please back up your recovery code.",
+  "consentGatePrivacyLink": "Full Privacy Policy",
+  "consentGateTermsLink": "Terms of Service",
+  "consentGateAgree": "Agree & Continue",
+  "consentGateDisagree": "Disagree",
+  "consentGateDisagreeTitle": "Consent Required",
+  "consentGateDisagreeBody": "Abscondix requires your understanding and agreement to the Privacy Policy and Terms of Service before use. You can review these anytime in the Help Center.",
+  "consentGateDisagreeRetry": "Review Again",
+  "consentGateExit": "Exit App",
+  "regConsentLabel": "I have read and agree to the Terms of Service and Privacy Policy, and understand that end-to-end encryption means lost passphrase = unrecoverable cloud data",
+  "healthConsentBarHint": "Health data is sensitive personal information, encrypted end-to-end on your devices and encrypted cloud only. You can delete all health records anytime.",
+  "healthConsentBarExpand": "View full notice",
+  "regConsentRequired": "Please check the consent box to continue",
+  "fbEmailIntro": "Have a problem or suggestion? Email us. Email does not depend on our server and works even during outages.",
+  "@fbEmailIntro": {
+    "type": "text"
+  },
+  "fbOpenMail": "Open mail app",
+  "@fbOpenMail": {
+    "type": "text"
+  },
+  "fbCopyAddress": "Copy email address",
+  "@fbCopyAddress": {
+    "type": "text"
+  },
+  "fbCopied": "Copied — paste it into your mail app",
+  "@fbCopied": {
+    "type": "text"
+  },
+  "fbEmailNote": "Your email does not pass through our servers. Attach screenshots directly in your mail app if needed.",
+  "@fbEmailNote": {
+    "type": "text"
+  },
+  "fbMailSubject": "Abscondix feedback",
+  "diagLogTile": "Export diagnostic logs",
+  "diagLogIntro": "Diagnostic logs contain only technical info (errors, stack traces, module names and timestamps) — none of your data. Kept locally for 30 days. Attach the exported file to a feedback email to help us diagnose issues.",
+  "diagLogConfirm": "Export",
+  "diagLogEmpty": "No logs to export yet",
+  "diagLogDone": "Diagnostic log exported: {where}",
+  "diagLogWhereShared": "share sheet (the location you chose when saving to Files on iOS)",
+  "diagLogWhereDownload": "browser download (default Downloads folder)",
+  "diagLogFailed": "Export failed: {error}",
+  "@fbMailSubject": {
+    "type": "text"
+  },
+  "fbMailBody": "Please describe your problem or suggestion:\n\n\n—\nApp version: {version}\nPlatform: {platform}\nLanguage: {language}",
+  "@fbMailBody": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      },
+      "platform": {
+        "type": "String"
+      },
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "entValidityLabel": "Validity: {value}",
+  "@entValidityLabel": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "entValidityPermanent": "Permanent",
+  "@entValidityPermanent": {
+    "type": "text"
+  },
+  "entValidityUntil": "Until {date}",
+  "@entValidityUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  }
+}

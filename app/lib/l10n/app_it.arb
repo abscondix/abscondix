@@ -1,0 +1,2262 @@
+{
+  "appTitle": "Abscondix",
+  "navLedger": "Registri",
+  "navItems": "Oggetti",
+  "vltEmpty": "Nessuna credenziale salvata",
+  "vltSharedBadge": "Condiviso in famiglia",
+  "vltSharedReadonly": "Le voci condivise in famiglia sono di sola lettura e copiabili; le modifiche spettano al proprietario (gestisci in Condivisione familiare)",
+  "sharedBadgeN": "{name} +{n}",
+  "sharedBadgeOwner": "da ",
+  "loadingCategories": "Caricamento categorie…",
+  "shareTreeMemberHint": "Il contrassegno «Condiviso dal proprietario» indica l'ambito aperto dal proprietario del gruppo (valido per tutto il gruppo); sotto puoi selezionare i tuoi contenuti da condividere",
+  "shareTreeReadOnlyHint": "Membro in sola lettura: può vedere gli ambiti di condivisione ma non modificarli",
+  "shareScopeBulkOnTitle": "Condividi «{name}»",
+  "shareScopeBulkOnConfirm": "Tutti i contenuti esistenti e futuri di questo ambito saranno condivisi con il gruppo e visibili alla famiglia. Continuare?",
+  "shareScopeBulkOffTitle": "Rimuovi condivisione «{name}»",
+  "shareScopeBulkOffConfirm": "Tutti i contenuti di questo ambito saranno rimossi dal gruppo e la famiglia non li vedrà più. Continuare?",
+  "vltAdd": "Aggiungi",
+  "vltEdit": "Modifica credenziale",
+  "vltSite": "Sito (es. negozio online)",
+  "vltUsername": "Nome utente",
+  "vltPassword": "Password",
+  "vltTypePassword": "Password",
+  "vltTypeIdCard": "Documento",
+  "vltTypeTotp": "2FA",
+  "vltTypeBankCard": "Carta bancaria",
+  "vltTypeSshKey": "Chiave SSH",
+  "vltSiteIdCard": "Nome documento (es. passaporto)",
+  "vltSiteTotp": "Servizio",
+  "vltSiteBankCard": "Banca",
+  "vltSiteSshKey": "Scopo/host",
+  "vltUserHolder": "Nome/titolare",
+  "vltUserSsh": "Nome utente",
+  "vltFieldNumber": "Numero documento",
+  "vltFieldTotpSecret": "Segreto TOTP (Base32)",
+  "vltFieldCardNo": "Numero carta",
+  "vltFieldPrivateKey": "Chiave privata",
+  "vltValidUntil": "Valido fino al",
+  "vltIssuer": "Emittente",
+  "vltCardType": "Tipo carta (debito/credito)",
+  "vltUrl": "URL (facoltativo)",
+  "vltNote": "Nota (facoltativa)",
+  "vltGenerate": "Genera",
+  "vltCheckOne": "Verifica fughe",
+  "vltCheckAll": "Verifica tutte",
+  "vltCheckNone": "Nessuna voce password da controllare",
+  "vltSafe": "Non trovato nelle fughe note",
+  "vltCopy": "Copia password",
+  "vltSaved": "Salvato",
+  "vltUpdated": "Aggiornato",
+  "vltLockedHint": "Cassaforte bloccata — inserisci la master passphrase",
+  "vltPlainWarning": "E2EE disattivata: password salvate in chiaro su questo dispositivo. Attiva E2EE in Gestisci.",
+  "vltPwnedCount": "{n} password trovate in fughe di dati!",
+  "@vltPwnedCount": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "vltPwned": "Violata ({n} occorrenze)",
+  "@vltPwned": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "vltCopied": "Copiato — appunti svuotati tra {s}s",
+  "@vltCopied": {
+    "placeholders": {
+      "s": {}
+    }
+  },
+  "vltTotpWaitSecret": "Inserisci un segreto valido per mostrare il codice attivo",
+  "vltTotpCopied": "Copiato",
+  "vltHealthEntry": "Controllo salute della cassaforte",
+  "vltHealthProgress": "Verifica {n}/{m} …",
+  "@vltHealthProgress": {
+    "placeholders": {
+      "n": {},
+      "m": {}
+    }
+  },
+  "vltCheckNetFail": "{n} controlli non riusciti (rete)",
+  "@vltCheckNetFail": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "schEmpty": "Nessun impegno o promemoria",
+  "schAdd": "Aggiungi",
+  "schEdit": "Modifica impegno",
+  "schTitle": "Titolo",
+  "schTitleRequired": "Il titolo non può essere vuoto",
+  "schNote": "Nota (facoltativa)",
+  "schKind": "Tipo",
+  "schKindTodo": "Da fare",
+  "schKindEvent": "Evento",
+  "schKindAnniversary": "Anniversario",
+  "schRepeat": "Ripeti",
+  "schRepeatLabel": "Si ripete",
+  "schRepNone": "Mai",
+  "schRepDaily": "Ogni giorno",
+  "schRepWeekly": "Ogni settimana",
+  "schRepMonthly": "Ogni mese",
+  "schRepYearly": "Ogni anno",
+  "schRemind": "Promemoria (in-app)",
+  "schRemindOff": "Off",
+  "schRemindAt": "{m} min prima",
+  "@schRemindAt": {
+    "placeholders": {
+      "m": {}
+    }
+  },
+  "schOverdue": "Scaduto",
+  "schToday": "Oggi",
+  "schUpcoming": "In arrivo",
+  "schDone": "Fatto",
+  "schAllDay": "Tutto il giorno",
+  "schDatePick": "Data {d}",
+  "@schDatePick": {
+    "placeholders": {
+      "d": {}
+    }
+  },
+  "schCountdown": "tra {d}g {h}h {m}m",
+  "@schCountdown": {
+    "placeholders": {
+      "d": {},
+      "h": {},
+      "m": {}
+    }
+  },
+  "schCountdownHm": "tra {h}h {m}m",
+  "@schCountdownHm": {
+    "placeholders": {
+      "h": {},
+      "m": {}
+    }
+  },
+  "schCountdownM": "tra {m}m",
+  "@schCountdownM": {
+    "placeholders": {
+      "m": {}
+    }
+  },
+  "schRemindTooClose": "L'orario del promemoria è già passato o troppo vicino (anticipo {m} min) — nessun promemoria impostato",
+  "@schRemindTooClose": {
+    "placeholders": {
+      "m": {}
+    }
+  },
+  "schNotifyFail": "Impossibile programmare il promemoria (verifica i permessi di notifica/sveglia)",
+  "monthShort": "{m}",
+  "@monthShort": {
+    "placeholders": {
+      "m": {}
+    }
+  },
+  "schStartsAt": "inizio alle {time}",
+  "@schStartsAt": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "schStartsAtDay": "il {date} (tutto il giorno)",
+  "@schStartsAtDay": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "navSchedule": "Agenda",
+  "navVault": "Cassaforte",
+  "privacyFirstAsk": "Fai un controllo privacy di un minuto? (Gestisci → Difesa privacy)",
+  "privacyFirstAskGo": "Fallo",
+  "privacyFirstAskLater": "Più tardi",
+  "navManage": "Gestisci",
+  "navHealth": "Salute",
+  "navDashboard": "Panoramica",
+  "navToday": "Oggi",
+  "cmdPaletteHint": "Cerca registri… (Ctrl+K)",
+  "cmdActionsHeader": "Comandi",
+  "cmdRecordsHeader": "Registri",
+  "cmdNoResult": "Nessun risultato",
+  "cmdGoPrivacy": "Dati e sicurezza",
+  "cmdGoSovereignty": "Sovranità dei dati (esporta/trasferisci/cestino)",
+  "cmdGoCategory": "Centro categorie",
+  "paletteJumpGroup": "Vai a",
+  "paletteDomainSub": "dominio",
+  "paletteSettingsSub": "impostazioni",
+  "insightEnable": "Schede di insight",
+  "insightEnableDesc": "Motore di regole locale (i dati non lasciano il dispositivo); disattivato per impostazione predefinita — attivandolo, i risultati appaiono nella panoramica",
+  "insightParamDeficit": "Mesi di disavanzo consecutivi",
+  "insightParamShare": "Quota singola categoria %",
+  "insightParamPile": "Pila di scaduti",
+  "insightParamMeds": "Giorni alla fine dei farmaci",
+  "insightSaved": "Parametri salvati e applicati",
+  "insightParamsTitle": "Parametri insight",
+  "insRuleDeficit": "{cur} è in disavanzo da {n} mesi consecutivi — rivedi la struttura delle spese",
+  "@insRuleDeficit": {
+    "placeholders": {
+      "n": {},
+      "cur": {}
+    }
+  },
+  "insRuleShare": "«{cat}» assorbe il {share}% delle spese del mese — piuttosto concentrato",
+  "@insRuleShare": {
+    "placeholders": {
+      "cat": {},
+      "share": {}
+    }
+  },
+  "insRuleWarranty": "{n} oggetti con garanzia in scadenza — organizzati",
+  "@insRuleWarranty": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "insRuleBorrow": "{n} oggetti prestati con restituzione scaduta o in scadenza",
+  "@insRuleBorrow": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "insRulePile": "{n} impegni scaduti — sistemali o riprogrammali",
+  "@insRulePile": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "insRuleMeds": "{n} piani farmaco in scadenza entro {days} giorni",
+  "@insRuleMeds": {
+    "placeholders": {
+      "n": {},
+      "days": {}
+    }
+  },
+  "accountsSectionTitle": "Conti del registro",
+  "sectionBooks": "Libri",
+  "newBook": "Nuovo libro",
+  "newBookHint": "es. rimborsi, viaggio",
+  "sectionCategories": "Categorie",
+  "kindExpense": "Spesa",
+  "kindIncome": "Entrata",
+  "categoryWithKind": "{name} ({kind})",
+  "addSubOf": "Aggiungi sotto-categoria di «{name}»",
+  "newSubUnder": "Nuova sotto-categoria in «{name}»",
+  "newTopCategory": "Nuova categoria di primo livello",
+  "categoryNameHint": "Nome categoria",
+  "nameHint": "Nome",
+  "renameCategory": "Rinomina categoria",
+  "rename": "Rinomina",
+  "externalOnlyLedger": "Le fonti esterne supportano per ora solo le fatture del registro (usa il backup di Abscondix per oggetti/conti)",
+  "xlsxLedgerSheetBad": "Foglio del registro non riconoscibile (intestazione incompleta)",
+  "xlsxMergedSummary": "Oggetti/conti/libri/categorie uniti: {merged} scritti, {skipped} conservati",
+  "@xlsxMergedSummary": {
+    "placeholders": {
+      "merged": {},
+      "skipped": {}
+    }
+  },
+  "fbTitle": "Segnala un bug / feedback",
+  "helpDocs": "Guida utente",
+  "apkDlTitle": "Scarica il pacchetto (APK)",
+  "apkDlQrHint": "Scansiona con un altro dispositivo per scaricare direttamente",
+  "helpCheckUpdate": "Aggiorna / scarica APK",
+  "helpFeedback": "Segnala un bug / feedback",
+  "helpAbout": "Informazioni",
+  "helpPrivacy": "Informativa sulla privacy",
+  "termsTitle": "Termini di servizio",
+  "termsSec1Title": "1. Natura del servizio",
+  "termsSec1Body": "Abscondix offre strumenti di registrazione personali e familiari per contabilità, inventario, salute e altro. I tuoi dati restano sul tuo dispositivo per impostazione predefinita; se attivi la sincronizzazione, vengono caricati sul server a cui ti connetti in forma cifrata end-to-end, che il server non può decifrare.",
+  "termsSec2Title": "2. Account e sicurezza",
+  "termsSec2Body": "Gli account si registrano via e-mail. La master passphrase è l'unica chiave dei tuoi dati: non lascia mai il dispositivo e non possiamo recuperarla. Se la perdi senza un codice di ripristino utilizzabile, i tuoi dati cifrati non potranno essere recuperati — è la conseguenza della cifratura end-to-end. Conserva passphrase e codici di ripristino con cura.",
+  "termsSec3Title": "3. Il tuo comportamento",
+  "termsSec3Body": "Ti impegni a usare il servizio legalmente e a non conservare o diffondere informazioni illecite. Sei responsabile dei contenuti che conservi e della loro legalità; l'app è uno strumento di registrazione.",
+  "termsSec4Title": "4. Proprietà intellettuale",
+  "termsSec4Body": "Il software e i diritti correlati appartengono allo sviluppatore. Le parti open source seguono le rispettive licenze. I contenuti che conservi sono tuoi; non rivendichiamo alcun diritto su di essi.",
+  "termsSec5Title": "5. Dati e backup",
+  "termsSec5Body": "I tuoi dati sono tuoi e possono essere esportati dall'app in qualsiasi momento. Si consigliano backup regolari. Nella misura consentita dalla legge, non rispondiamo di perdite di dati causate da smarrimento del dispositivo, guasti di sistema o passphrase smarrita.",
+  "termsSec6Title": "6. Dichiarazione di non responsabilità",
+  "termsSec6Body": "Il servizio è fornito «così com'è». Registrazioni e promemoria dell'area salute servono solo a organizzare informazioni e non costituiscono consulenza o diagnosi medica — consulta medici qualificati per le decisioni di salute. Nella misura massima consentita dalla legge, non rispondiamo di danni indiretti.",
+  "termsSec7Title": "7. Modifiche e chiusura del servizio",
+  "termsSec7Body": "Il servizio può cambiare o terminare con l'evoluzione del prodotto. In caso di chiusura del servizio ospitato, ti avviseremo in anticipo e forniremo una via di esportazione; puoi inoltre migrare in qualsiasi momento a un tuo server.",
+  "termsSec8Title": "8. Legge applicabile e contatti",
+  "termsSec8Body": "Questi termini sono regolati dalla legge applicabile. Per domande sui termini o sul servizio, scrivi a support@abscondix.com.",
+  "helpLicenses": "Licenze open-source",
+  "helpChecking": "Ricerca aggiornamenti…",
+  "iosUpdateHint": "Gli aggiornamenti in-app non sono ancora disponibili su iOS. In fase di sviluppo reinstalla dal Mac; dopo la pubblicazione sull'App Store gli aggiorn arriveranno dallo store.",
+  "iosUpdateGoStore": "Apri nell'App Store",
+  "updStart": "Avvia download",
+  "updBrowserDownload": "Scarica nel browser",
+  "updLater": "Più tardi",
+  "updCancelDl": "Annulla",
+  "updDownloading": "Download in corso",
+  "updVerifying": "Verifica… (SHA256)",
+  "updReady": "Download completato e verificato, pronto per l'installazione",
+  "updInstall": "Installa",
+  "updNeedGrant": "Consenti prima le installazioni da questa app (impostazioni di sistema, una volta sola), poi torna e tocca Installa",
+  "updGoSettings": "Apri impostazioni",
+  "updVerifyFail": "Checksum del pacchetto non corrisponde (SHA256); file eliminato, riprova più tardi",
+  "updNoSha": "Il server non ha fornito il checksum del pacchetto (SHA256); installazione rifiutata",
+  "updDownloadFail": "Download non riuscito: {reason}",
+  "@updDownloadFail": {
+    "placeholders": {
+      "reason": {}
+    }
+  },
+  "updWebHint": "Browser aperto per il download; installa manualmente al termine",
+  "helpUpdateAvailable": "Nuova versione {version} disponibile",
+  "@helpUpdateAvailable": {
+    "placeholders": {
+      "version": {}
+    }
+  },
+  "helpUpdateUpToDate": "Sei aggiornato ({version})",
+  "@helpUpdateUpToDate": {
+    "placeholders": {
+      "version": {}
+    }
+  },
+  "helpUpdateNotes": "Note di rilascio",
+  "helpUpdateNoInfo": "Impossibile verificare gli aggiornamenti, riprova più tardi",
+  "helpUpdateNoServer": "Server non configurato (prima Gestisci → Account)",
+  "helpUpdateFetchFail": "Impossibile recuperare le informazioni da {base}, riprova",
+  "@helpUpdateFetchFail": {
+    "placeholders": {
+      "base": {}
+    }
+  },
+  "helpCurrentVersion": "Versione corrente: {version}",
+  "@helpCurrentVersion": {
+    "placeholders": {
+      "version": {}
+    }
+  },
+  "helpLatestVersion": "Ultima versione: {version} (pacchetto)",
+  "@helpLatestVersion": {
+    "placeholders": {
+      "version": {}
+    }
+  },
+  "helpApkVersion": "Versione pacchetto: {version}",
+  "helpLocalNewer": "La versione corrente è più recente del pacchetto (build locale o beta — nessun download necessario)",
+  "aboutTitle": "Informazioni",
+  "aboutAppName": "Abscondix",
+  "aboutVersion": "Versione",
+  "aboutBuild": "Build",
+  "aboutServer": "Server",
+  "aboutE2ee": "Cifratura end-to-end",
+  "aboutE2eeOn": "attiva",
+  "aboutE2eeOff": "non attiva",
+  "helpDocIntroTitle": "Primi passi",
+  "helpDocIntroBody": "Pronto all'uso subito; per impostazione predefinita i dati restano solo su questo dispositivo. Schede in basso: Registri / Oggetti / Salute / Agenda / Gestisci; il «＋» in basso a destra registra una transazione; i suoi badge aggiungono oggetti, dati salute e impegni.",
+  "helpDocLedgerTitle": "Registri",
+  "helpDocLedgerBody": "Più libri, categorie a due livelli, entrate/uscite/trasferimenti/saldi iniziali/rettifiche; import CSV da Alipay/WeChat/Qianji/Suishouji/JD; scansiona ricevute con OCR. Importi esatti al centesimo e cronologia solo in aggiunta.",
+  "helpDocItemsTitle": "Oggetti",
+  "helpDocItemsBody": "Registra oggetti fisici e virtuali: albero categorie, dizionario luoghi, promemoria garanzia e polizza, riconoscimento abbonamenti; le foto si sincronizzano cifrate end-to-end.",
+  "helpDocHealthTitle": "Cartella clinica",
+  "helpDocHealthBody": "Visite, check-up, farmaci, parametri; foto documenti e collegamenti con le visite di controllo. Il consenso è richiesto al primo uso.",
+  "helpDocScheduleTitle": "Agenda e promemoria",
+  "helpDocScheduleBody": "Vista elenco (scaduti/oggi/in arrivo/completati), regole di ricorrenza, segna come fatto e notifiche push (audio facoltativo).",
+  "helpDocVaultTitle": "Cassaforte",
+  "helpDocVaultBody": "Conserva password, documenti, codici TOTP, carte bancarie, chiavi SSH; il TOTP è calcolato interamente sul dispositivo e i segreti non lo lasciano mai.",
+  "helpDocAccountsTitle": "Conti e valute",
+  "helpDocAccountsBody": "Gestisci più conti e valute: trasferimenti, snapshot dei saldi, conversione dei cambi; gli importi sono salvati nella più piccola unità di valuta.",
+  "helpDocSyncTitle": "Sincronizzazione e cifratura end-to-end",
+  "helpDocSyncBody": "Funziona offline per impostazione predefinita. Con E2EE attiva, tutto ciò che viene caricato resta cifrato (il server non vede il testo in chiaro). Custodisci la master passphrase e il codice di recupero di 12 parole; il codice può reimpostare una passphrase perduta.",
+  "helpDocFamilyTitle": "Condivisione familiare e sovranità dei dati",
+  "helpDocFamilyBody": "Crea un gruppo familiare e condividi libri, oggetti, agenda e foto per intero dominio/categoria/singola voce. Esporta, importa, cestino e audit sono in Gestisci → Dati.",
+  "helpPrivIntroTitle": "Principi",
+  "helpPrivIntroBody": "Abscondix segue la minimizzazione dei dati e la privacy al primo posto: non raccogliere il superfluo, elaborare sul dispositivo quando possibile.",
+  "helpPrivCollectTitle": "Cosa raccogliamo",
+  "helpPrivCollectBody": "Solo quando ti registri e attivi la sincronizzazione, il cifrato end-to-end viene caricato sul server ufficiale; il server non può decifrarlo. L'app non contiene SDK di analisi o pubblicità di terze parti.",
+  "helpPrivLocalTitle": "Dati locali",
+  "e2eePassLabel": "Master passphrase (min 8 caratteri)",
+  "e2eeNewPassLabel": "Nuova passphrase (min 8 caratteri)",
+  "e2eeOldPassLabel": "Passphrase attuale",
+  "e2eePassConfirmLabel": "Ripeti per confermare",
+  "e2eeEnableDesc": "Una volta attivata, il server conserva solo cifrato e metadati di sincronizzazione (orari/flag di eliminazione) — nessun contenuto. All'attivazione viene generato un codice di recupero di 12 parole: annotalo. Una passphrase persa si può reimpostare con il codice di recupero.",
+  "syncE2eeKeyMissing": "Chiave E2EE non disponibile — ripristinala prima",
+  "syncPlaintextDisabled": "Sincronizzazione in chiaro disattivata: attiva prima l'E2EE sotto, poi sincronizza (i dati saranno cifrati end-to-end)",
+  "bkNeedKeyTitle": "Ripristina cifratura",
+  "bkNeedKeyBody": "Decifrare il backup nel cloud richiede la master passphrase (usata solo su questo dispositivo, mai caricata).",
+  "manageGroupLedger": "Registri",
+  "dataImportTitle": "Importa",
+  "dataImportTile": "Importa dati",
+  "dataImportSub": "Database Abscondix (JSON/ZIP/XLSX) — ripristino backup e migrazione",
+  "dataExportTitle": "Esporta",
+  "accQuotaManage": "Piano e quota",
+  "accStatusServer": "Server",
+  "accStatusUser": "Utente",
+  "accStatusSync": "Sincronizzazione",
+  "accStatusE2ee": "Cifratura",
+  "accE2eeMismatch": "Alcuni dati cifrati non si decifrano",
+  "accE2eeMismatchHint": "{n} righe sul server non si decifrano con la chiave di questo dispositivo. Due possibilità: ① dispositivo nuovo, o passphrase cambiata su un altro dispositivo — tocca sotto «Sblocca con master passphrase»; ② righe legacy cifrate con una passphrase precedente — nessuna passphrase le apre (il resto dei dati non è toccato); tocca «Ignora righe legacy».",
+  "@accE2eeMismatchHint": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "accE2eeRecoverBtn": "Sblocca con master passphrase",
+  "accE2eeRecoverTitle": "Inserisci la master passphrase",
+  "accE2eeRecoverHint": "Inserisci la master passphrase dell'account (quella impostata alla prima attivazione della cifratura). Il dispositivo rigenererà la chiave di decifratura; se la chiave locale non funziona, verrà usata automaticamente la busta della chiave sul server.",
+  "accE2eeRecoverDone": "Sbloccato, sincronizzazione…",
+  "accStatusTier": "Piano",
+  "accStatusUsage": "Utilizzo totale",
+  "accStatusQuota": "Quota",
+  "entQuotaUnlimited": "Illimitata",
+  "entQuotaGb": "{gb} GB",
+  "@entQuotaGb": {
+    "placeholders": {
+      "gb": {}
+    }
+  },
+  "e2eeEnabledToast": "Cifratura end-to-end attivata",
+  "entSection": "Abbonamento e quota",
+  "entTierFree": "Free",
+  "entTierPro": "Pro",
+  "entTierFounder": "Founder",
+  "entQuotaLabel": "Capacità di archiviazione: {gb} GB",
+  "@entQuotaLabel": {
+    "placeholders": {
+      "gb": {}
+    }
+  },
+  "entRestore": "Ripristina acquisto",
+  "entReceiptLabel": "Ricevuta web (ticket base64)",
+  "entRestored": "Ripristinato",
+  "entEditQuota": "Regola quota",
+  "entEditQuotaHint": "Imposta il tuo limite di capacità (GB interi; vuoto per annullare). Registri cifrati, foto e backup contano insieme.",
+  "entQuotaGbLabel": "Quota (GB)",
+  "entQuotaReset": "Ripristina predefinito",
+  "entPrivacyPromise": "Esporta, cifra ed elimina per sempre gratis — l'essenza della privacy non sarà mai a pagamento.",
+  "bkSection": "Backup nel cloud (E2EE)",
+  "bkAuto": "Backup automatico (giornaliero, verificato all'avvio)",
+  "bkNever": "Mai eseguito",
+  "bkLast": "Ultimo backup: {time}",
+  "@bkLast": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "bkBackupNow": "Esegui backup ora",
+  "bkRestore": "Ripristina dal backup…",
+  "bkPrivacyNote": "I backup vengono caricati cifrati end-to-end; il server vede solo cifrato. Il ripristino non è mai limitato dalla quota.",
+  "bkDone": "Backup completato: {kb} KB ({pruned} vecchie versioni eliminate)",
+  "@bkDone": {
+    "placeholders": {
+      "kb": {},
+      "pruned": {}
+    }
+  },
+  "bkQuotaTitle": "Spazio di archiviazione esaurito",
+  "bkQuotaBody": "Quota {quota} GB, usati {used} GB (registri/foto/backup combinati). Passa a un piano superiore o regola il tuo limite nell'abbonamento.",
+  "@bkQuotaBody": {
+    "placeholders": {
+      "quota": {},
+      "used": {}
+    }
+  },
+  "bkQuotaGoEnt": "Vai all'abbonamento",
+  "bkNoVersions": "Nessuna versione di backup sul server",
+  "bkPickVersion": "Scegli la versione da ripristinare",
+  "bkRestoreConfirmTitle": "Ripristinare il backup?",
+  "bkRestoreConfirmBody": "Il contenuto del backup verrà unito al database locale (nulla viene eliminato; le righe omonime prevalgono per updated_at più recente).",
+  "bkRestored": "Ripristino completato: {n} righe inserite/aggiornate",
+  "@bkRestored": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "pvSection": "Difesa privacy",
+  "pvBreachTitle": "Verifica fughe email (HIBP)",
+  "pvBreachDesc": "I controlli vanno diretti a haveibeenpwned.com (BYOK: la tua API key) — il server Abscondix non li vede. Solo attivazione manuale, nessun polling in background.",
+  "pvKeyOn": "API key configurata (le richieste vanno dirette a HIBP)",
+  "pvKeyOff": "Nessuna API key HIBP — verifica fughe non disponibile",
+  "pvKeyLabel": "API key HIBP",
+  "pvKeySave": "Salva",
+  "pvKeyClear": "Cancella",
+  "pvKeyHint": "Ottieni una key su haveibeenpwned.com/API/Key (abbonamento da $3,95/mese); conservata solo nell'archivio sicuro del dispositivo, le richieste partono dirette verso HIBP.",
+  "pvNoKey": "Nessuna API key HIBP configurata — inserisci prima la tua key sopra (vedi la guida)",
+  "pvBreachMissingNoKey": "Il punteggio esclude la dimensione fughe (nessuna key HIBP) — configurala e verifica per includerla.",
+  "pvNotChecked": "Non verificato — tocca la riga",
+  "pvBreachCount": "Trovato in {n} fughe di dati",
+  "@pvBreachCount": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "pvAddEmailLabel": "Aggiungi email",
+  "pvAdd": "Aggiungi",
+  "pvCheckAll": "Verifica tutte le email",
+  "pvCheckFailed": "Verifica non riuscita: {msg}",
+  "@pvCheckFailed": {
+    "placeholders": {
+      "msg": {}
+    }
+  },
+  "pvQuizTitle": "Autovalutazione",
+  "pvQAuthCount": "Numero di autorizzazioni di terze parti attive (app/siti/dispositivi)",
+  "pvQDeviceLevel": "Abitudine a controllare i permessi del dispositivo",
+  "pvDevLevel0": "Mai",
+  "pvDevLevel1": "Occasionalmente",
+  "pvDevLevel2": "Solo quando ci sono problemi",
+  "exportXlsxRangeNote": "L'intervallo temporale vale solo per il foglio del registro; gli altri fogli sono sempre completi.",
+  "exportRangePrecisionNote": "Precisione al secondo, interpretata nel tuo fuso orario ({tz})",
+  "@exportRangePrecisionNote": {
+    "placeholders": {
+      "tz": {}
+    }
+  },
+  "exportDeleteOne": "Elimina questo record",
+  "backupFileLabel": "File di backup Abscondix (json/xlsx)",
+  "importBackupTab": "Importa backup Abscondix",
+  "importExternalTab": "Importa fatture esterne",
+  "importZipTitle": "Pacchetto dati Abscondix (zip)",
+  "importZipModeFull": "Pacchetto completo",
+  "importZipModeDataOnly": "Solo dati",
+  "importZipDomainsN": "{n} domini",
+  "@importZipDomainsN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "importZipFilesN": "{n} allegati",
+  "@importZipFilesN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "importZipAllNote": "Ripristina tutti i domini del pacchetto (semantica di unione: solo inserimenti o aggiornamenti, mai cancellazioni dei dati locali).",
+  "pickBackupFile": "Scegli il file di backup (.zip / .json / .xlsx)",
+  "pickBackupHint": "Pacchetto (zip) / JSON / Excel da Gestisci → Esporta dati. Scegli prima il file, poi cosa ripristinare.",
+  "importPickDomains": "Scegli cosa importare",
+  "domainLedgerSubJ": "Libri, categorie, tutte le transazioni (incl. trasferimenti/rettifiche)",
+  "domainLedgerSubX": "Libri, categorie + foglio registro (le transazioni passano dall'anteprima)",
+  "importApply": "Avvia ripristino",
+  "importBackupNote": "Semantica di unione: le righe omonime prevalgono per la più recente; nulla di esistente viene eliminato.",
+  "helpPrivLocalBody": "I dati vivono in un database locale e vengono salvati cifrati quando la cifratura completa del database è attiva. Puoi esportarli o cancellarli quando vuoi in Dati.",
+  "helpPrivCloudTitle": "Cloud e account",
+  "helpPrivCloudBody": "Token dell'account e master passphrase identificano l'account e decifrano i dati; la passphrase non lascia mai il dispositivo (le chiavi sono derivate localmente). Il feedback in-app (testo + screenshot) va all'amministratore del tuo server solo quando lo invii tu — senza e-mail di terze parti. Le e-mail di feedback arrivano alla casella di supporto solo quando le invii tu — non passano dal server di sincronizzazione.",
+  "helpPrivThirdTitle": "Terze parti e condivisione",
+  "helpPrivThirdBody": "Non vendiamo né condividiamo mai i tuoi dati con terze parti; la condivisione familiare è visibile solo ai membri dei gruppi che hai scelto tu.",
+  "helpPrivOcrTitle": "Feedback sul riconoscimento",
+  "helpPrivOcrBody": "Il riconoscimento foto avviene sul tuo dispositivo; il contenuto riconosciuto non viene mai caricato automaticamente. Se invii attivamente un’e-mail di feedback tramite «Impreciso? Aiutaci a migliorare», il suo contenuto (foto di documenti allegate comprese) viene letto solo per migliorare l’algoritmo di riconoscimento. Puoi controllare o rimuovere gli allegati prima dell’invio.",
+  "helpPrivRightsTitle": "I tuoi diritti",
+  "helpPrivRightsBody": "Puoi in ogni momento esportare, modificare o eliminare i dati, oppure eliminare l'account (anche i dati sul server vengono cancellati).",
+  "helpPrivContactTitle": "Contattaci",
+  "helpPrivContactBody": "Per questioni sulla privacy, raggiungici dalla voce Feedback.",
+  "exportRun": "Esporta",
+  "exportReadyHint": "Tocca Esporta per generare un file locale",
+  "exportDone": "Esportazione completata",
+  "exportFileName": "Nome file",
+  "exportFileSize": "Dimensione",
+  "exportRowCount": "Righe",
+  "exportSavedTo": "Salvato in",
+  "exportJsonNote": "Il pacchetto dati è un backup completo: tutti i campi e i record eliminati soft; consultabile dopo l'estrazione e ripristinabile sempre dalla pagina Importa.",
+  "exportCsvNote": "CSV è portabile: solo le righe entrate/uscite sono reimportabili; trasferimenti e rettifiche sono solo di consultazione. Per il backup completo usa JSON.",
+  "exportAuditNote": "Questa esportazione è stata registrata nel registro di audit locale (Gestisci → Audit export).",
+  "exportAuditTitle": "Audit export",
+  "exportAuditEmpty": "Nessun record di uscita dati",
+  "exportClearAudit": "Cancella tutti i record",
+  "exportClearConfirm": "Cancellare tutti i record di audit export?",
+  "e2eeOn": "attiva",
+  "e2eeEnableBtn": "Imposta passphrase e attiva",
+  "e2eeChangePassBtn": "Cambia passphrase",
+  "accRecoveryEntry": "Codice di recupero",
+  "accNewDeviceLogin": "Accesso da nuovo dispositivo",
+  "accRecoveryStatus": "Codice di recupero",
+  "accRecoveryOn": "generato",
+  "accRecoveryOnHint": "Generato, non visualizzabile; tocca per rigenerarlo",
+  "accRecoveryCannotView": "Il codice di recupero viene mostrato una sola volta, alla generazione. Il server conserva solo la busta cifrata, quindi nessun dispositivo — incluso quello che l'ha creato — può rimostrarlo.",
+  "accRecoveryOff": "non generato",
+  "accRecoveryOffHint": "Nessun codice di recupero ancora. Una passphrase persa non è recuperabile — generane uno ora.",
+  "accRecoveryGenerate": "Genera codice di recupero",
+  "accRecoveryRegenerate": "Rigenera codice di recupero",
+  "accRecoveryRegenConfirm": "La rigenerazione invalida subito il vecchio codice. Continuare?",
+  "accRecoveryTitle": "Codice di recupero (annotalo)",
+  "accRecoveryHint": "Il codice è mostrato una sola volta: annotalo e conservalo bene; recupera i dati se perdi la passphrase.",
+  "accRecoveryCopy": "Copia",
+  "accRecoveryCopied": "Copiato",
+  "accRecoveryDone": "L'ho annotato",
+  "accRecoveryVerify": "Verifica la trascrizione",
+  "accRecoveryVerifyTitle": "Verifica del codice di recupero",
+  "accRecoveryVerifyHint": "Reinserisci le 12 parole in ordine; facoltativo, solo per confermare la trascrizione.",
+  "accRecoveryVerifyOk": "Codice di recupero verificato",
+  "accRecoveryVerifyFail": "Il codice non corrisponde — controlla e riprova",
+  "accRecoveryUse": "Recupera con il codice",
+  "accRecoveryUseHint": "Inserisci le 12 parole, poi imposta una nuova passphrase.",
+  "accRecoveryCodeLabel": "Codice di recupero (12 parole)",
+  "accRecoveryNewPass": "Nuova master passphrase (min 8 caratteri)",
+  "accRecoveryNewPassConfirm": "Conferma la nuova passphrase",
+  "accRecoveryPassMismatch": "Le due passphrase non coincidono",
+  "accRecoveryRestored": "Recupero riuscito — nuova passphrase impostata",
+  "accRecoveryNeedPass": "Inserisci la master passphrase attuale per generare il codice di recupero",
+  "accRecoveryUploadWarn": "Il codice non è stato caricato sul server; riprova da Account.",
+  "pvDevLevel3": "Li controllo regolarmente",
+  "pvQEmail2fa": "L'email principale ha il 2FA",
+  "pvQPasswordManager": "Uso un gestore di password",
+  "pvRDevice": "Abitudine di controllo permessi insufficiente",
+  "pvShareHint": "Fai uno screenshot e condividi il tuo punteggio privacy",
+  "importBill": "Importa fatture (CSV Alipay/WeChat)",
+  "language": "Lingua",
+  "layoutLockedItem": "Obbligatorio",
+  "bellPreview": "Anteprima",
+  "signOutTitle": "Esci",
+  "signOutConfirm": "Uscendo si verifica prima la sincronizzazione con il server: se sincronizzati, tutti i dati locali vengono eliminati (la copia sul server resta); altrimenti puoi bloccare oppure uscire perdendo i dati non sincronizzati.",
+  "signOutSyncChecking": "Verifica della sincronizzazione con il server…",
+  "signOutWipeConfirm": "I dati sono sincronizzati col server. Uscendo eliminerai TUTTI i dati locali di questo dispositivo (la copia sul server resta). Per riutilizzarlo, accedi e sincronizza. Uscire?",
+  "signOutUnsyncedBody": "Alcuni dati non sono sincronizzati (sync fallita o foto non finite di caricare). Uscendo ora li perderai per sempre. Puoi invece bloccare e uscire dopo la sincronizzazione.",
+  "signOutNoServerBody": "Nessun server di sincronizzazione configurato; i dati locali non hanno copia nel cloud. Uscendo ora perderai TUTTO per sempre. Puoi invece bloccare, configurare la sincronizzazione e uscire più tardi.",
+  "signOutLockBtn": "Blocca invece (conserva i dati)",
+  "signOutLockedToast": "Bloccato; dati conservati. Esci di nuovo dopo il prossimo sync riuscito",
+  "signOutExitAnywayBtn": "Esci comunque (perdi i non sincronizzati)",
+  "signOutLoseConfirm": "I dati non sincronizzati andranno persi per sempre. Uscire comunque?",
+  "gateRecoverWithCode": "Recupera con il codice (passphrase dimenticata)",
+  "accRecoveryVerifyFailRetryTitle": "Verifica non riuscita",
+  "accRecoveryVerifyFailRetry": "Il codice non corrisponde — forse un errore di trascrizione. Mostrarlo di nuovo per controllare?",
+  "accRecoveryVerifyReshow": "Mostra di nuovo",
+  "screenshotAllowTitle": "Consenti screenshot",
+  "screenshotAllowSub": "Disattivato per impostazione predefinita: Android blocca screenshot/registrazioni; iOS mostra una maschera durante la registrazione. Attivandolo, il contenuto può essere catturato (la cassaforte mantiene comunque la protezione quando il testo in chiaro è visibile).",
+  "accSwitchUseRecovery": "Password dimenticata? Recupera col codice",
+  "accSwitchNeedUrlToken": "Il percorso di recupero richiede prima l'indirizzo del server e il token dell'account",
+  "accSwitchRecovered": "Recuperato col codice; impostata una nuova passphrase",
+  "screenCaptureMask": "Registrazione schermo rilevata — contenuto nascosto finché non termina",
+  "wipeLocalTitle": "Ripristino di fabbrica",
+  "wipeLocalDone": "Riportato allo stato di nuova installazione",
+  "wipeInProgress": "Cancellazione dei dati locali in corso, attendi…",
+  "wipeFailed": "Cancellazione non riuscita: {e}\nRiprova (nessuno stato parziale)",
+  "@wipeFailed": {
+    "placeholders": {
+      "e": {}
+    }
+  },
+  "wipeLocalFailed": "Ripristino non riuscito: {err}",
+  "@wipeLocalFailed": {
+    "placeholders": {
+      "err": {}
+    }
+  },
+  "regPartialTitle": "Account creato, cifratura non attivata",
+  "regPartialBody": "Registrazione incompleta: {err}\n\nL'account è stato creato (token salvato), ma la chiave di cifratura non è attiva. Tocca «Imposta passphrase e attiva» nella gestione account; il QR di migrazione resta indisponibile finché non completi.",
+  "@regPartialBody": {
+    "placeholders": {
+      "err": {}
+    }
+  },
+  "cfgQrNeedE2ee": "QR di migrazione indisponibile finché la cifratura non è attiva — usa prima «Imposta passphrase e attiva»",
+  "layoutUseDefault": "Layout predefinito",
+  "catTabExamKinds": "Tipi di esame",
+  "catTabMetricKinds": "Tipi di indicatore",
+  "kindListAdd": "Aggiungi tipo",
+  "kindRemoveTitle": "Rimuovi tipo",
+  "kindDeleteAction": "Elimina",
+  "kindRemoveConfirm": "I tipi rimossi spariscono dai menu a tendina; lo storico continua a mostrarli. Rimuovere?",
+  "kindListHint": "Dizionario dei tipi (sincronizzato): i tipi aggiunti compaiono nei menu dei moduli.",
+  "kindIdSubtitle": "id {id} (le rinomine non toccano i record salvati)",
+  "kindNewNameLabel": "Nuovo nome",
+  "catTabLocations": "Luoghi",
+  "locAddRoom": "Nuova stanza",
+  "locAddSpot": "Aggiungi suggerimento posto",
+  "locAddSpotOf": "Aggiungi posto sotto «{room}»",
+  "locRemoveRoom": "Rimuovi stanza",
+  "locRemoveRoomConfirm": "Rimuovere la stanza «{room}» rimuove anche i suoi posti (i valori degli oggetti salvati restano invariati). Rimuovere?",
+  "locRemoveSpot": "Rimuovi suggerimento posto",
+  "locRemoveSpotConfirm": "Rimuovere il posto «{spot}»? (i valori degli oggetti salvati restano invariati)",
+  "locDictHint": "Dizionario luoghi (suggerimenti a due livelli): solo per i moduli; la rimozione non tocca gli oggetti salvati.",
+  "appLockedHint": "Bloccato — inserisci la master passphrase per sbloccare i dati",
+  "appUnlock": "Sblocca",
+  "newCategoryInline": "Nuova categoria",
+  "themeTitle": "Tema",
+  "themeAuto": "Segui sistema",
+  "themeClassic": "Scuro classico",
+  "themeLight": "Chiaro",
+  "themeInk": "Inchiostro",
+  "themeCeladon": "Celadon",
+  "bellSwitchTitle": "Suoneria promemoria",
+  "bellSwitchSubtitle": "Suona all'orario del promemoria; tocca la notifica o apri l'app per fermarlo (flusso audio sveglia di sistema)",
+  "followSystem": "Segui il sistema",
+  "notTranslated": "Non ancora tradotto",
+  "sectionAccounts": "Conti",
+  "accountNew": "Nuovo conto",
+  "accountEdit": "Modifica conto",
+  "accountName": "Nome conto",
+  "kindSavings": "Risparmio",
+  "kindCredit": "Carta di credito",
+  "kindVirtualWallet": "Portafoglio virtuale",
+  "accountCurrency": "Valuta",
+  "accountInstitution": "Istituto (facoltativo)",
+  "initialBalance": "Saldo iniziale (CNY, anche negativo)",
+  "targetBalance": "Saldo obiettivo (la differenza è registrata come rettifica)",
+  "accBalanceInvalid": "Saldo non valido (negativo ammesso, fino a 2 decimali)",
+  "accountDeleteTitle": "Elimina conto",
+  "accountDeleteConfirm": "Eliminare «{name}»?\nLe transazioni restano (campo conto svuotato); anche la riga del saldo iniziale viene rimossa.",
+  "exportDomainAccounts": "Conti",
+  "exportDomainSchedule": "Agende",
+  "exportDomainHealth": "Salute",
+  "exportDomainVault": "Cassaforte",
+  "exportDomainVaultSub": "Le credenziali sono sensibili: esportate in chiaro, custodisci il file",
+  "exportDomainChecklists": "Liste",
+  "exportDomainPlaceFavs": "Luoghi preferiti",
+  "exportDomainNotes": "Note rapide",
+  "exportDomainAlbum": "Album",
+  "exportPackModeTitle": "Contenuto pacchetto",
+  "exportPackModeFull": "Pacchetto completo (consigliato)",
+  "exportPackModeFullSub": "Dati + file foto/allegati, con report leggibile offline dentro lo zip",
+  "exportPackModeDataOnly": "Solo dati",
+  "exportPackModeDataOnlySub": "Solo righe di dati, senza file foto/allegati (più piccolo)",
+  "exportVaultConfirmTitle": "Esportare la cassaforte?",
+  "exportVaultConfirmBody": "Le credenziali della cassaforte nell'export sono in chiaro — chiunque col file può leggerle. Includerle?",
+  "exportXlsxDomainNote": "Excel supporta solo registri e oggetti; gli altri domini verranno ignorati",
+  "exportXlsxNoDomain": "Excel solo registri e oggetti — seleziona almeno uno",
+  "exportTimeRange": "Intervallo di tempo",
+  "exportAllTime": "Sempre",
+  "exportCustomRange": "Intervallo personalizzato",
+  "exportRangeLedgerOnly": "Il filtro temporale vale solo sulle transazioni",
+  "exportRangeRequired": "Scegli prima le date di inizio e fine",
+  "exportFrom": "Da",
+  "exportTo": "A",
+  "exportStepFormat": "2. Formato",
+  "exportFormatJson": "Pacchetto dati (backup completo zip)",
+  "exportFormatJsonSub": "Dati + foto/allegati e report leggibile; ripristinabile al 100% dalla pagina Importa",
+  "exportFormatCsv": "CSV (portabile)",
+  "exportFormatCsvSub": "Righe entrate/uscite; rileggibili dall'importatore di fatture",
+  "exportCsvLedgerOnly": "Il CSV esporta solo il registro (trasferimenti/rettifiche come righe non contabili)",
+  "exportFormatXlsx": "Excel completo (.xlsx)",
+  "exportFormatXlsxSub": "Un file, più fogli: registri/libri/categorie/conti/oggetti — leggibili e reimportabili",
+  "pvQAutolock": "Auto-blocco attivo sul dispositivo",
+  "pvQBackupHabit": "Abitudine di backup regolare",
+  "pvQPublicWifi": "Prudenza con operazioni sensibili sul Wi-Fi pubblico",
+  "pvQBonus": "Copia dei dati fuori dall'app (+5)",
+  "pvCompute": "Calcola punteggio privacy",
+  "pvGradeExcellent": "Eccellente",
+  "pvGradeGood": "Buono",
+  "pvGradePass": "Sufficiente",
+  "pvGradeRisk": "A rischio",
+  "pvCompare": "Prima {last} → ora {now}",
+  "@pvCompare": {
+    "placeholders": {
+      "last": {},
+      "now": {}
+    }
+  },
+  "pvMissing": "Non misurato: {dims} (le altre dimensioni normalizzate)",
+  "@pvMissing": {
+    "placeholders": {
+      "dims": {}
+    }
+  },
+  "pvDimBreach": "Fughe",
+  "pvDimAuth": "Autorizzazioni",
+  "pvDimDevice": "Dispositivo",
+  "pvDimBehavior": "Comportamento",
+  "pvRBreaches": "Email presente nei corpora di fughe",
+  "pvRHighRisk": "Fughe da piattaforme ad alto rischio",
+  "pvRAuth": "Troppe autorizzazioni attive",
+  "toastAccountNameRequired": "Il nome del conto è obbligatorio",
+  "setInitialBalance": "Saldo iniziale",
+  "accountPicker": "Conto",
+  "uncategorizedFunds": "Non categorizzato",
+  "transferTab": "Trasferimento",
+  "transferFromAmount": "Importo ({symbol}) *",
+  "@transferFromAmount": {
+    "placeholders": {
+      "symbol": {}
+    }
+  },
+  "initialBalanceRow": "Saldo iniziale",
+  "balanceAdjustRow": "Rettifica del saldo",
+  "balanceInline": "Saldo {amount}",
+  "@balanceInline": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "transferToLine": "Trasferimento a {name}",
+  "rateInvalid": "Tasso non valido (positivo)",
+  "transferRateLabel": "Tasso (1 {from} = {to})",
+  "transferRateHint": "Compilato automaticamente col tasso del giorno se disponibile; modificabile",
+  "transferReceiveEstimate": "Ricevi ≈ {symbol}{amount}",
+  "transferFrom": "Dal conto",
+  "transferTo": "Al conto",
+  "transferSameAccount": "Conto di origine e destinazione non possono coincidere",
+  "transferDone": "Pacchetto cifrato creato: {filename}",
+  "emptyMonth": "Nessun record questo mese. Tocca + per aggiungerne",
+  "amountInvalid": "Importo non valido (max 2 decimali)",
+  "pickCategoryFirst": "Scegli una categoria",
+  "amountLabel": "Importo (CNY)",
+  "noteOptional": "Nota (facoltativa)",
+  "today": "Oggi",
+  "save": "Salva",
+  "yearLabel": "{year}",
+  "balance": "Saldo",
+  "ledgerSummaryIncome": "Entrate",
+  "ledgerSummaryExpense": "Uscite",
+  "ledgerHeroSub": "{month} · {book} · {count} libri",
+  "ledgerDomainSettings": "Impostazioni registro",
+  "ledgerBookAll": "Tutti",
+  "ledgerDomainBooks": "Libri · conti · categorie",
+  "ledgerDomainBooksSub": "Gestisci libri, conti e categorie",
+  "itemsSegVault": "Cassaforte {n}",
+  "@itemsSegVault": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "itemsDomainSettings": "Impostazioni oggetti",
+  "itemsDomainCats": "Categorie e luoghi",
+  "itemsDomainCatsSub": "Gestisci categorie oggetti e dizionario luoghi",
+  "todayHeroTitle": "Oggi",
+  "todayHeroSub": "{date} · {n} impegni · {m} da seguire",
+  "@todayHeroSub": {
+    "placeholders": {
+      "date": {},
+      "n": {},
+      "m": {}
+    }
+  },
+  "todayDigestExpense": "Speso questo mese: {amount}",
+  "@todayDigestExpense": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "todayTodoSummary": "{n} da fare oggi ({m} scaduti)",
+  "@todayTodoSummary": {
+    "placeholders": {
+      "n": {
+        "type": "num"
+      },
+      "m": {
+        "type": "num"
+      }
+    }
+  },
+  "todayViewAll": "Vedi tutto (Agenda)",
+  "todayDigestRemind": "{n} promemoria oggetti",
+  "@todayDigestRemind": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "segChecklist": "Liste",
+  "segForget": "Note",
+  "paletteSearchBtn": "Cerca",
+  "paletteRecordGroup": "Dati",
+  "paletteRecordSub": "record",
+  "setGroupAccountData": "Account e dati",
+  "setGroupMe": "Account",
+  "setGroupMyData": "Dati",
+  "accDangerZone": "Zona pericolosa",
+  "autoLockTitle": "Auto-blocco",
+  "autoLockEnable": "Auto-blocco",
+  "autoLockOnPause": "Blocca quando lasci l'app",
+  "autoLockOnSystemLock": "Blocca quando lo schermo si blocca",
+  "autoLockIdleLabel": "Blocca quando inattivo (app aperta ma inutilizzata)",
+  "autoLockIdleNever": "Mai",
+  "autoLockIdleMinutes": "{n} min",
+  "@autoLockIdleMinutes": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "autoLockIdleCustom": "Personalizzato",
+  "autoLockIdleMinUnit": "min",
+  "bioUnlockTitle": "Sblocco rapido biometrico",
+  "bioUnlockSub": "Impronta/volto al posto della passphrase (si conserva solo una chiave di sblocco, non la passphrase)",
+  "bioUnlockNoLockHint": "Nessun blocco automatico attivo (mai bloccato), lo sblocco rapido non è necessario",  "bioUnlockEnableTitle": "Attiva sblocco biometrico",
+  "categoryPickerTitle": "Scegli una categoria",
+  "memberPicker": "Membro",
+  "memberPickerNone": "Non specificato",
+  "memberNameLabel": "Nome del membro",  "bioUnlockEnableBody": "Per attivarla inserisci la passphrase per la verifica — nell'archivio sicuro verrà salvata solo la chiave di sblocco (non la passphrase), usata dopo il controllo biometrico.",
+  "seedResetTitle": "Ricostruisci dati preimpostati",
+  "seedResetSub": "Ricostruisci libri/categorie/membri preimpostati nella lingua corrente (i tuoi dati non vengono toccati)",
+  "seedResetConfirm": "Le preimpostazioni verranno ripristinate ai nomi nella lingua corrente (preset rinominati e dati tuoi restano). Continuare?",
+  "seedResetDone": "Ricostruite {n} righe preimpostate",
+  "@seedResetDone": {
+    "placeholders": {
+      "n": {}
+    }
+  },  "bioUnlockAuthReason": "Verifica la biometria per attivare lo sblocco rapido",
+  "bioUnlockOn": "Sblocco biometrico attivo",
+  "bioUnlockBtn": "Sblocca con biometria",
+  "bioUnlockNotAvail": "Biometria non disponibile su questo dispositivo",
+  "cancel": "Annulla",
+  "confirm": "OK",
+  "done": "Fatto",
+  "next": "Avanti",
+  "retry": "Riprova",
+  "exportTitle": "Esporta dati",
+  "exportEntry": "Esporta dati",
+  "exportEntrySub": "Backup completo JSON / CSV del registro, interamente offline",
+  "exportAuditEntry": "Audit export",
+  "exportAuditEntrySub": "Traccia locale delle uscite dei dati da questo dispositivo",
+  "exportStepRange": "1. Ambito",
+  "exportDomainLedger": "Registri",
+  "exportDomainLedgerSub": "Libri, categorie, conti, tutte le transazioni (incl. trasferimenti/rettifiche)",
+  "exportDomainItems": "Oggetti",
+  "exportDomainItemsSub": "Oggetti, eventi, categorie oggetti",
+  "itemsSegVaultPlain": "Cassaforte",
+  "setGroupSafety": "Sicurezza",
+  "setGroupLook": "Personalizzazione",
+  "setGroupAbout": "Centro assistenza",
+  "setGroupSecurity": "Sicurezza e comportamento",
+  "setGroupSmart": "Intelligenza",
+  "setGroupSub": "Abbonamenti",
+  "setFabPos": "Posizione pulsante Aggiungi",
+  "setFabLeft": "In basso a sinistra",
+  "setFabLeftHint": "Sposta il pulsante «Aggiungi» in basso a sinistra (per mancini)",
+  "privacySectionName": "Privacy",
+  "healthDomainCats": "Tipi salute",
+  "itemStatusInPlace": "In posto",
+  "itemStatusField": "Stato",
+  "itemStatusLentOut": "Prestato",
+  "itemStatusTransferred": "Trasferito",
+  "itemStatusConfiscated": "Confiscato",
+  "itemStatusLost": "Perso",
+  "itemStatusDiscarded": "Scartato",
+  "itemStatusConsumed": "Consumato",
+  "itemStatusSold": "Venduto",
+  "itemEventLend": "Presta",
+  "itemEventReturn": "Restituisci",
+  "itemEventTransfer": "Trasferisci",
+  "itemEventConfiscate": "Confisca",
+  "itemEventLose": "Smarrimento",
+  "itemEventDiscard": "Scarto",
+  "itemEventConsume": "Consumo",
+  "itemEventSell": "Vendita",
+  "itemEventNote": "Nota",
+  "reminderWarranty": "Garanzia",
+  "reminderValid": "Validità",
+  "reminderReturnDue": "Restituzione",
+  "reminderTrial": "Fine prova",
+  "reminderPremium": "Rinnovo automatico",
+  "reminderGrace": "Scaduto — conferma il pagamento",
+  "reminderClaim": "Termine denuncia sinistro",
+  "warrantyFilterLabel": "Garanzia",
+  "warrantyAll": "Tutti gli oggetti",
+  "warrantyIn": "In garanzia",
+  "warrantyExpiring": "In scadenza",
+  "warrantyExpired": "Scaduta",
+  "warrantyLeft": "Restano {n} giorni",
+  "warrantyExpiredAgo": "Scaduta da {n} giorni",
+  "subTitle": "Abbonamenti",
+  "subMonthlyTotal": "Totale mensile",
+  "subYearlyTotal": "Totale annuale",
+  "subCycleMonthly": "Mensile",
+  "subCycleQuarterly": "Trimestrale",
+  "subCycleYearly": "Annuale",
+  "subLastCharge": "Ultimo {date}",
+  "subNextExpected": "Prossimo ~{date}",
+  "subChargeCount": "{n} addebiti",
+  "subEmpty": "Nessun addebito ricorrente rilevato",
+  "subEmptyHint": "Rilevati quando stessa nota + importo compaiono almeno due volte a intervalli stabili. Indica l'esercente nella nota (es. 'abbonamento video') per migliori risultati.",
+  "subToItem": "Crea come oggetto",
+  "subIgnore": "Ignora",
+  "subCreated": "Oggetto abbonamento creato (promemoria rinnovo attivi)",
+  "subEntryTooltip": "Abbonamenti",
+  "kindPhysical": "Fisico",
+  "kindVirtual": "Virtuale",
+  "itemsTitle": "Oggetti",
+  "filterAll": "Tutti",
+  "showTerminal": "Mostra usciti (trasferiti/scartati ecc.)",
+  "hideTerminal": "Nascondi usciti",
+  "itemsEmpty": "Nessun oggetto. Tocca + per aggiungere",
+  "filterCategory": "Categoria",
+  "filterAllCategories": "Tutte le categorie",
+  "filterStatus": "Stato",
+  "filterAllStatuses": "Tutti gli stati",
+  "menuReturn": "Restituzione",
+  "menuGiveAway": "Regala",
+  "menuReportLost": "Segnala smarrimento",
+  "menuDiscard": "Scarta",
+  "menuRestore": "Ripristina in elenco",
+  "menuAddNote": "Aggiungi nota",
+  "menuHistory": "Cronologia eventi",
+  "restoreConfirm": "«{name}» è attualmente {status}. Ripristinarlo nell'elenco principale? La cronologia originale resta e viene aggiunta una nota di ripristino.",
+  "restoreDone": "Ripristinato",
+  "daysOverdue": "In ritardo di {n} giorni",
+  "dueToday": "Scade oggi",
+  "daysLeft": "Mancano {n} giorni",
+  "itemNew": "Nuovo oggetto",
+  "itemEdit": "Modifica oggetto",
+  "kindHint": "Crea prima i nuovi tipi in Gestisci → Categorie oggetti",
+  "fieldName": "Nome",
+  "fieldCategory": "Categoria",
+  "fieldQuantity": "Quantità",
+  "fieldPrice": "Prezzo (CNY)",
+  "fieldReturnDays": "Prova (giorni)",
+  "fieldAcquiredDate": "Data acquisto",
+  "fieldLocationRoom": "Luogo · Dove",
+  "fieldLocationSpot": "Luogo · Precisamente",
+  "suggestionsHint": "Tocca per compilare · tieni premuto per rimuovere",
+  "noMatchHint": "Nessun preset corrisponde. Scrivi liberamente (ricordato al salvataggio)",
+  "removeRoomConfirm": "Rimuovere il suggerimento «{name}»?",
+  "removeRoomImpact": "Anche i suggerimenti correlati vengono rimossi. Incide solo sui suggerimenti, non sugli oggetti salvati.",
+  "removeSpotConfirm": "Rimuovere il suggerimento «{name}»?",
+  "removeSpotImpact": "Incide solo sui suggerimenti sotto «{room}», non sugli oggetti salvati.",
+  "pickRoomFirst": "Scegli prima «Dove» a sinistra; «Precisamente» segue",
+  "fieldWarranty": "Garanzia fino al",
+  "photoSectionTitle": "Foto",
+  "photoAdd": "Aggiungi",
+  "photoMissing": "Foto non sul dispositivo",
+  "photoMissingHint": "Le foto si sincronizzano cifrate end-to-end; questa non è ancora arrivata — sincronizza sul dispositivo che l'ha aggiunta e riprova",
+  "photoPreviewTitle": "Foto",
+  "photoDelete": "Elimina foto",
+  "photoDeleteTitle": "Elimina foto",
+  "photoDeleteConfirm": "Eliminare questa foto? Anche la miniatura della voce sparirà.",
+  "photoFileMissing": "Foto non sul dispositivo né nel canale cloud cifrato (recupero tentato; sincronizza il dispositivo sorgente e riprova)",
+  "fieldIssuer": "Emittente",
+  "fieldValidUntil": "Valido fino al",
+  "unlimited": "Senza scadenza",
+  "unlimitedLabel": "Senza scadenza (a lungo termine)",
+  "unset": "Non impostato",
+  "fieldWebsite": "Sito",
+  "websiteHint": "es. www.iqiyi.com",
+  "fieldAccountRef": "Account collegato",
+  "accountRefHint": "Username/telefono/email (mai salvare password; usa un gestore)",
+  "fieldBalance": "Valore/saldo (CNY)",
+  "autoRenew": "Rinnovo automatico",
+  "toastNameRequired": "Il nome è obbligatorio",
+  "toastCategoryRequired": "Scegli una categoria",
+  "toastPriceInvalid": "Prezzo non valido (max 2 decimali)",
+  "toastBalanceInvalid": "Saldo non valido",
+  "btnUpdate": "Aggiorna",
+  "deleteItem": "Elimina",
+  "deleteItemTitle": "Elimina oggetto",
+  "deleteItemConfirm": "Eliminare «{name}»?\nSparisce dall'elenco (la cronologia resta nel database).",
+  "recordEventTitle": "{name} · Registra evento",
+  "eventTypeLabel": "Tipo di evento",
+  "eventOther": "Altro (personalizzato)",
+  "cfgQrHint": "Scansiona il codice (o digita il codice di abbinamento a 8 cifre sotto), poi inserisci la master passphrase sul nuovo dispositivo. Codice monouso, valido 10 minuti.",
+  "cfgQrInvalid": "Codice di configurazione non valido",
+  "cfgQrExpiry": "Valido fino a {t} (monouso; rigenera dopo la scadenza)",
+  "@cfgQrExpiry": {
+    "placeholders": {
+      "t": {}
+    }
+  },
+  "cfgQrLegacyHint": "Importato un codice legacy (conteneva credenziali). Preferisci il nuovo codice di abbinamento per la migrazione, così i restano identificabili singolarmente.",
+  "cfgQrImported": "Compilato — verifica e tocca Salva",
+  "cfgQrScanHint": "Inquadra il QR di configurazione mostrato sull'altro dispositivo",
+  "scanCameraFailed": "Inizializzazione fotocamera non riuscita: {detail}",
+  "@scanCameraFailed": {
+    "placeholders": {
+      "detail": {}
+    }
+  },
+  "syncSaved": "Salvato",
+  "syncUnsaved": "Non salvato",
+  "syncNow": "Sincronizza ora",
+  "syncNever": "Mai sincronizzato",
+  "syncSyncing": "Sincronizzazione…",
+  "syncNotConfigured": "Server non configurato",
+  "syncOk": "OK: inviati {pushed} / ricevuti {pulled}",
+  "syncFailed": "Non riuscito: {error}",
+  "importTitle": "Importa fatture",
+  "csvFileLabel": "Fatture CSV",
+  "pickCsv": "Scegli il file CSV delle fatture",
+  "repick": "Riseleziona il file",
+  "importHint": "Supporta CSV di Alipay / WeChat / Qianji / SuiShouJi / JD Finance (GBK e UTF-8).\nRimborsi, in sospeso, trasferimenti e righe escluse vengono saltati; reimportare lo stesso file dà 0 nuove.",
+  "importUnrecognized": "Formato non riconosciuto: nessuna intestazione di origine supportata trovata.\nSupportati: Alipay / WeChat / Qianji / SuiShouJi / JD Finance.\nAssicurati di aver esportato il CSV originale (non risalvato con Excel).",
+  "readFileFailed": "Lettura file non riuscita: {e}",
+  "noBook": "Nessun libro disponibile. Creane uno in Gestisci",
+  "missingCategory": "{n} righe senza categoria (mappatura automatica mancata). Sceglierle una a una o usa un'altra categoria.",
+  "confirmImport": "Importa",
+  "importDone": "Fatto: aggiunte {added}, duplicati saltati {dup}, non validi saltati {invalid}",
+  "summarySource": "Origine: {src}",
+  "summaryImportable": "{n} importabili",
+  "summaryDup": "{n} duplicati",
+  "summaryNoMap": "{n} senza categoria",
+  "summarySkipped": "{n} saltati automaticamente (rimborsi/in sospeso/esclusi ecc.)",
+  "noCategoryLabel": "Senza categoria",
+  "skipPrefix": "Salta: {reason}",
+  "dupRow": "Duplicato (esiste già stessa impronta)",
+  "suspectedDup": "Possibile duplicato: stesso orario e importo di un record esistente (nota diversa) — annulla l'import se è lo stesso",
+  "txnDetailTitle": "Dettagli transazione",
+  "detailKind": "Tipo",
+  "detailCategory": "Categoria",
+  "detailAmount": "Importo",
+  "detailAccount": "Conto",
+  "detailBalanceAfter": "Saldo dopo",
+  "detailTransferTo": "Al conto",
+  "detailReceived": "Ricevuto",
+  "detailRate": "Tasso",
+  "rateOneTo": "1 {from} = {rate} {to}",
+  "detailCurrency": "Valuta",
+  "detailNote": "Nota",
+  "detailTags": "Etichette",
+  "detailOccurredAt": "Data/ora",
+  "detailCreatedAt": "Registrato",
+  "detailUuid": "ID",
+  "noNote": "Nessuna nota",
+  "kindTransferRow": "Trasferimento",
+  "detailDelete": "Elimina questa transazione",
+  "currentBalanceLabel": "Saldo attuale",
+  "accountTxns": "Transazioni",
+  "accountTxnsEmpty": "Nessuna transazione",
+  "fromAccountLine": "Da {name}",
+  "trashTitle": "Cestino",
+  "trashScopeLedger": "Cestino registri",
+  "trashScopeItems": "Cestino oggetti",
+  "trashScopeHealth": "Cestino salute",
+  "trashScopeToday": "Cestino agenda",
+  "trashEmpty": "Il cestino è vuoto",
+  "addFirstTxn": "Prima registrazione",
+  "trashCount": "{n} record eliminati",
+  "trashSub": "I record eliminati restano qui e si ripristinano quando vuoi",
+  "restore": "Ripristina",
+  "movedToTrash": "Spostato nel cestino",
+  "selectionCount": "{n} selezionati",
+  "@selectionCount": {
+    "placeholders": {
+      "n": {
+        "type": "num"
+      }
+    }
+  },
+  "selectionAll": "Seleziona tutto",
+  "deletedAtLine": "Eliminato {time}",
+  "trashTabDeleted": "Eliminati",
+  "trashTabConflicts": "Cronologia conflitti",
+  "conflictEmpty": "Nessuno snapshot di conflitto",
+  "conflictSub": "Le versioni sovrascritte dai conflitti di sync restano 30 giorni e si ripristinano",
+  "conflictLine": "Versione di {loser} · sovrascritta {winner}",
+  "healthEmpty": "Nessuna visita registrata",
+  "healthAdd": "Aggiungi visita",
+  "healthEdit": "Modifica visita",
+  "healthDatePick": "Data visita {date}",
+  "@healthDatePick": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "healthOrg": "Struttura",
+  "healthDepartment": "Reparto",
+  "healthDoctor": "Medico",
+  "healthChiefComplaint": "Motivo della visita",
+  "healthDiagnosis": "Diagnosi (come riferita dal medico)",
+  "healthTreatment": "Trattamento e terapie",
+  "healthFollowupPick": "Data controllo (facoltativa)",
+  "healthFollowupOn": "Controllo {date}",
+  "@healthFollowupOn": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "healthFollowupClear": "Cancella data controllo",
+  "healthNote": "Nota",
+  "healthVisitFallback": "Visita",
+  "healthFollowupGen": "Crea promemoria controllo",
+  "healthFollowupDone": "Promemoria controllo creato",
+  "healthFollowupSchTitle": "Controllo: {where}",
+  "@healthFollowupSchTitle": {
+    "placeholders": {
+      "where": {}
+    }
+  },
+  "healthYearLabel": "{y}",
+  "@healthYearLabel": {
+    "placeholders": {
+      "y": {}
+    }
+  },
+  "healthConsentTitle": "Attiva cartella clinica",
+  "healthConsentAgree": "Acconsenti e attiva",
+  "healthConsentLater": "Non ora",
+  "healthConsentP1": "Cosa si registra: visite, piani farmacologici e parametri, tutti inseriti manualmente da te.",
+  "healthConsentP2": "Dove risiede: solo su questo dispositivo (cifrato localmente); la sincronizzazione nel cloud dei dati salute richiede sempre la cifratura end-to-end.",
+  "healthConsentP3": "Conservazione: interamente sotto il tuo controllo — elimina record singoli o cancella tutti i dati salute quando vuoi.",
+  "healthConsentP4": "Abscondix non fornisce consulenza medica, diagnosi o terapie — questa funzione serve solo a registrare e ricordare.",
+  "healthTabVisits": "Visite",
+  "healthTabMetrics": "Parametri",
+  "metricEmpty": "Nessun parametro — aggiungine uno per filtrare per tipo",
+  "metricAdd": "Aggiungi parametro",
+  "metricTrendTitle": "Panoramica tendenze",
+  "metricEdit": "Modifica parametro",
+  "metricDatePick": "Misurato {date}",
+  "@metricDatePick": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "metricTypeLabel": "Tipo di parametro",
+  "metricTypeBp": "Pressione",
+  "metricTypeGlucose": "Glicemia",
+  "metricTypeWeight": "Peso",
+  "metricTypeHeight": "Altezza",
+  "metricTypeHr": "Frequenza",
+  "metricTypeTemp": "Temperatura",
+  "metricUnitBp": "mmHg",
+  "metricUnitGlucose": "mmol/L",
+  "metricUnitWeight": "kg",
+  "metricUnitHeight": "cm",
+  "syncWarnGatedStalePush": "Invio delle nuove rotte (agenda/cassaforte/salute) non riuscito — si ripristina da solo dopo l'aggiornamento del server, nessuna azione",
+  "syncWarnGatedStalePull": "Recupero delle nuove rotte (agenda/cassaforte/salute) non riuscito — si ripristina da solo dopo l'aggiornamento del server",
+  "syncWarnPhotoBlobFailed": "Canale foto non riuscito: {detail}",
+  "@syncWarnPhotoBlobFailed": {
+    "placeholders": {
+      "detail": {}
+    }
+  },
+  "syncWarnPhotoBlobDropped": "Il canale foto ha scartato {n} blob con hash non corrispondente",
+  "@syncWarnPhotoBlobDropped": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "healthTabMeds": "Farmaci",
+  "medEmpty": "Nessun piano farmacologico",
+  "medAdd": "Aggiungi farmaco",
+  "medEdit": "Modifica farmaco",
+  "medName": "Nome",
+  "medDosage": "Dosaggio (es. 1 compressa 250mg)",
+  "medTimes": "Orari giornalieri",
+  "medAddTime": "Aggiungi orario",
+  "medStartPick": "Inizio {date}",
+  "@medStartPick": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "medEndPick": "Data fine (vuoto = in corso)",
+  "medEndsOn": "fino a {date}",
+  "@medEndsOn": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "medEndClear": "Cancella data fine",
+  "medOngoing": "In corso",
+  "medRemind": "Promemoria agli orari",
+  "medRemindOn": "Promemoria attivo",
+  "healthTabExams": "Esami",
+  "examEmpty": "Nessun esame registrato",
+  "examAdd": "Aggiungi esame",
+  "examEdit": "Modifica esame",
+  "examDatePick": "Data esame {date}",
+  "@examDatePick": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "examKind": "Tipo di esame",
+  "examKindExam": "Checkup",
+  "examKindBlood": "Analisi del sangue",
+  "examKindImaging": "Diagnostica per immagini",
+  "examKindOther": "Altro",
+  "examOrg": "Struttura",
+  "examItems": "Voci e risultati (uno per riga, es.: emocromo normale)",
+  "examConclusion": "Conclusioni",
+  "examPhotoN": "{n} foto",
+  "@examPhotoN": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "exportRowsN": "{n} righe",
+  "photoImageFilter": "Immagini",
+  "photoSourceTakeCamera": "Scatta foto",
+  "photoSourceFromGallery": "Scegli dalla libreria",
+  "photoSourceTitle": "Aggiungi foto",
+  "kitTitle": "Kit di emergenza",
+  "kitIntro": "Prepara in anticipo i dati importanti per un contatto fidato, qualora un incidente ti impedisse di accedere all'account. Le richieste attivano un periodo d'attesa; puoi porre veto in ogni momento e l'uso normale rinvia la consegna. I pacchetti sono cifrati end-to-end — il server non li legge.",
+  "kitWaitDays": "Periodo d'attesa",
+  "kitWaitDaysCustom": "Giorni personalizzati",
+  "kitWaitDaysInvalid": "Il periodo personalizzato deve essere di {min}-{max} giorni",
+  "@kitWaitDaysInvalid": {
+    "placeholders": {
+      "min": {},
+      "max": {}
+    }
+  },
+  "kitMaterialBody": "Materiale di reclamo del kit di emergenza Abscondix\nLink: {url}\nCodice: {code}\nApri il link e inserisci il codice (dopo l'attesa).",
+  "@kitMaterialBody": {
+    "placeholders": {
+      "url": {},
+      "code": {}
+    }
+  },
+  "kitWaitDaysHint": "Il contatto attende N giorni dalla richiesta; ogni tua apertura dell'app la rinvia.",
+  "kitDaysUnit": "giorni",
+  "kitDomains": "Contenuto del pacchetto",
+  "kitVaultPick": "Voci cassaforte (off di default; i contatti otterranno quelle credenziali in chiaro permanentemente)",
+  "kitVaultEmpty": "Nessuna voce in cassaforte",
+  "kitNote": "Messaggio",
+  "kitNoteHint": "Indicazioni per i tuoi contatti (facoltative)",
+  "kitContacts": "Contatti (1-3, ciascuno col proprio livello)",
+  "kitAddContact": "Aggiungi contatto",
+  "kitClaimCode": "Codice di reclamo",
+  "kitRegenerate": "Rigenera",
+  "kitSave": "Pacchettizza e salva",
+  "kitSavedTitle": "Pacchettizzato — consegna ora i materiali di reclamo",
+  "kitClaimMaterialHint": "Consegna i materiali (link + codice) fuori banda; basta aprire il link e inserire il codice (dopo l'attesa). Il codice si rigenera modificando il contatto — conserva gli ultimi materiali al sicuro.",
+  "kitSlotLabel": "Slot",
+  "kitMaterialCopied": "Consegnato, chiudi",
+  "kitErrNoContact": "Aggiungi almeno un contatto",
+  "kitErrNoContent": "Seleziona almeno un ambito o una voce della cassaforte",
+  "kitStatusTitle": "Stato del kit",
+  "kitBlobSize": "Dimensione pacchetto",
+  "kitUpdatedAt": "Aggiornato",
+  "kitRequests": "Richieste di accesso",
+  "kitNoRequests": "Nessuna richiesta in corso",
+  "kitRequestedAt": "Richiesto",
+  "kitReadyAt": "Rilascio",
+  "kitVeto": "Veto",
+  "kitVetoDone": "Richiesta respinta",
+  "kitVetoFail": "Veto non riuscito, riprova",
+  "kitClaimMaterialTitle": "Materiali di reclamo",
+  "kitMaterialsLocked": "Cassaforte bloccata — materiali non disponibili",
+  "kitLoadFail": "Caricamento dei dati del kit non riuscito (rete o server non disponibili)",
+  "kitRepack": "Ripacchettizza",
+  "kitDelete": "Elimina kit",
+  "kitConfirmDelete": "I contatti non potranno più reclamarlo (il contenuto già reclamato non è revocabile). Eliminare?",
+  "kitDeleted": "Kit eliminato",
+  "kitDeleteFail": "Eliminazione non riuscita, riprova",
+  "kitShareButton": "Condividi / salva immagine",
+  "kitCopyButton": "Copia testo",
+  "kitCopiedDone": "Materiali copiati",
+  "kitShareUnsupported": "Condivisione di sistema non disponibile — usa Copia testo",
+  "kitContentTitle": "Contenuto del pacchetto",
+  "kitRowsUnit": "righe",
+  "kitVaultPickShort": "Cassaforte",
+  "kitFilesSection": "File del pacchetto (condivisi da tutti i kit)",
+  "kitFilesEmpty": "Allega file qualsiasi come testamenti o contratti — cifrati; i destinatari li trovano in files/ dopo il reclamo",
+  "kitFilesAdd": "Aggiungi file",
+  "kitContentHint": "Statistiche live della tua libreria; il repack automatico mantiene il pacchetto sincronizzato (rinomini, aggiunte, cancellazioni e foto lo innescano).",
+  "kitAddNew": "Nuovo kit di emergenza",
+  "visitEmptyLight": "Nessuna visita (esami sotto)",
+  "kitEmptyHint": "Nessun kit — tocca + in basso a destra per creare il primo",
+  "kitLimitHint": "Limite di kit raggiunto",
+  "kitContactsUnit": "contatti",
+  "kitPendingN": "{n} richieste in corso (prima {date})",
+  "@kitPendingN": {
+    "placeholders": {
+      "n": {},
+      "date": {}
+    }
+  },
+  "kitConfigure": "Configura kit",
+  "kitEdit": "Modifica",
+  "kitRepacked": "Ripacchettizzato",
+  "kitUnlockToView": "Sblocca per vedere",
+  "kitUnlockPassphraseLabel": "Master passphrase",
+  "kitUnlocked": "Sbloccato",
+  "kitUnlockFail": "Passphrase errata o sblocco non riuscito",
+  "kitClaimedOn": "reclamato il",
+  "kitVetoedOn": "respinto il",
+  "receiptScanTooltip": "Scansiona la ricevuta",
+  "receiptScanBtn": "Scansiona ricevuta",
+  "regNickLabel": "Nickname",
+  "regAvatarLabel": "Avatar",
+  "loadFailed": "Caricamento non riuscito: {e}",
+  "expectedReturnOn": "Restituire entro {date}",
+  "cfgShowQr": "QR di migrazione dispositivo",
+  "cfgQrNeedSaved": "Compila prima URL del server e token",
+  "metricUnitHr": "bpm",
+  "metricUnitTemp": "°C",
+  "metricValueLabel": "Valore",
+  "metricValueRequired": "Il valore è obbligatorio",
+  "metricValueHint": "es. 120/80 o 65,5",
+  "metricAll": "Tutti",
+  "metricLatest": "Più recenti",
+  "metricEarliest": "Più antichi",
+  "metricCount": "Conteggio",
+  "metricCountN": "{n} voci",
+  "@metricCountN": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "syncWarnBadCipherSkip": "Saltate {n} righe cifrate con una chiave vecchia (dati antecedenti al cambio chiave sul server; illeggibili con la chiave attuale, ignorate)",
+  "@syncWarnBadCipherSkip": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "accProfileEntry": "Nickname e avatar",
+  "accProfileRefreshServer": "Aggiorna profilo dal server",
+  "accProfileRefreshConfirm": "Elimina solo la cache locale del profilo e riscarica nickname/avatar dal server. Gli altri dati restano intatti. Continuare?",
+  "accProfileRefreshDone": "Profilo aggiornato dal server",
+  "accProfileRefreshMissing": "Nessun profilo sul server; salvalo prima su un altro dispositivo",
+  "accProfileSaved": "Profilo aggiornato",
+  "accProfileNeedName": "Il nickname non può essere vuoto",
+  "layoutEditEntry": "Modifica layout",
+  "avatarNotImage": "Non è un'immagine valida, scegline un'altra",
+  "storageUsageTitle": "Spazio (dispositivo / cloud)",
+  "storageLabelRecords": "Record cifrati",
+  "storageLabelFiles": "File",
+  "storageLabelBackup": "Backup",
+  "storageLabelSpace": "Spazio usato",
+  "storagePieTitle": "Composizione del cloud",
+  "storageCountHint": "I conteggi includono il cestino; i totali cloud sono per account (tutti i dispositivi)",
+  "noteTitle": "Nota rapida",
+  "noteFieldTitle": "Titolo (facoltativo)",
+  "noteFieldContent": "Contenuto",
+  "noteEmpty": "Nessuna nota — tocca + in basso a destra",
+  "dataAddMedia": "Foto / video / audio / file",
+  "dataAddVault": "Password / documenti / carte…",
+  "dataAddPlace": "Luogo",
+  "dataCatPhoto": "Foto",
+  "dataCatVideo": "Video",
+  "dataCatAudio": "Audio",
+  "dataCatFile": "File",
+  "dataCatPlace": "Luoghi",
+  "dataCatAdd": "Aggiungi",
+  "dataCatOrderEdit": "Ordine categorie libreria",
+  "vaultBoxEmpty": "L'archivio blindato è vuoto — scegli voci dalle schede per spostarle qui",
+  "vaultBoxMoveOut": "Togli dalla cassaforte",
+  "vaultBoxPickTitle": "Scegli una voce da spostare nella cassaforte",
+  "dataEmptyTitle": "La tua libreria è vuota",
+  "dataEmptyHint": "Foto, password, documenti, carte, luoghi, note… conservale qui; sposta nella cassaforte per proteggerle.",
+  "singleTabTitle": "Già aperto in un'altra scheda",
+  "singleTabBody": "Per la sicurezza dei dati, una sola scheda per browser. Torna a quella aperta; dopo averla chiusa, aggiorna questa pagina.",
+  "storageTotalUsed": "Totale usato",
+  "storageUnlimited": "illimitato",
+  "storageCloudUnavailable": "L'uso cloud richiede l'accesso (server meno recenti non supportati)",
+  "receiptScanEmpty": "Nessun testo della ricevuta riconosciuto",
+  "receiptScanNoAmount": "Importo non riconosciuto, inseriscilo manualmente",
+  "bellStyleTitle": "Suoneria",
+  "bellStyleMarimba": "Marimba (predefinita)",
+  "bellStyleAlarm": "Allarme crescente",
+  "bellStyleAscending": "Ascendente brillante",
+  "bellStyleBouncy": "Staccato vivace",
+  "bellStyleDuet": "Duetto marimba",
+  "bellStyleLullaby": "Kalimba delicata",
+  "ocrTurnToText": "In testo",
+  "ocrResultTitle": "Testo riconosciuto",
+  "ocrWriteIn": "Scrivi nel record",
+  "ocrCopy": "Copia",
+  "ocrEmpty": "Nessun testo riconosciuto",
+  "ocrFailed": "Riconoscimento non riuscito; riprova o digita",
+  "ocrNotSupported": "Il riconoscimento del testo non è supportato su questo dispositivo",
+  "ocrFbLink": "Impreciso? Aiutaci a migliorare",
+  "ocrFbDialogTitle": "Aiuta a migliorare il riconoscimento",
+  "ocrFbDialogBody": "L’e-mail di feedback viene letta dal nostro team di supporto; le foto di ricevute allegate servono solo a migliorare l’algoritmo di riconoscimento. Puoi controllare o rimuovere gli allegati nella tua app e-mail prima dell’invio. Il contenuto riconosciuto non viene mai caricato automaticamente — solo le e-mail che invii tu lasciano il dispositivo.",
+  "ocrFbGo": "Continua",
+  "ocrFbMailSubject": "[OCR] Feedback sulla qualità del riconoscimento",
+  "ocrFbMailBody": "Descrivi il problema di riconoscimento (tipo di documento, cosa non ha funzionato):\n\n\nAllega la foto del documento originale (aggiungila nella tua app e-mail) — serve solo a migliorare l’algoritmo di riconoscimento.\n\n—\nVersione app: {version}\nPiattaforma: {platform}",
+  "groupSectionTitle": "Condivisione familiare",
+  "groupPageTitle": "Condivisione familiare",
+  "groupEmpty": "Nessun gruppo familiare",
+  "groupCreate": "Crea gruppo familiare",
+  "groupCreateHint": "Nome gruppo (es. La nostra casa)",
+  "groupJoin": "Unisciti al gruppo",
+  "groupJoinHint": "Inserisci il codice invito",
+  "groupRoleReadwrite": "Lettura e scrittura",
+  "groupRoleReadonly": "Sola lettura",
+  "groupMembersTitle": "Membri",
+  "groupInvite": "Invita membro",
+  "groupInviteTitle": "Invito membro",
+  "groupInviteHint": "Invia questo codice o QR alla famiglia. Monouso, valido 7 giorni.",
+  "groupInviteRoleLabel": "Permesso del nuovo membro",
+  "groupCopyCode": "Copia codice",
+  "groupCopied": "Copiato",
+  "groupCreated": "Gruppo creato",
+  "groupJoined": "Ti sei unito al gruppo",
+  "groupLeave": "Lascia il gruppo",
+  "groupLeaveConfirm": "Non vedrai più i dati condivisi del gruppo.",
+  "groupDissolve": "Sciogli il gruppo",
+  "groupDissolveConfirm": "Tutti i membri perderanno l'accesso ai dati condivisi, in modo irreversibile.",
+  "groupRemoveMember": "Rimuovi membro",
+  "groupRemoveConfirm": "Il membro non vedrà più i dati condivisi.",
+  "groupMakeReadwrite": "Imposta lettura e scrittura",
+  "groupMakeReadonly": "Imposta sola lettura",
+  "groupMeSuffix": " (io)",
+  "groupOwnerBadge": "Creatore",
+  "bookShare": "Condividi col gruppo",
+  "bookSharedTooltip": "Condiviso in famiglia",
+  "ledgerPickBook": "Scegli libro",
+  "ledgerMyBooks": "I miei libri",
+  "ledgerFamilyBooks": "Libri di famiglia",
+  "groupInvitesManage": "Gestisci inviti",
+  "groupInviteRevoke": "Revoca",
+  "groupInviteRevokeConfirm": "Il codice invito verrà invalidato immediatamente.",
+  "groupInviteNone": "Nessun invito attivo",
+  "groupInviteUsed": "Usati {used}/{max}",
+  "@groupInviteUsed": {
+    "placeholders": {
+      "used": {},
+      "max": {}
+    }
+  },
+  "groupRotating": "Rotazione della chiave condivisa…",
+  "groupRotatedDone": "Chiave condivisa ruotata",
+  "groupRotateFailed": "Rotazione non riuscita: {error}",
+  "@groupRotateFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "groupShareScope": "Ambito di condivisione",
+  "shareTreeEmpty": "Ancora nulla",
+  "shareRowInheritedTooltip": "Coperto da un ambito padre (dominio/categoria) — rimuovi prima il padre per regolare questa voce",
+  "shareTreeRecentLimit": "Mostra solo le ultime 50 voci",
+  "groupJoinOpenTitle": "Consenti l'ingresso di nuovi membri",
+  "groupJoinOpenSub": "Quando è spento, tutti i codici invito sono sospesi; i membri esistenti non sono toccati",
+  "inviteStatusActive": "Attivo",
+  "inviteStatusUsed": "Esaurito",
+  "inviteStatusExpired": "Scaduto",
+  "inviteStatusRevoked": "Revocato",
+  "groupRoleReadwriteSub": "Può registrare, modificare e condividere i propri contenuti",
+  "groupRoleReadonlySub": "Solo visualizzazione dei contenuti condivisi",
+  "groupScanJoin": "Scansiona per unirti",
+  "accSwitchTokenHint": "Token dell'account: mostrato una volta alla registrazione, copiabile da «Impostazioni codice di abbinamento» sul vecchio dispositivo, o importato col suo QR di migrazione",
+  "accSwitchPassHint": "Master passphrase di quell'account",
+  "accSwitchDone": "Account cambiato e cifratura ripristinata",
+  "accDelete": "Elimina account",
+  "accDeletePassHint": "Inserisci la master passphrase attuale per verificare",
+  "accDeleteWrongPass": "Master passphrase errata",
+  "accDeleteWarning": "ATTENZIONE: ① TUTTI i dati dell'account sul server (sync/foto/backup/gruppi) verranno eliminati per sempre; ② i diritti acquistati (piano, durata) sono azzerati, irrecuperabili; ③ anche dati e configurazione locali vengono cancellati. Eliminare?",
+  "accDeleteNoConfig": "Nessun account configurato su questo dispositivo",
+  "accDeleteDone": "Account eliminato; dispositivo ripristinato allo stato iniziale",
+  "accLock": "Blocca",
+  "accSignOutDone": "Sei uscito: i dati locali del dispositivo sono stati cancellati",
+  "wipeLocalConfirmNew": "Cancella TUTTI i dati e le configurazioni locali, ripristinando lo stato di nuova installazione. I dati sul server restano intatti. Continuare?",
+  "gateSwitchRecover": "Recupera col token dell'account (cambia account)",
+  "gateSwitchRecoverHint": "Hai token e master password? Ripristina il dispositivo direttamente dal server — nessun reset necessario.",
+  "gateNoRecoveryHint": "Nessuna chiave recuperabile su questo dispositivo (busta locale e configurazione server entrambe mancanti); la passphrase non può sbloccare.",
+  "gateResetTitle": "Reset dispositivo",
+  "gateResetBody": "Cancella tutti i dati e le configurazioni locali fino allo stato di nuova installazione (server intatto). È l'unica via d'uscita. Resettare?",
+  "subCloudBackup": "Backup nel cloud",
+  "accBadToken": "Token non valido o server irraggiungibile; controlla URL del server e token",
+  "accAdminTokenRejected": "Questo è il token amministrativo (SYNC_TOKEN) e non può accedere come account — usa un token utente (da console/registrazione)",
+  "quickCaptureTxn": "Registra",
+  "quickCaptureItem": "Oggetto",
+  "quickCaptureVault": "Voce cassaforte",
+  "placeFavAdd": "Aggiungi luogo",
+  "clNew": "Nuova lista",
+  "shareTreeOwnerScoped": "Condiviso dal proprietario",
+  "quickCaptureSchedule": "Agenda",
+  "quickCaptureHealthVisit": "Visita",
+  "quickCaptureHealthMetric": "Parametro",
+  "quickCaptureHealthMed": "Farmaco",
+  "quickCaptureHealthExam": "Esame",
+  "segBasic": "Base",
+  "segDetail": "Dettagli",
+  "segExtra": "Extra",
+  "segLink": "Collegamenti e promemoria",
+  "emptyTasksHint": "Questa scheda scomparirà dopo il primo record",
+  "importBillTask": "Importa fatture",
+  "accStatusTitle": "Stato account",
+  "accAccountManage": "Gestione account",
+  "errAccNameEmpty": "Il nome del conto è obbligatorio",
+  "errAccKindUnknown": "Tipo di conto sconosciuto",
+  "errAccCurrencyUnknown": "Valuta sconosciuta (set comune)",
+  "errAccNotFound": "Conto non trovato o eliminato",
+  "errAccTransferSame": "I conti del trasferimento devono differire",
+  "errAccAmountPositive": "L'importo deve essere positivo",
+  "errAccToAmountPositive": "L'importo ricevuto deve essere positivo",
+  "errTxnKindInvalid": "Il tipo deve essere expense|income",
+  "errTxnAmountPositiveInt": "L'importo deve essere un intero positivo (centesimi)",
+  "errTxnRefMissing": "Libro/categoria obbligatori",
+  "errBookNameEmpty": "Il nome del libro è obbligatorio",
+  "errCatNameEmpty": "Il nome della categoria è obbligatorio",
+  "errCatKindInvalid": "Il tipo della categoria deve essere expense|income",
+  "errShareConflictAncestor": "Coperto da un ambito superiore (dominio/categoria) — rimuovi prima quello superiore",
+  "errHibpKeyInvalid": "API key HIBP non valida (verifica abbonamento e key)",
+  "errHibpRateLimited": "HIBP ha limitato le richieste — riprova più tardi",
+  "errHibpQueryFailed": "Ricerca fughe non riuscita (HTTP {status})",
+  "@errHibpQueryFailed": {
+    "placeholders": {
+      "status": {}
+    }
+  },
+  "errHibpPasswordCheckFailed": "Verifica password non riuscita (HTTP {status})",
+  "@errHibpPasswordCheckFailed": {
+    "placeholders": {
+      "status": {}
+    }
+  },
+  "errHibpEmailInvalid": "Formato email non valido",
+  "errKitContactsRange": "I contatti devono essere tra 1 e {max}",
+  "@errKitContactsRange": {
+    "placeholders": {
+      "max": {}
+    }
+  },
+  "errKitSlotDuplicate": "Slot dei contatti duplicati — correggi e riprova",
+  "errKitConfigUnavailable": "Configurazione locale non disponibile (chiave bloccata o non configurata)",
+  "errFcDirectionUnknown": "La direzione deve essere expense|income",
+  "errFcAmountPositive": "L'importo deve essere un intero positivo (centesimi)",
+  "errFcDateFormat": "La data deve essere yyyy-MM-dd",
+  "errFcRepeatUnknown": "Ripetizione sconosciuta",
+  "errFcUntilFormat": "Repeat-until deve essere yyyy-MM-dd",
+  "errFcUntilBeforeDate": "Repeat-until non può precedere la data",
+  "errFcCertaintyUnknown": "Livello di certezza sconosciuto",
+  "trashDomainForecast": "Previsioni",
+  "ledgerSegBudget": "Previsioni",
+  "quickCaptureForecast": "Previsione",
+  "fcHint": "Le previsioni sono stime e possono differire dai risultati reali; non vengono mai registrate automaticamente.",
+  "fcPeriodTitle": "Atteso nel periodo",
+  "fcExpectedNet": "Risultato atteso",
+  "fcProjectionTitle": "Proiezione saldo",
+  "fcScenarioConservative": "Conservativo",
+  "fcScenarioNeutral": "Neutrale",
+  "fcScenarioOptimistic": "Ottimistico",
+  "fcLowestAt": "Minimo {date} · {amount}",
+  "@fcLowestAt": {
+    "placeholders": {
+      "date": {},
+      "amount": {}
+    }
+  },
+  "fcShortfall": "Deficit previsto di {amount} il {date} — le uscite fisse potrebbero superare il saldo, organizzati prima",
+  "@fcShortfall": {
+    "placeholders": {
+      "date": {},
+      "amount": {}
+    }
+  },
+  "fcHorizonDays": "Prossimi {n} giorni",
+  "@fcHorizonDays": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "fcGroupExpired": "Scaduti",
+  "fcGroupSoonDays": "entro {n} giorni",
+  "@fcGroupSoonDays": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "fcGroupPeriod": "Questo periodo",
+  "fcGroupLater": "Più tardi",
+  "fcCertaintyCommitted": "Fisso",
+  "fcCertaintyLikely": "Probabile",
+  "fcCertaintyPossible": "Possibile",
+  "fcRepeatNone": "Una volta",
+  "fcRepeatWeekly": "Settimanale",
+  "fcRepeatMonthly": "Mensile",
+  "fcRepeatQuarterly": "Trimestrale",
+  "fcRepeatYearly": "Annuale",
+  "fcFormNew": "Nuova previsione",
+  "fcFormEdit": "Modifica previsione",
+  "fcFieldAmount": "Importo (yuan)",
+  "fcFieldCategory": "Categoria",
+  "accRecoverSendCode": "Invia codice",
+  "accRecoverCodeHint": "Inserisci il codice a 6 cifre dalla tua email",
+  "accRecoverCodeSent": "Codice inviato (se quell'email ha un account)",
+  "accRecoverSubmit": "Verifica e riemetti",
+  "accRecoverDone": "Nuovo token emesso — inserisci la master passphrase nel passo successivo",
+  "accEmailLoginWrongPass": "Password errata, riprova",
+  "accEmailLoginTitle": "Accedi via email",
+  "accEmailLoginSend": "Invia codice di abbinamento",
+  "accEmailLoginBody": "Inserisci l'email associata; verrà inviato un codice di abbinamento (valido 10 minuti)",
+  "accEmailLoginCodeSent": "Codice inviato via email; controlla la casella",
+  "accEmailLoginCodeHint": "Codice dall'email (valido 10 minuti)",
+  "accEmailLoginStep2Body": "Inserisci il codice dall'email e la master password",
+  "accLoginDone": "Accesso effettuato",
+  "accRecoverEntry": "Recupera token",
+  "accSwitchBody": "I dati locali dell'account attuale verranno cancellati (server intatto); poi si configura il nuovo account, se ne ripristina la chiave con la master passphrase e i dati vengono recuperati via sync.",
+  "fcCategoryUnset": "Senza categoria",
+  "fcFieldExpectedDate": "Data prevista",
+  "fcFieldRepeat": "Ripeti",
+  "fcFieldRepeatUntil": "Ripeti fino al",
+  "fcRepeatUntilUnset": "Senza fine",
+  "fcFieldCertainty": "Certezza",
+  "fcFieldAccount": "Conto",
+  "fcAccountUnset": "Non specificato",
+  "fcFieldNote": "Nota",
+  "fcAmountInvalid": "L'importo deve essere positivo",
+  "fcFixedHint": "Le spese fisse sono di solito mensili — la ripetizione mensile è la più adatta",
+  "fcDeleteTitle": "Elimina previsione",
+  "fcDeleteConfirm": "Finirà nel cestino, ripristinabile quando vuoi.",
+  "fcDetailTitle": "Dettaglio previsione",
+  "fcNextOccurrence": "Prossima occorrenza",
+  "fcRecordNow": "Registra ora",
+  "fcRecordHint": "Precompila il modulo della transazione — nulla viene registrato finché non confermi.",
+  "fcEmpty": "Nessuna previsione. Tocca + per aggiungere affitto, stipendio, bonus e altro.",
+  "fcPurge": "Pulisci scaduti",
+  "fcPurgeDone": "{n} puliti",
+  "@fcPurgeDone": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "fcPurgeNone": "Niente di scaduto",
+  "fcExpiredTag": "Scaduto (non registrato)",
+  "errVisitDateFormat": "Data visita: yyyy-MM-dd",
+  "errVisitFollowupDateFormat": "Data controllo: yyyy-MM-dd",
+  "errMetricDateFormat": "Data misura: yyyy-MM-dd",
+  "errMetricTypeEmpty": "Il tipo di parametro è obbligatorio",
+  "errMetricValueEmpty": "Il valore è obbligatorio",
+  "errMedTimesCount": "Gli orari devono essere 1~{max}",
+  "errMedTimeFormat": "L'orario deve essere HH:mm",
+  "errMedStartDateFormat": "Data inizio: yyyy-MM-dd",
+  "errMedEndDateFormat": "Data fine: yyyy-MM-dd",
+  "errMedEndBeforeStart": "La data di fine non può precedere l'inizio",
+  "errExamDateFormat": "Data esame: yyyy-MM-dd",
+  "errExamKindEmpty": "Il tipo di esame è obbligatorio",
+  "errItemKindEmpty": "Il tipo è obbligatorio",
+  "errItemRefEmpty": "L'oggetto è obbligatorio",
+  "errItemNameEmpty": "Il nome dell'oggetto è obbligatorio",
+  "errItemCategoryEmpty": "La categoria è obbligatoria",
+  "errItemQuantityMin": "La quantità deve essere ≥ 1",
+  "errItemReturnDaysMin": "I giorni di prova devono essere ≥ 1",
+  "errItemStatusEmpty": "Lo stato è obbligatorio",
+  "errItemNotFound": "Oggetto non trovato o eliminato",
+  "errEventTypeEmpty": "Il tipo di evento è obbligatorio",
+  "errEventDateFormat": "Data: yyyy-MM-dd",
+  "errEventReturnDateFormat": "Data di restituzione: yyyy-MM-dd",
+  "errIcatNameEmpty": "Il nome della categoria è obbligatorio",
+  "errIcatKindEmpty": "Il tipo è obbligatorio",
+  "errSchTitleEmpty": "Il titolo è obbligatorio",
+  "errSchDateFormat": "Data: yyyy-MM-dd",
+  "errSchTimeFormat": "Ora: HH:mm",
+  "errSchKindUnknown": "Tipo sconosciuto",
+  "errSchRepeatUnknown": "Ripetizione sconosciuta",
+  "errVltSiteEmpty": "Il nome è obbligatorio",
+  "errVltUserEmpty": "L'account è obbligatorio",
+  "errVltSecretEmpty": "Il segreto/numero è obbligatorio",
+  "errVltTypeUnknown": "Tipo di voce sconosciuto",
+  "errVltTotpBase32": "Il segreto TOTP deve essere Base32",
+  "errMkPassSet": "Master passphrase già impostata (usa Cambia passphrase)",
+  "errMkPassUnset": "Master passphrase non ancora impostata",
+  "errMkUnavailable": "Cifratura non pronta — ripristina con la master passphrase",
+  "errGkInviteBad": "Codice invito errato o busta danneggiata",
+  "errGkEnvelopeBad": "Apertura della busta di gruppo non riuscita (chiave errata o non destinatario)",
+  "errGkContentBad": "Contenuto della busta di gruppo non valido",
+  "errCbKeyUnavailable": "Cifratura non pronta (prima ripristina con la passphrase)",
+  "errCbFormatBad": "Formato del contenuto del backup non corrisponde",
+  "errNetUnreachable": "Impossibile raggiungere il server. Controlla la connessione di rete e l'indirizzo del server. Se l'errore persiste subito dopo l'installazione, consentisci l'accesso alla rete nelle impostazioni di sistema (Dati wireless / Rete locale) e riprova.",  "errMedNameEmpty": "Il nome del farmaco è obbligatorio",
+  "errMemberNameEmpty": "Il nome del membro non può essere vuoto",  "errGkPhotoFekFail": "Scarto della chiave foto non riuscito (chiave errata) — ripristina le chiavi prima di condividere",
+  "errSyncNotConfigured": "Configura prima indirizzo server e token",
+  "errE2eeAlreadyEnabled": "E2EE è già attivo sul server — tocca «Sblocca con frase principale» e inserisci quella originale. Riattivarlo genererebbe una nuova chiave e renderebbe i vecchi dati illeggibili",
+  "errE2eeLocalDataNoEnvelope": "Questo dispositivo contiene dati cifrati con una vecchia chiave, ma il server non ha la busta corrispondente. Riattivare li renderebbe definitivamente illeggibili. Riconnettiti al server originale (cambia account e inserisci la frase originale) oppure scegli «Cancella dati locali»",
+  "errE2eeOtherDeviceEnabled": "Un altro dispositivo ha attivato E2EE per primo. Tocca «Sblocca con frase principale» e usa quella originale — riattivare renderebbe i vecchi dati illeggibili",
+  "errE2eeEnvelopeMissing": "Nessuna busta chiave sul server (attivala prima sul dispositivo originale)",
+  "errE2eeEnvelopeIncomplete": "La busta del server è incompleta (manca wrapped_dek)",
+  "errE2eeRecoveryUnsupported": "La versione del server non supporta i codici di ripristino — aggiorna prima il server",
+  "errE2eeRecoveryEnvelopeMissing": "Nessuna busta di codice di ripristino sul server (generane prima uno sul dispositivo originale)",
+  "errE2eeRecoveryEnvelopeIncomplete": "La busta di ripristino del server è incompleta (manca wrapped_dek)",
+  "errE2eeNoLocalRecoveryEnvelope": "Nessuna busta di ripristino su questo dispositivo",
+  "errE2eeKeyMismatchServer": "La chiave locale non corrisponde alla busta del server e la frase non riesce a decifrarla. La vecchia chiave locale è disattivata; sblocca con la frase principale attuale del server o usa un codice di ripristino",
+  "errE2eePassWrong": "Frase errata (è stata provata anche la busta del server). Se l\\u2019hai cambiata di recente su un altro dispositivo, inserisci l\\u2019ultima; altrimenti controlla la rete e riprova",
+  "errE2eeLockedHint": "Bloccato — inserisci la frase principale per sbloccare e sincronizzare automaticamente",
+  "errE2eeDecryptMismatch": "Decifratura non riuscita: la chiave locale non corrisponde al testo cifrato del server — su nuovo dispositivo o dopo reinstallazione, usa «Sblocca con frase principale»",
+  "errGroupKeyEnvelopeMissing": "Manca la busta chiave del gruppo su questo dispositivo — rientra con un codice invito",
+  "errGroupMemberKeysMissing": "Chiavi pubbliche di identità dei membri mancanti ({count}) — rotazione annullata",
+  "errGroupMemberKeysUnavailable": "Impossibile recuperare le chiavi pubbliche dei membri — rotazione non disponibile",
+  "errGroupInviteEnvelopeMissing": "All\\u2019invito manca la busta chiave",
+  "errGroupKeyNotReady": "Sei entrato nel gruppo, ma la chiave di gruppo non è ancora pronta",
+  "errGroupKeyUnavailable": "Chiave di gruppo non disponibile — rientra nel gruppo",
+  "errSubCategoryCreateFailed": "Creazione della categoria non riuscita",
+  "errGkInviteNoEnvelope": "L'invito è senza busta chiave — chiedi al proprietario un nuovo codice",
+  "errGkJoinKeysPending": "Sei nel gruppo ma la chiave non è pronta — riprova la sync o chiedi al proprietario di ruotare e reinvitare",
+  "errGkRotateMembersMissing": "Alcuni membri non hanno la chiave pubblica; rotazione interrotta — chiedi loro di completare prima l'impostazione",
+  "forgetTitle": "Note effimere",
+  "forgetLocalOnly": "Solo questo dispositivo",
+  "forgetHint": "Scrivi una riga — brucerà alla scadenza…",
+  "forgetAdd": "Annota (scadenza standard)",
+  "forgetOptions": "Opzioni nota",
+  "forgetDirectionLabel": "Direzione",
+  "forgetDirNone": "Nessuna",
+  "forgetDirOut": "Prestato",
+  "forgetDirIn": "Ricevuto",
+  "forgetAmountLabel": "Importo (facoltativo)",
+  "forgetAmountInvalid": "Formato importo non valido",
+  "forgetNeedContent": "Scrivi qualcosa prima",
+  "forgetSave": "Salva",
+  "forgetTtlLabel": "Conserva per",
+  "forgetTtlDays": "{days} g",
+  "@forgetTtlDays": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "forgetTtlCustom": "Personalizzato",
+  "forgetTtlCustomLabel": "Giorni (1-{max})",
+  "@forgetTtlCustomLabel": {
+    "placeholders": {
+      "max": {}
+    }
+  },
+  "forgetTtlInvalid": "I giorni devono essere tra 1 e {max}",
+  "@forgetTtlInvalid": {
+    "placeholders": {
+      "max": {}
+    }
+  },
+  "forgetSaveOptions": "Opzioni di salvataggio",
+  "forgetEmpty": "Niente in sospeso — scrivi una riga; brucerà alla scadenza",
+  "forgetBurnToday": "Brucia oggi",
+  "forgetBurnTomorrow": "Brucia domani",
+  "forgetBurnInDays": "{days} g rimasti",
+  "@forgetBurnInDays": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "forgetBurnNow": "In combustione",
+  "forgetSettleTooltip": "Estingui (brucia ora)",
+  "forgetBurned": "Bruciata",
+  "forgetAdded": "Annotata — brucerà tra {days} g",
+  "@forgetAdded": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "helpPermPhotosP": "Usato quando aggiungi allegati foto — solo le foto che scegli, mai una scansione completa.",
+  "helpPermNotif": "Notifiche (agenda/promemoria farmaci)",
+  "helpPermNotifP": "Promemoria locali generati sul dispositivo — nessuna comunicazione di rete.",
+  "helpPermNetwork": "Rete (sincronizzazione dati)",
+  "helpPermNetworkP": "Comunica col server cloud di sync — per sincronizzazione e backup cifrati end-to-end.",
+  "helpPermBiometric": "Biometria (Face ID / impronta)",
+  "helpPermBiometricP": "Invoca solo la richiesta biometrica di sistema — l'app non raccoglie né conserva dati di impronta o volto, riceve solo un esito positivo/negativo; la credenziale di sblocco resta nell'archivio sicuro di sistema.",
+  "helpPermFooter": "Questi sono tutti i permessi richiesti dall'app. Non richiediamo mai: contatti, posizione in background o accesso agli appunti in background.",
+  "helpDiscHealth": "Cartella clinica",
+  "helpDiscHealthP": "Le funzioni salute si limitano a registrare, ricordare e archiviare visite, farmaci ed esiti — nessun consiglio medico, diagnosi o terapia. Consulta un medico abilitato per qualunque problema di salute.",
+  "helpDiscSecurity": "Sicurezza dei dati",
+  "helpDiscSecurityP": "I dati sono protetti da cifratura end-to-end. Custodisci con cura master passphrase e codice di recupero — se perduti, i dati sul server non sono recuperabili. Esporta regolarmente backup in un archivio locale sicuro.",
+  "helpDiscAvail": "Disponibilità del servizio",
+  "helpDiscAvailP": "I dati risiedono di default sul dispositivo; un guasto del cloud non impedisce registrazione e consultazione. La responsabilità per i disservizi è limitata alle somme pagate nei 12 mesi precedenti.",
+  "helpDiscUser": "Responsabilità dell'utente",
+  "helpDiscUserP": "Sei responsabile dell'accuratezza dei dati inseriti; non usare l'app per conservare contenuti illegali.",
+  "helpDiscScope": "Ambito di non responsabilità",
+  "helpDiscScopeP": "Nei limiti consentiti dalla legge, non rispondiamo di danni indiretti o mancati profitti; la perdita di dati dovuta a una passphrase smarrita è una proprietà della cifratura end-to-end e non è indennizzabile.",
+  "helpDocBackupTitle": "Backup ed esportazione",
+  "helpDocBackupBody": "Tutti i dati si esportano quando vuoi in JSON/CSV sul dispositivo. I dati nel cloud sono cifrati end-to-end e illeggibili al server; i file esportati non sono cifrati — conservali in un luogo sicuro.",
+  "helpDocSubTitle": "Abbonamento e quota",
+  "helpDocSubBody": "Tutti i dati restano di default sul dispositivo — l'app funziona subito; sincronizzazione e backup nel cloud fanno parte dell'abbonamento con vari livelli di spazio. Controlla piano e utilizzo in Gestisci → Abbonamenti.",
+  "storageRowsCountN": "{n} record",
+  "consentGateTitle": "Benvenuto in Abscondix",
+  "consentGatePrivacy": "Punti della Privacy Policy",
+  "consentGateP1": "Raccogliamo solo l'email (per la registrazione) e metadati d'uso — il contenuto dei tuoi dati è cifrato sul dispositivo e illeggibile al server",
+  "consentGateP2": "Niente pubblicità, tracciamento, analisi di terze parti né vendita di dati",
+  "consentGateP3": "L'app include la cartella clinica (dati personali sensibili, consenso separato al primo uso)",
+  "consentGateWarn": "Avviso importante",
+  "consentGateWarnBody": "Master passphrase e codice di recupero di 12 parole esistono solo sui tuoi dispositivi — se perduti, i dati nel cloud non sono recuperabili (proprietà dell'E2EE). Assicurati di salvare il codice di recupero.",
+  "consentGatePrivacyLink": "Privacy Policy completa",
+  "consentGateTermsLink": "Termini di servizio",
+  "consentGateAgree": "Acconsenti e continua",
+  "consentGateDisagree": "Non acconsento",
+  "consentGateDisagreeTitle": "Consenso necessario",
+  "consentGateDisagreeBody": "Abscondix richiede la tua comprensione e accettazione della Privacy Policy e dei Termini. Puoi rivederli quando vuoi nel Centro assistenza.",
+  "consentGateDisagreeRetry": "Rivedi",
+  "consentGateExit": "Esci dall'app",
+  "regConsentLabel": "Ho letto e accetto Termini e Privacy Policy, e comprendo che la cifratura end-to-end implica: passphrase smarrita = dati nel cloud non recuperabili",
+  "healthConsentBarHint": "I dati salute sono informazioni personali sensibili, cifrati end-to-end solo sui tuoi dispositivi e nel cloud cifrato. Puoi eliminare tutti i record salute quando vuoi.",
+  "healthConsentBarExpand": "Vedi l'avviso completo",
+  "regConsentRequired": "Spunta la casella di consenso per continuare",
+  "fbEmailIntro": "Problema o suggerimento? Scrivici. L'e-mail non dipende dal nostro server e funziona anche durante i guasti.",
+  "@fbEmailIntro": {
+    "type": "text"
+  },
+  "fbOpenMail": "Apri l'app e-mail",
+  "@fbOpenMail": {
+    "type": "text"
+  },
+  "fbCopyAddress": "Copia indirizzo",
+  "@fbCopyAddress": {
+    "type": "text"
+  },
+  "fbCopied": "Copiato — incollalo nella tua app e-mail",
+  "@fbCopied": {
+    "type": "text"
+  },
+  "fbEmailNote": "L'e-mail non transita dai nostri server. Allega gli screenshot direttamente nell'app e-mail.",
+  "@fbEmailNote": {
+    "type": "text"
+  },
+  "fbMailSubject": "Feedback Abscondix",
+  "diagLogTile": "Esporta log diagnostici",
+  "diagLogIntro": "I log diagnostici contengono solo informazioni tecniche (errori, stack trace, nomi dei moduli e timestamp) — nessun dato personale. Conservati localmente per 30 giorni. Allega il file esportato a un’e-mail di feedback per aiutarci a diagnosticare i problemi.",
+  "diagLogConfirm": "Esporta",
+  "diagLogEmpty": "Nessun log da esportare",
+  "diagLogDone": "Log diagnostico esportato: {where}",
+  "diagLogWhereShared": "pannello di condivisione (la posizione scelta salvando in File su iOS)",
+  "diagLogWhereDownload": "download del browser (cartella Scaricati)",
+  "diagLogFailed": "Esportazione non riuscita: {error}",
+  "@fbMailSubject": {
+    "type": "text"
+  },
+  "fbMailBody": "Descrivi il problema o il suggerimento:\n\n\n—\nVersione app: {version}\nPiattaforma: {platform}\nLingua: {language}",
+  "@fbMailBody": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      },
+      "platform": {
+        "type": "String"
+      },
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "entValidityLabel": "Validità: {value}",
+  "@entValidityLabel": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "entValidityPermanent": "Permanente",
+  "@entValidityPermanent": {
+    "type": "text"
+  },
+  "entValidityUntil": "Fino al {date}",
+  "@entValidityUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "deviceRevoked": "Dispositivo revocato",
+  "deviceRevokeCurrentDone": "Dispositivo revocato — i dati locali verranno cancellati al prossimo collegamento; riabbinala per continuare a usarlo",
+  "syncLocked": "Bloccato — inserisci la master passphrase per sbloccare e sincronizzare",
+  "syncSessionRevoked": "Sessione del dispositivo revocata da remoto — dati locali cancellati; riabbina o accedi",
+  "accRecoverTitle": "Recupera token di sincronizzazione",
+  "accRecoverBody": "Ricevi un codice di abbinamento via email; inseriscilo con la master passphrase (il vecchio token viene invalidato; i dati restano protetti dalla passphrase, nessun impatto)",
+  "vltTypePasskey": "Passkey",
+  "vltSitePasskey": "Sito o servizio",
+  "vltFieldRecovery": "Codici di recupero (facoltativi)",
+  "vltAuthenticator": "Chiave conservata in",
+  "vltAuthIcloud": "Portachiavi iCloud",
+  "vltAuthBrowser": "Browser o telefono",
+  "vltAuthHardware": "Chiave hardware",
+  "vltAuthManager": "Gestore di password",
+  "vltAuthOther": "Altro",
+  "accE2eeIgnoreBtn": "Ignora le righe legacy (non mostrare più)",
+  "placeKindName": "Luogo",
+  "placeAddAction": "Aggiungi luogo",
+  "placeEmpty": "Nessun luogo preferito — ristoranti, angoli segreti, posti frequenti: salvali",
+  "placeGroupUngrouped": "Senza gruppo",
+  "placeFormAdd": "Aggiungi luogo",
+  "placeFormEdit": "Modifica luogo",
+  "placeFieldName": "Nome del luogo",
+  "placeFieldNote": "Nota (facoltativa)",
+  "placeFieldGroup": "Gruppo (facoltativo)",
+  "placeAdded": "Aggiunto ai preferiti",
+  "placeUpdated": "Aggiornato",
+  "placeDeleted": "Eliminato",
+  "placeDeleteConfirm": "Eliminare il preferito «{name}»?",
+  "@placeDeleteConfirm": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "placeDeleteImpact": "Elimina solo questo segnalibro, gli altri dati non sono toccati.",
+  "clPageTitle": "Liste",
+  "clCreate": "Nuova lista",
+  "clPresetSection": "Liste predefinite",
+  "clMySection": "Le mie liste",
+  "clMyEmpty": "Nessuna lista tua — preparativi viaggio, checklist progetto… tocca + in basso a destra",
+  "clSubtitle": "{n} voci",
+  "@clSubtitle": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "clSubtitleRich": "{n} voci · con istruzioni",
+  "@clSubtitleRich": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "clCreateTitle": "Nuova lista",
+  "clEditTitle": "Modifica «{t}»",
+  "@clEditTitle": {
+    "placeholders": {
+      "t": {}
+    }
+  },
+  "clFieldTitle": "Titolo lista",
+  "clFieldItem": "Voce",
+  "clFieldDetail": "Istruzione (facoltativa — come/cosa)",
+  "clAddItem": "Aggiungi voce",
+  "clEdit": "Modifica lista",
+  "clResetChecks": "Reimposta spunte",
+  "clResetDone": "Reimpostato — puoi riverificare",
+  "clCreated": "Lista creata",
+  "clSaved": "Lista salvata",
+  "clGone": "Lista assente (forse eliminata)",
+  "clErrTitleEmpty": "Il titolo è obbligatorio",
+  "clErrNoItems": "Serve almeno una voce",
+  "placeFieldAddress": "Indirizzo (facoltativo)",
+  "placeFieldAddressHint": "es. Via Zhongshan 88 (tap per navigare)",
+  "placeFieldCoord": "Coordinate (facoltative)",
+  "placeFieldCoordHint": "Incolla link di condivisione mappa o coordinate, es. 41.9028, 12.4964",
+  "albumTitle": "Materiali",
+  "albumEmpty": "Ancora nulla — tocca + in basso a destra (foto/video/audio/file, cifrati end-to-end)",
+  "albumAddPhoto": "Aggiungi ai ricordi",
+  "albumRecStart": "Avvia registrazione",
+  "albumRecRunning": "Registrazione… tocca «Stop» per salvare",
+  "albumRecHint": "La registrazione è cifrata nella collezione (visibile solo su questo e i dispositivi sincronizzati)",
+  "albumFormatsHint": "File: PDF/Word/Excel/PPT/TXT/Markdown/CSV/JSON/ZIP; media: MP3/M4A/WAV/MP4/MOV ecc.; limite 128MB per file, cifratura end-to-end",
+  "attachSectionTitle": "Allegati (cifrati end-to-end)",
+  "attachOcrHint": "Tocca una foto per l’anteprima — riconoscimento testo disponibile nell’anteprima",
+  "attachAddPhoto": "Foto",
+  "attachAddVideo": "Video",
+  "attachAddRec": "Registrazione",
+  "attachAddFile": "File",
+  "attachAdd": "Aggiungi allegato",
+  "attachOpen": "Apri",
+  "attachBadType": "Tipo .{ext} non supportato (PDF/Office/TXT/ZIP ecc.)",
+  "attachRec": "Registra",
+  "attachRecStop": "Stop",
+  "attachMicDenied": "Permesso microfono negato (autorizza nelle impostazioni di sistema e riprova)",
+  "attachVideo": "Video",
+  "attachTooLarge": "File oltre i 128MB (scegli un segmento più corto o comprimi)",
+  "videoSourceTitle": "Sorgente video",
+  "videoSourceRecord": "Registra",
+  "videoSourceFromGallery": "Dalla libreria",
+  "videoSourceFilter": "File video",
+  "mapOpenIn": "Apri «{a}» in mappe",
+  "@mapOpenIn": {
+    "placeholders": {
+      "a": {}
+    }
+  },
+  "mapOpenFailed": "Apertura mappa non riuscita (nessuna app mappe installata?)",
+  "mapAmap": "Amap",
+  "mapBaidu": "Baidu Maps",
+  "mapApple": "Apple Maps",
+  "mapGoogle": "Google Maps",
+  "notifyTapStopBell": "Tocca la notifica per fermare la suoneria",
+  "@notifyTapStopBell": {},
+  "rebootHintTitle": "Sui promemoria dopo il riavvio",
+  "rebootHintBody": "Alcuni sistemi (es. Xiaomi/Redmi) limitano l'avvio automatico: dopo un riavvio i promemoria potrebbero non suonare. Consenti l'avvio automatico nelle impostazioni per ripristinarli. Anche senza, finché il telefono non si riavvia tutto funziona. La scelta è tua.",
+  "clCopy": "Copia lista",
+  "clCopied": "Copiata in «Le mie liste» — rinominabile",
+  "clCopySuffix": "(copia)",
+  "clExpandAll": "Espandi tutto",
+  "clCollapseAll": "Comprimi tutto",
+  "clResetPreset": "Ripristina predefinito",
+  "clResetPresetConfirm": "Reimposta solo questa lista: titolo e voci tornano ai preset, spunte e modifiche andranno perse.",
+  "overviewIncomeStructure": "Strutura entrate",
+  "overviewExpenseLayers": "Strati uscite",
+  "overviewFixedExpense": "Uscite fisse",
+  "overviewVariableExpense": "Uscite variabili",
+  "overviewFixedTag": "fisse",
+  "overviewTrend": "Tendenza",
+  "overviewCashFlow": "Flusso di cassa",
+  "overviewNetWorth": "Patrimonio netto",
+  "accountsAssets": "Attività",
+  "accountsLiabilities": "Passività",
+  "kindCounterparty": "Controparte",
+  "ledgerSegOverview": "Panoramica",
+  "ledgerSegDetail": "Dettagli",
+  "ledgerSegAccounts": "Conti",
+  "filterBooks": "Libri",
+  "filterAccounts": "Conti",
+  "filterPeriodWeek": "Settimana",
+  "filterPeriodMonth": "Mese",
+  "filterPeriodQuarter": "Trimestre",
+  "filterPeriodYear": "Anno",
+  "bookHidden": "nascosto",
+  "bookShow": "Mostra",
+  "bookHide": "Nascondi",
+  "accHidden": "nascosto",
+  "accShow": "Mostra",
+  "accHide": "Nascondi",
+  "bookClosed": "chiuso",
+  "prefWeekStart": "Inizio settimana",
+  "prefWeekStartMon": "lunedì",
+  "prefWeekStartSun": "domenica",
+  "admCancel": "Annulla",
+  "admCopy": "Copia",
+  "admOk": "OK",
+  "admUserEmail": "Email",
+  "formDiscardChangesHint": "Il modulo non è salvato; chiudendo perderai le modifiche. Scartarle?",
+  "@formDiscardChangesHint": {
+    "type": "text"
+  },
+  "formDiscardChangesConfirm": "Scarta modifiche",
+  "@formDiscardChangesConfirm": {
+    "type": "text"
+  },
+  "categoryTier1": "Categoria",
+  "hierarchyCardTitle": "Ripartizione per bisogni",  "@categoryTier1": {
+    "type": "text"
+  },
+  "categoryTier2": "Sottocategoria (facoltativa)",
+  "@categoryTier2": {
+    "type": "text"
+  },
+  "categoryTier2None": "Solo primo livello",
+  "@categoryTier2None": {
+    "type": "text"
+  },
+  "regConfiguring": "Configurazione della cifratura end-to-end…",
+  "accStatusTierExpiry": "Validità",
+  "entTierNoExpiry": "Senza scadenza",
+  "loginProgress": "Accesso…",
+  "syncProgressBanner": "Sincronizzazione dati… ({count} righe recuperate)",
+  "@syncProgressBanner": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "helpDataCollectionTitle": "Elenco dati raccolti",
+  "helpDataSharingTitle": "Elenco condivisioni con terzi",
+  "helpPermissionsTitle": "Permessi di sistema",
+  "helpDisclaimerTitle": "Non responsabilità",
+  "helpDcCollectGroup": "Ciò che raccogliamo",
+  "helpDcNotCollectGroup": "Ciò che non raccogliamo",
+  "helpDcLogsGroup": "Log (conservati 30 giorni)",
+  "helpDcRowEmail": "Indirizzo email",
+  "helpDcRowEmailP": "Registrazione, accesso, recupero, notifiche",
+  "helpDcRowUsage": "Utilizzo (byte/righe)",
+  "helpDcRowUsageP": "Gestione quota e visualizzazione",
+  "helpDcRowActive": "Ultima attività",
+  "helpDcRowActiveP": "Esercizio del servizio, calcolo attese",
+  "helpDcRowDevice": "Piattaforma e nome dispositivo",
+  "helpDcRowDeviceP": "Gestione dispositivi (elenco «I miei dispositivi»)",
+  "helpDcRowProfile": "Nickname e avatar",
+  "helpDcRowProfileP": "Riconoscimento reciproco nella condivisione (conservato cifrato)",
+  "helpDcRowOcr": "Feedback sul riconoscimento",
+  "helpDcRowOcrP": "Solo quando invii attivamente un’e-mail di feedback — i documenti allegati servono solo a migliorare il riconoscimento",
+  "helpDcNoContent": "Contenuto dati",
+  "helpDcNoContentP": "Cifratura end-to-end — tecnicamente illeggibile al server",
+  "helpDcNoContacts": "Contatti / posizione / info foto",
+  "helpDcNoContactsP": "Non raccolti né caricati",
+  "helpDcNoTrackers": "ID pubblicitari / ID dispositivo",
+  "helpDcNoTrackersP": "Non raccolti",
+  "helpDcNoBehavior": "Comportamento / clickstream",
+  "helpDcNoBehaviorP": "Non raccolti; nessuna analisi di terze parti",
+  "helpDcRowLog": "IP e percorso richiesta",
+  "helpDcRowLogP": "Solo per sicurezza/diagnosi; eliminati automaticamente dopo 30 giorni",
+  "helpDcRequired": "necessario",
+  "helpDcOptional": "facoltativo",
+  "helpDcFooter": "Elenco redatto ex art. 17 PIPL (Cina); dettagli nella Privacy Policy.",
+  "helpDsIntro": "Salvo i casi elencati, non forniamo i tuoi dati a terze parti.",
+  "helpDsMail": "Servizio e-mail (Alibaba Cloud)",
+  "helpDsMailP": "Invio codici e notifiche; condiviso solo l'indirizzo del destinatario. Usiamo Alibaba Cloud DirectMail.",
+  "helpDsPay": "Fornitori di pagamento (Apple / Google / Paddle)",
+  "helpDsPayP": "Elaborazione pagamenti; condivise le info ordine (senza contenuti). Il pagamento è processato direttamente dal fornitore; non conserviamo credenziali.",
+  "helpDsNoSell": "Non vendiamo a terzi",
+  "helpDsNoSellP": "Non vendiamo né comercializziamo i tuoi dati personali.",
+  "helpDsNoAds": "Non per pubblicità",
+  "helpDsNoAdsP": "Niente pubblicità, analisi di terze parti o tracciamento comportamentale.",
+  "helpDsNoTrain": "Non per addestrare IA",
+  "helpDsNoTrainP": "Il contenuto è cifrato — tecnicamente inaccessibile a noi, quindi non può entrare in dataset di addestramento.",
+  "helpPermCamera": "Fotocamera (scatto)",
+  "helpPermCameraP": "Per scattare allegati quando richiedi; mai in background.",
+  "helpPermPhotos": "Libreria foto (selezione)",
+  "bookDeleteEntry": "Elimina libro",
+  "bookDeleteConfirm": "Eliminare il libro? Le transazioni restano (visibili in «Tutti»); il libro è recuperabile dal cestino.",
+  "disableKeepHistory": "Disattiva (cronologia conservata)",
+  "customTypeLabel": "Tipo personalizzato",
+  "customTypeHint": "es. Riparazione / Lavaggio",
+  "eventDateLabel": "Data evento",
+  "counterpartyLabel": "Controparte",
+  "counterpartyRequired": "Controparte",
+  "counterpartyHint": "a chi / da chi / confiscato da",
+  "expectedReturnLabel": "Restituzione prevista",
+  "toastTypeRequired": "Scegli o scrivi il tipo di evento",
+  "toastCounterpartyRequired": "Indica la controparte (a chi/da chi/confiscato da)",
+  "toastReturnDateRequired": "Scegli la data di restituzione",
+  "btnRecord": "Registra",
+  "noteLabel": "Nota",
+  "itemCategoriesTitle": "Categorie oggetti",
+  "newKind": "Nuovo tipo",
+  "categoryWithCount": "{name} ({n})",
+  "newTopCategoryKind": "Nuova categoria di primo livello ({kind})",
+  "newKindTitle": "Nome del tipo",
+  "disableKeepHistoryItems": "Disattiva (oggetti conservati)",
+  "defaultCategoryName": "Altro",
+  "eventsHistoryTitle": "Cronologia eventi · {name}",
+  "noEvents": "Nessun evento",
+  "inviteShowQr": "Mostra QR",
+  "groupMembersLoadError": "Caricamento membri non riuscito — se sei stato rimosso, le copie locali sono solo di riferimento (pulisci in gestione dati)",
+  "regModeInvite": "Codice invito",
+  "regEmail": "Email",
+  "regSendCode": "Invia codice",
+  "regModeOpen": "Registrazione aperta",
+  "regVCodeLabel": "Codice email",
+  "regOpenModeHint": "Codice inviato. Inseriscilo nella pagina di registrazione; in caso di errore vedrai il motivo dal server (finestra chiusa/quota esaurita).",
+  "accRegisterBody": "Tre passi: URL del server + codice invito (monouso, emesso dall'admin) + master passphrase. Sync e cifratura si configurano da sole.",
+  "regSubmit": "Registrati",
+  "regDoneTitle": "Registrato — sync configurata",
+  "regDoneUser": "ID utente: {id}",
+  "@regDoneUser": {
+    "placeholders": {
+      "id": {}
+    }
+  },
+  "regDoneNext": "Token salvato automaticamente. Cifratura attiva, prima sincronizzazione completata — null'altro da fare.",
+  "regDoneNextV2": "Password impostata, cifratura attiva, prima sync completata.\n\nPer accedere su altri dispositivi, genera un codice di abbinamento in «I miei dispositivi».",
+  "regSwitchTitle": "Cambiare account? Ci sono dati locali",
+  "regSwitchBody": "Il dispositivo conserva dati e chiavi dell'account attuale. Cambiando ora, la prossima sync li spingerebbe nel nuovo account. Consigliato «Pulisci e cambia»: i dati locali vengono cancellati (la copia sul server del vecchio account resta), poi imposti la passphrase e risincronizzi.",
+  "regSwitchWipe": "Pulisci e cambia",
+  "accRegister": "Registra nuovo account",
+  "accCodeHint": "Codice invito monouso emesso dall'admin — per creare un nuovo account",
+  "accNewPassHint": "Min 8 caratteri; cifra i tuoi dati — ripristinabile col codice di recupero",
+  "accFieldUrl": "URL server",
+  "accFieldInviteCode": "Codice invito",
+  "accFieldToken": "Token account",
+  "accFieldMasterPass": "Master password",
+  "accScanLogin": "Accedi con QR",
+  "accPairGenerate": "Accesso Web (codice abbinamento)",
+  "accPairLoginWeb": "Accesso con codice",
+  "accPairCodeLogin": "Accedi",
+  "accPairCodeLabel": "Codice di abbinamento",
+  "accPairCodeHint": "Genera un codice a 8 cifre su un telefono con accesso. Valido 10 minuti, monouso.",
+  "accPairLoginBody": "Inserisci il codice dal telefono e la master passphrase. Il codice scambia solo un token; i dati richiedono la passphrase. I dati locali del vecchio account verranno cancellati (server intatto), poi l'account viene ripristinato.",
+  "accPairCodeTitle": "Codice abbinamento Web",
+  "accPairCodeExpires": "Valido fino a {time}",
+  "@accPairCodeExpires": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "accPairCodeCopy": "Copia",
+  "accPairCodeCopied": "Codice copiato",
+  "accPairCodeRefresh": "Rigenera codice",
+  "accPairCodeInvalid": "Codice non valido; rigenera",
+  "accPairCodeExpired": "Codice scaduto; rigenera e riprova",
+  "accPairLocked": "Troppi tentativi. Riprova tra 15 minuti.",
+  "accNeedFields": "Compila tutti i campi (passphrase ≥ 8 caratteri)",
+  "accLoginTitle": "Accedi",
+  "accLoginNeedFields": "Compila tutti i campi",
+  "accLoginBody": "Inserisci la master password (credenziali da QR)",
+  "accResendIn": "Reinvio tra {s}s",
+  "@accResendIn": {
+    "placeholders": {
+      "s": {
+        "type": "Object"
+      }
+    }
+  },
+  "accCodeSent": "Codice inviato ({delivery})",
+  "@accCodeSent": {
+    "placeholders": {
+      "delivery": {
+        "type": "Object"
+      }
+    }
+  },
+  "accSwitch": "Cambia account",
+  "devicesPairCodeExpires": "Valido fino alle",
+  "accAddDevice": "Aggiungi dispositivo",
+  "devicesTitle": "I miei dispositivi",
+  "devicesEmpty": "Nessun dispositivo abbinato (accesso via codice mai eseguito, o server datato)",
+  "devicesLoadFail": "Caricamento non riuscito: {e}",
+  "@devicesLoadFail": {
+    "placeholders": {
+      "e": {}
+    }
+  },
+  "devicesUnsupported": "Versione server troppo vecchia; gestione dispositivi non supportata",
+  "deviceCurrent": "Corrente",
+  "deviceLastUsed": "Ultima attività: {t}",
+  "@deviceLastUsed": {
+    "placeholders": {
+      "t": {}
+    }
+  },
+  "deviceRevoke": "Revoca",
+  "deviceRevokeTitle": "Revoca sessione dispositivo",
+  "deviceRevokeBody": "Dopo la revoca la sync si ferma subito; alla prossima connessione i dati locali (foto e chiavi incluse) verranno cancellati automaticamente e per sempre. Il dispositivo deve andare online perché la cancellazione avvenga.",
+  "deviceRevokeCurrentBody": "Questo è il dispositivo CORRENTE! Dopo la revoca la sync si ferma e TUTTI i dati locali (foto e chiavi incluse) verranno cancellati alla prossima connessione, in modo irreversibile. Assicurati che non ci sia nulla di necessario in locale.",
+  "e2eePassChanged": "Passphrase modificata (dati non ricifrati; busta reimballata)"
+}

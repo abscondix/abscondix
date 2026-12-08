@@ -1,0 +1,2612 @@
+{
+  "@@locale": "zh",
+  "appTitle": "妥匣",
+  "navLedger": "记账",
+  "navItems": "物品",
+  "vltEmpty": "还没有保存任何凭据",
+  "vltSharedBadge": "家人共享",
+  "vltSharedReadonly": "家人共享的条目为只读，可复制；编辑由所有者操作（家庭共享中管理）",
+  "sharedBadgeN": "{name} 等{n}组",
+  "sharedBadgeOwner": "来自 ",
+  "loadingCategories": "分类加载中…",
+  "shareTreeMemberHint": "带「已由组主共享」标记的=组主共享范围（全组生效）；你可在下方勾选自己的内容共享",
+  "shareTreeReadOnlyHint": "只读成员：可以查看共享范围，不能调整共享",
+  "shareScopeBulkOnTitle": "共享「{name}」",
+  "shareScopeBulkOnConfirm": "将把该范围的全部现有内容与未来新增共享到该组，家庭成员可见。确定共享？",
+  "shareScopeBulkOffTitle": "取消共享「{name}」",
+  "shareScopeBulkOffConfirm": "将把该范围的全部内容移出该组，家人将不再看到。确定取消？",
+  "vltAdd": "新增",
+  "vltEdit": "编辑凭据",
+  "vltSite": "站点（如：某购物网）",
+  "vltUsername": "用户名/账号",
+  "vltPassword": "密码",
+  "vltTypePassword": "密码",
+  "vltTypeIdCard": "证件",
+  "vltTypeTotp": "两步验证",
+  "vltTypeBankCard": "银行卡",
+  "vltTypeSshKey": "SSH 密钥",
+  "vltSiteIdCard": "证件名称（如 身份证）",
+  "vltSiteTotp": "服务名",
+  "vltSiteBankCard": "银行",
+  "vltSiteSshKey": "用途/主机",
+  "vltUserHolder": "姓名/持卡人",
+  "vltUserSsh": "用户名",
+  "vltFieldNumber": "证件号码",
+  "vltFieldTotpSecret": "TOTP 密钥（Base32）",
+  "vltFieldCardNo": "卡号",
+  "vltFieldPrivateKey": "私钥",
+  "vltValidUntil": "有效期至",
+  "vltIssuer": "签发机关",
+  "vltCardType": "卡类型（借记/信用）",
+  "vltUrl": "网址（可空）",
+  "vltNote": "备注（可空）",
+  "vltGenerate": "生成",
+  "vltCheckOne": "检查泄露",
+  "vltCheckAll": "批量体检",
+  "vltCheckNone": "没有可体检的密码条目",
+  "vltSafe": "未出现在已知泄露中",
+  "vltCopy": "复制密码",
+  "vltSaved": "已保存",
+  "vltUpdated": "已更新",
+  "vltLockedHint": "保险库已锁定——输入主口令解锁",
+  "vltPlainWarning": "未启用端到端加密：密码以明文存于本机。建议在管理页启用 E2EE。",
+  "vltPwnedCount": "{n} 个密码已出现在泄露中！",
+  "@vltPwnedCount": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "vltPwned": "已泄露（出现 {n} 次）",
+  "@vltPwned": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "vltCopied": "已复制，{s} 秒后自动清除剪贴板",
+  "@vltCopied": {
+    "placeholders": {
+      "s": {}
+    }
+  },
+  "vltTotpWaitSecret": "填写有效 Secret 后显示动态码",
+  "vltTotpCopied": "已复制",
+  "vltHealthEntry": "保险库体检",
+  "vltHealthProgress": "检查中 {n}/{m} …",
+  "@vltHealthProgress": {
+    "placeholders": {
+      "n": {},
+      "m": {}
+    }
+  },
+  "vltCheckNetFail": "{n} 项检查失败（网络）",
+  "@vltCheckNetFail": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "schEmpty": "还没有日程或待办",
+  "schAdd": "新增",
+  "schEdit": "编辑日程",
+  "schTitle": "标题",
+  "schTitleRequired": "标题不能为空",
+  "schNote": "备注（可空）",
+  "schKind": "类型",
+  "schKindTodo": "待办",
+  "schKindEvent": "事件",
+  "schKindAnniversary": "周年",
+  "schRepeat": "重复",
+  "schRepeatLabel": "重复",
+  "schRepNone": "不重复",
+  "schRepDaily": "每天",
+  "schRepWeekly": "每周",
+  "schRepMonthly": "每月",
+  "schRepYearly": "每年",
+  "schRemind": "提醒（App 内）",
+  "schRemindOff": "不提醒",
+  "schRemindAt": "提前 {m} 分钟",
+  "@schRemindAt": {
+    "placeholders": {
+      "m": {}
+    }
+  },
+  "schOverdue": "已逾期",
+  "schToday": "今天",
+  "schUpcoming": "即将到来",
+  "schDone": "已完成",
+  "schAllDay": "全天",
+  "schDatePick": "日期 {d}",
+  "@schDatePick": {
+    "placeholders": {
+      "d": {}
+    }
+  },
+  "schCountdown": "还剩 {d}天{h}小时{m}分",
+  "@schCountdown": {
+    "placeholders": {
+      "d": {},
+      "h": {},
+      "m": {}
+    }
+  },
+  "schCountdownHm": "还剩 {h}小时{m}分",
+  "@schCountdownHm": {
+    "placeholders": {
+      "h": {},
+      "m": {}
+    }
+  },
+  "schCountdownM": "还剩 {m}分",
+  "@schCountdownM": {
+    "placeholders": {
+      "m": {}
+    }
+  },
+  "schRemindTooClose": "提醒时刻已过或太近（提前 {m} 分钟），本次未设提醒",
+  "schNotifyFail": "提醒调度失败（请检查系统通知/闹钟权限）",
+  "@schRemindTooClose": {
+    "placeholders": {
+      "m": {}
+    }
+  },
+  "monthShort": "{m}",
+  "@monthShort": {
+    "placeholders": {
+      "m": {}
+    }
+  },
+  "schStartsAt": "{time} 开始",
+  "@schStartsAt": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "schStartsAtDay": "{date}（全天）",
+  "@schStartsAtDay": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "navSchedule": "日程",
+  "navVault": "保险库",
+  "privacyFirstAsk": "做个隐私体检吗？一分钟了解自己的数据安全状况（管理页 → 隐私防线）",
+  "privacyFirstAskGo": "去做",
+  "privacyFirstAskLater": "暂不",
+  "navManage": "管理",
+  "navHealth": "健康",
+  "navDashboard": "仪表盘",
+  "navToday": "事务",
+  "cmdPaletteHint": "搜索记录…（Ctrl+K）",
+  "cmdActionsHeader": "命令",
+  "cmdRecordsHeader": "记录",
+  "cmdNoResult": "无匹配",
+  "cmdGoPrivacy": "数据与安全",
+  "cmdGoSovereignty": "数据主权（导出/传递/回收站）",
+  "cmdGoCategory": "分类中心",
+  "paletteJumpGroup": "跳转",
+  "paletteDomainSub": "域",
+  "paletteSettingsSub": "设置",
+  "insightEnable": "洞察卡",
+  "insightEnableDesc": "本地规则引擎（数据不出设备）；默认关闭，开启后在仪表盘显示命中提醒",
+  "insightParamDeficit": "连续赤字月数",
+  "insightParamShare": "单类支出占比 %",
+  "insightParamPile": "逾期日程堆积数",
+  "insightParamMeds": "用药将止天数",
+  "insightSaved": "参数已保存并生效",
+  "insightParamsTitle": "洞察参数",
+  "insRuleDeficit": "{cur} 已连续 {n} 个月入不敷出，看看支出结构",
+  "@insRuleDeficit": {
+    "placeholders": {
+      "n": {},
+      "cur": {}
+    }
+  },
+  "insRuleShare": "本月「{cat}」占支出 {share}%，集中度偏高",
+  "@insRuleShare": {
+    "placeholders": {
+      "cat": {},
+      "share": {}
+    }
+  },
+  "insRuleWarranty": "{n} 件物品保修即将到期，记得安排",
+  "@insRuleWarranty": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "insRuleBorrow": "{n} 件借出物品已到/过约定归还日",
+  "@insRuleBorrow": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "insRulePile": "日程已逾期 {n} 条，建议清理或改期",
+  "@insRulePile": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "insRuleMeds": "{n} 个用药计划将在 {days} 天内结束",
+  "@insRuleMeds": {
+    "placeholders": {
+      "n": {},
+      "days": {}
+    }
+  },
+  "@aiConnOk": {
+    "placeholders": {
+      "r": {}
+    }
+  },
+  "@aiAuditRedacted": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@aiSendFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "@aiNoConsentDomain": {
+    "placeholders": {
+      "domain": {}
+    }
+  },
+  "accountsSectionTitle": "记账账户",
+  "sectionBooks": "账本",
+  "newBook": "新建账本",
+  "newBookHint": "如：报销、旅行",
+  "sectionCategories": "分类",
+  "kindExpense": "支出",
+  "kindIncome": "收入",
+  "categoryWithKind": "{name}（{kind}）",
+  "@categoryWithKind": {
+    "placeholders": {
+      "name": {},
+      "kind": {}
+    }
+  },
+  "addSubOf": "加“{name}”子分类",
+  "@addSubOf": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "newSubUnder": "新增“{name}”子分类",
+  "@newSubUnder": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "newTopCategory": "新建一级分类",
+  "categoryNameHint": "分类名称",
+  "nameHint": "名称",
+  "renameCategory": "重命名分类",
+  "rename": "重命名",
+  "bookDeleteEntry": "删除账本",
+  "bookDeleteConfirm": "删除该账本？账本内历史流水不会被删除（仍在「全部」中可见），此操作可在回收站恢复。",
+  "disableKeepHistory": "停用（历史记录保留）",
+  "cancel": "取消",
+  "confirm": "确定",
+  "done": "完成",
+  "next": "下一步",
+  "retry": "重试",
+  "exportTitle": "数据导出",
+  "exportEntry": "数据导出",
+  "exportEntrySub": "JSON 完整备份 / CSV 记账导出，全程离线",
+  "exportAuditEntry": "导出审计",
+  "exportAuditEntrySub": "数据出口留痕，可查看可清除",
+  "exportStepRange": "① 选择范围",
+  "exportDomainLedger": "记账",
+  "exportDomainLedgerSub": "账本、分类、账户、全部流水（含转账/调整）",
+  "exportDomainItems": "物品",
+  "exportDomainItemsSub": "物品、事件、物品分类",
+  "exportDomainAccounts": "账户",
+  "exportDomainSchedule": "日程",
+  "exportDomainHealth": "健康",
+  "exportDomainVault": "保险库",
+  "exportDomainVaultSub": "凭据敏感：导出件中为明文，请妥善保管",
+  "exportDomainChecklists": "事务清单",
+  "exportDomainPlaceFavs": "地点收藏",
+  "exportDomainNotes": "资料速记",
+  "exportDomainAlbum": "相册",
+  "exportPackModeTitle": "包内容",
+  "exportPackModeFull": "完整包（推荐）",
+  "exportPackModeFullSub": "数据 + 照片/附件原文件，zip 内含可离线阅读的报告",
+  "exportPackModeDataOnly": "仅数据",
+  "exportPackModeDataOnlySub": "只有数据行，不含照片/附件文件（体积小）",
+  "exportVaultConfirmTitle": "导出保险库？",
+  "exportVaultConfirmBody": "导出件中的保险库凭据为明文，拿到文件的人都能查看。确定要包含吗？",
+  "exportXlsxDomainNote": "Excel 仅支持记账与物品域，其余域勾选将被忽略",
+  "exportXlsxNoDomain": "Excel 仅支持记账与物品域——请先勾选",
+  "exportTimeRange": "时间范围",
+  "exportAllTime": "全部时间",
+  "exportCustomRange": "自定义范围",
+  "exportRangeLedgerOnly": "时间过滤仅作用于记账流水",
+  "exportRangeRequired": "自定义范围请先选择起止日期",
+  "exportFrom": "开始日期",
+  "exportTo": "结束日期",
+  "exportStepFormat": "② 选择格式",
+  "exportFormatJson": "数据包（zip 完整备份）",
+  "exportFormatJsonSub": "数据 + 照片/附件原文件与可读报告，可在导入页完整恢复",
+  "exportFormatCsv": "CSV（记账便携）",
+  "exportFormatCsvSub": "收支流水，可被账单导入直接回读",
+  "exportCsvLedgerOnly": "CSV 仅导出记账域（转账/调整行按不计收支导出）",
+  "exportFormatXlsx": "Excel 全量（.xlsx）",
+  "exportFormatXlsxSub": "单文件多工作表：记账/账本/分类/账户/物品等，人可读可回导",
+  "exportXlsxRangeNote": "时间范围仅作用于记账工作表，其余工作表始终全量。",
+  "exportRangePrecisionNote": "精确到时分秒，按本机时区（{tz}）解释",
+  "@exportRangePrecisionNote": {
+    "placeholders": {
+      "tz": {}
+    }
+  },
+  "exportDeleteOne": "删除此条记录",
+  "backupFileLabel": "妥匣备份文件（json/xlsx）",
+  "importBackupTab": "导入妥匣备份",
+  "importExternalTab": "导入外部账单",
+  "importZipTitle": "Abscondix 数据包（zip）",
+  "importZipModeFull": "完整包",
+  "importZipModeDataOnly": "仅数据",
+  "importZipDomainsN": "{n} 个域",
+  "@importZipDomainsN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "importZipFilesN": "{n} 个附件",
+  "@importZipFilesN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "importZipAllNote": "将恢复包内全部域的数据（合并语义：只新增或更新，不删除本机已有数据）。",
+  "pickBackupFile": "选择备份文件（.zip / .json / .xlsx）",
+  "pickBackupHint": "来自「管理 → 数据导出」的数据包（zip）/ JSON / Excel 文件；先选文件，再选要恢复的事项。",
+  "importPickDomains": "选择要导入的事项",
+  "domainLedgerSubJ": "账本、分类、全部流水（含转账/调整）",
+  "domainLedgerSubX": "账本、分类 + 记账工作表（流水走预览确认）",
+  "importApply": "开始恢复",
+  "importBackupNote": "合并语义：同名记录以更新时间新者胜，不删除任何现有数据。",
+  "externalOnlyLedger": "外部来源暂仅支持记账账单（物品/账户请用妥匣备份）",
+  "xlsxLedgerSheetBad": "记账工作表无法识别（表头不完整）",
+  "xlsxMergedSummary": "物品/账户/账本/分类已合并：写入 {merged} 行，保留旧值 {skipped} 行",
+  "@xlsxMergedSummary": {
+    "placeholders": {
+      "merged": {},
+      "skipped": {}
+    }
+  },
+  "fbTitle": "反馈 Bug / 建议",
+  "helpDocs": "使用文档",
+  "apkDlTitle": "安装包（APK）下载",
+  "apkDlQrHint": "用另一台设备扫码直接下载",
+  "helpCheckUpdate": "更新 / 下载安装包",
+  "helpFeedback": "反馈 Bug / 建议",
+  "helpAbout": "关于",
+  "helpPrivacy": "隐私政策",
+  "termsTitle": "用户协议",
+  "termsSec1Title": "一、服务性质",
+  "termsSec1Body": "Abscondix 为个人及家庭提供记账、物品、健康等记录工具。数据默认保存在你的设备本地；你主动启用同步后，数据以端到端加密形式上传至你所连接的服务器，服务器无法解密内容。",
+  "termsSec2Title": "二、账号与安全",
+  "termsSec2Body": "账号以邮箱注册。主口令是你数据的唯一钥匙：它不离开设备、我们无法找回。若你遗失主口令且没有可用的恢复码，已加密的数据将无法恢复——这是端到端加密的设计结果，请妥善保管口令与恢复码。",
+  "termsSec3Title": "三、你的行为",
+  "termsSec3Body": "你承诺合法使用本服务，不利用其存储、传播违法信息。你对存入的内容及其合法性负责；本应用仅为记录工具。",
+  "termsSec4Title": "四、知识产权",
+  "termsSec4Body": "本软件及相关知识产权归开发者所有。应用中开源部分遵循其各自的开源许可证。你存入的内容归你所有，我们不主张任何权利。",
+  "termsSec5Title": "五、数据与备份",
+  "termsSec5Body": "你的数据归你所有，可随时在应用内导出。我们建议你定期备份。因设备丢失、系统故障或口令遗失导致的数据损失，在法律允许范围内我们不承担责任。",
+  "termsSec6Title": "六、免责声明",
+  "termsSec6Body": "服务按「现状」提供。健康域的记录与提醒仅为信息整理，不构成任何医疗建议或诊断——健康决策请咨询专业医师。在法律允许的最大范围内，我们不对间接损失承担责任。",
+  "termsSec7Title": "七、服务变更与终止",
+  "termsSec7Body": "服务可能随版本迭代调整或终止。如终止官方托管服务，我们将提前通知并提供数据导出途径；你也可随时迁移至自己部署的服务器。",
+  "termsSec8Title": "八、法律适用与联系",
+  "termsSec8Body": "本协议适用中华人民共和国法律。对本协议或服务有任何疑问，请通过 support@abscondix.com 联系我们。",
+  "helpLicenses": "开源许可证",
+  "helpChecking": "正在检查更新…",
+  "iosUpdateHint": "iOS 版暂不支持应用内更新。开发阶段请连接 Mac 重新安装新版；正式上架 App Store 后，将支持通过商店更新。",
+  "iosUpdateGoStore": "前往 App Store 更新",
+  "updStart": "开始下载",
+  "updBrowserDownload": "用浏览器下载",
+  "updLater": "以后再说",
+  "updCancelDl": "取消下载",
+  "updDownloading": "下载中",
+  "updVerifying": "校验中…（SHA256）",
+  "updReady": "下载完成、校验通过，可以安装",
+  "updInstall": "安装",
+  "updNeedGrant": "需要先允许本应用安装未知应用（系统设置，仅授权一次），开启后回来点「安装」",
+  "updGoSettings": "去开启",
+  "updVerifyFail": "安装包校验失败（SHA256 不符），文件已删除，请稍后重试",
+  "updNoSha": "服务器未提供安装包校验值（SHA256），已拒绝安装",
+  "updDownloadFail": "下载失败：{reason}",
+  "@updDownloadFail": {
+    "placeholders": {
+      "reason": {}
+    }
+  },
+  "updWebHint": "已打开浏览器下载，完成后请自行安装",
+  "helpUpdateAvailable": "发现新版本 {version}",
+  "@helpUpdateAvailable": {
+    "placeholders": {
+      "version": {}
+    }
+  },
+  "helpUpdateUpToDate": "已是最新版本（{version}）",
+  "@helpUpdateUpToDate": {
+    "placeholders": {
+      "version": {}
+    }
+  },
+  "helpUpdateNotes": "更新说明",
+  "helpUpdateNoInfo": "暂时无法获取更新信息，请稍后再试",
+  "helpUpdateNoServer": "未配置服务器地址，请先在 管理→账号 完成配置",
+  "helpUpdateFetchFail": "无法从 {base} 获取版本信息，请稍后再试",
+  "@helpUpdateFetchFail": {
+    "placeholders": {
+      "base": {}
+    }
+  },
+  "helpCurrentVersion": "当前版本：{version}",
+  "@helpCurrentVersion": {
+    "placeholders": {
+      "version": {}
+    }
+  },
+  "helpLatestVersion": "最新版本：{version}（安装包）",
+  "helpApkVersion": "安装包版本：{version}",
+  "helpLocalNewer": "当前版本较安装包更新（本地或内测构建，无需下载）",
+  "@helpLatestVersion": {
+    "placeholders": {
+      "version": {}
+    }
+  },
+  "aboutTitle": "关于",
+  "aboutAppName": "Abscondix",
+  "aboutVersion": "版本",
+  "aboutBuild": "构建",
+  "aboutServer": "服务器",
+  "aboutE2ee": "端到端加密",
+  "aboutE2eeOn": "已启用",
+  "aboutE2eeOff": "未启用",
+  "helpDocIntroTitle": "快速上手",
+  "helpDocIntroBody": "打开即用，数据默认只在本机。底部标签：记账 / 物品 / 健康 / 日程 / 管理；右下「＋」直接记一笔，角标可加物品、记健康、建日程。",
+  "helpDocLedgerTitle": "记账",
+  "helpDocLedgerBody": "多账本、两级分类、收入/支出/转账/期初/调整；可导入支付宝/微信/钱迹/随手记/京东账单 CSV，收据可拍照识别。金额精确到分，历史流水只追加不篡改。",
+  "helpDocItemsTitle": "物品",
+  "helpDocItemsBody": "登记实物与虚拟物品：分类树、位置词典、保修与保单提醒、订阅识别；照片端到端加密后随云同步。",
+  "helpDocHealthTitle": "健康档案",
+  "helpDocHealthBody": "记录就诊、体检、用药、指标，支持证件照片与复诊日程联动；首次使用需确认知情同意。",
+  "helpDocScheduleTitle": "日程与提醒",
+  "helpDocScheduleBody": "列表视图（逾期/今日/未来/完成分组）、重复规则、完成打卡；到点推送通知（可选铃声）。",
+  "helpDocVaultTitle": "保险库",
+  "helpDocVaultBody": "保存密码、证件、TOTP 动态码、银行卡、SSH 密钥；TOTP 全程端上计算，密钥不出设备。",
+  "helpDocAccountsTitle": "账户与货币",
+  "helpDocAccountsBody": "管理多账户与币种：转账、余额时点、汇率折算；金额以最小货币单位存储。",
+  "helpDocSyncTitle": "同步与端到端加密",
+  "helpDocSyncBody": "默认离线可用。启用端到端加密后，上传服务器的内容全程密文（服务器看不到明文）；主口令与恢复码请妥善保管，主口令遗忘可用恢复码重设。",
+  "helpDocFamilyTitle": "家庭共享与数据主权",
+  "helpDocFamilyBody": "可创建家庭组，按整域/类别/单条共享账本、物品、日程与照片；导出、导入、回收站、审计在「管理 → 数据管理」。",
+  "helpPrivIntroTitle": "总则",
+  "helpPrivIntroBody": "Abscondix坚持数据最小化与隐私优先：能不采集就不采集，能在本机处理就不出网。",
+  "helpPrivCollectTitle": "我们收集什么",
+  "helpPrivCollectBody": "默认仅在你主动注册并启用同步时，向官方托管服务器上传端到端加密后的密文；服务器无法解密内容。本 App 无第三方统计或广告 SDK。",
+  "helpPrivLocalTitle": "本机数据",
+  "helpPrivLocalBody": "数据保存在本机数据库；开启全库加密后以密文落盘。你可随时在「数据管理」导出或清空。",
+  "helpPrivCloudTitle": "云端与账号",
+  "helpPrivCloudBody": "账号令牌与主口令用于识别账号、解密数据；主口令不离开设备（仅本地派生密钥）。反馈邮件仅在你主动发送时由客服邮箱接收，不经同步服务器。",
+  "helpPrivThirdTitle": "第三方与共享",
+  "helpPrivThirdBody": "不向任何第三方出售或共享你的数据；家庭共享仅限你主动加入的组成员可见。",
+  "helpPrivOcrTitle": "识别质量反馈",
+  "helpPrivOcrBody": "拍照识别在你的设备上完成，识别内容不自动上传。若你主动通过「识别不准？反馈改进」发送反馈邮件，邮件内容（含你附上的单据照片）将由官方读取，仅用于改进识别算法；发送前你可在邮件客户端中查看或删除附件。",
+  "helpPrivRightsTitle": "你的权利",
+  "helpPrivRightsBody": "你可随时导出、修改、删除数据或注销账号（服务器数据一并清除）。",
+  "helpPrivContactTitle": "联系我们",
+  "helpPrivContactBody": "隐私相关问题请通过「反馈」入口联系我们。",
+  "exportRun": "导出",
+  "exportReadyHint": "点击「导出」生成本地文件",
+  "exportDone": "导出完成",
+  "exportFileName": "文件名",
+  "exportFileSize": "大小",
+  "exportRowCount": "行数",
+  "exportSavedTo": "保存位置",
+  "exportJsonNote": "数据包为完整备份：保留全部字段与软删记录，可解压查看或随时在导入页恢复。",
+  "exportCsvNote": "CSV 为便携格式：仅收支流水可回读；转账/调整行仅供对账查看。完整备份请用 JSON。",
+  "exportAuditNote": "本次导出已记入本地审计日志（管理页 → 导出审计）。",
+  "exportAuditTitle": "导出审计",
+  "exportAuditEmpty": "还没有数据出口记录",
+  "exportClearAudit": "清除全部记录",
+  "exportClearConfirm": "清除全部导出审计记录？",
+  "e2eeOn": "已启用",
+  "e2eeEnableBtn": "设置主口令并启用",
+  "e2eeChangePassBtn": "修改口令",
+  "accRecoveryEntry": "恢复码",
+  "accNewDeviceLogin": "新设备登录",
+  "accRecoveryStatus": "恢复码",
+  "accRecoveryOn": "已生成",
+  "accRecoveryOnHint": "已生成，无法查看；点按可重新生成",
+  "accRecoveryCannotView": "恢复码只在生成时显示一次；服务器只保存加密信封，任何设备（包括生成它的设备）之后都无法查看。",
+  "accRecoveryOff": "未生成",
+  "accRecoveryOffHint": "尚未生成恢复码；主口令丢失时将无法找回数据，建议现在生成。",
+  "accRecoveryGenerate": "生成恢复码",
+  "accRecoveryRegenerate": "重新生成恢复码",
+  "accRecoveryRegenConfirm": "重新生成后旧恢复码立即失效，确定继续？",
+  "accRecoveryTitle": "恢复码（请抄写）",
+  "accRecoveryHint": "恢复码只显示一次，请抄写并妥善保管；主口令丢失时可用它找回数据。",
+  "accRecoveryCopy": "复制",
+  "accRecoveryCopied": "已复制",
+  "accRecoveryDone": "我已抄录",
+  "accRecoveryVerify": "验证抄录",
+  "accRecoveryVerifyTitle": "验证恢复码",
+  "accRecoveryVerifyHint": "按顺序重新输入 12 个词；可选，仅用于确认抄录无误。",
+  "accRecoveryVerifyOk": "恢复码验证通过",
+  "accRecoveryVerifyFail": "恢复码不一致，请检查后重试",
+  "accRecoveryUse": "用恢复码恢复",
+  "accRecoveryUseHint": "输入 12 个词，然后设置新主口令。",
+  "accRecoveryCodeLabel": "恢复码（12 词）",
+  "accRecoveryNewPass": "新主口令（至少 8 字符）",
+  "accRecoveryNewPassConfirm": "确认新主口令",
+  "accRecoveryPassMismatch": "两次输入的主口令不一致",
+  "accRecoveryRestored": "恢复成功，已设置新主口令",
+  "accRecoveryNeedPass": "输入当前主口令以生成恢复码",
+  "accRecoveryUploadWarn": "恢复码未上传 server，请在账号页重试",
+  "e2eePassLabel": "主口令（至少 8 字符）",
+  "e2eeNewPassLabel": "新口令（至少 8 字符）",
+  "e2eeOldPassLabel": "当前口令",
+  "e2eePassConfirmLabel": "再输一遍确认",
+  "e2eeEnableDesc": "启用后，服务器只保存密文与同步元数据（时间/软删标记），看不到任何数据内容。启用后自动生成 12 词恢复码，请抄写保存；主口令丢失可用恢复码重设。",
+  "e2eePassChanged": "口令已修改（数据未重加密，信封重包裹）",
+  "syncE2eeKeyMissing": "加密未就绪，请先恢复主口令",
+  "syncPlaintextDisabled": "明文同步已关闭：请先在下方「端到端加密」启用主口令，再同步（数据将端到端加密）",
+  "bkNeedKeyTitle": "恢复加密",
+  "bkNeedKeyBody": "解密云备份需要主口令（口令只在本机使用，不会上传）。",
+  "manageGroupLedger": "记账",
+  "dataImportTitle": "导入",
+  "dataImportTile": "导入数据",
+  "dataImportSub": "Abscondix 数据库（JSON/ZIP/XLSX）——备份恢复与迁移",
+  "dataExportTitle": "导出",
+  "accQuotaManage": "会员配额",
+  "accStatusServer": "服务器",
+  "accStatusUser": "用户",
+  "accStatusSync": "同步",
+  "accStatusE2ee": "加密",
+  "accE2eeMismatch": "部分加密数据无法解开",
+  "accE2eeMismatchHint": "本机解不开服务器上的 {n} 行数据，两种可能：① 这台设备是新设备、或你在其他设备改过主口令——点下方「输入主口令解锁」即可修复；② 这些是用更早主口令加密的旧数据——任何口令都解不开（数据本身无异常，其余数据不受影响），可点「忽略旧数据」不再提示。",
+  "@accE2eeMismatchHint": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "accE2eeRecoverBtn": "输入主口令解锁",
+  "accE2eeRecoverTitle": "输入主口令",
+  "accE2eeRecoverHint": "输入本账号的主口令（首次启用加密时设置的那个）。输入后本机会重新生成解密密钥；本机原有密钥解不开时，自动改用服务器上保存的密钥封包。",
+  "accE2eeRecoverDone": "已解锁，正在同步…",
+  "accStatusTier": "档位",
+  "accStatusUsage": "总用量",
+  "accStatusQuota": "配额",
+  "entQuotaUnlimited": "不限",
+  "entQuotaGb": "{gb} GB",
+  "@entQuotaGb": {
+    "placeholders": {
+      "gb": {}
+    }
+  },
+  "e2eeEnabledToast": "端到端加密已启用",
+  "entSection": "会员与配额",
+  "entTierFree": "免费版",
+  "entTierPro": "Pro",
+  "entTierFounder": "创始会员",
+  "entQuotaLabel": "存储容量：{gb} GB",
+  "@entQuotaLabel": {
+    "placeholders": {
+      "gb": {}
+    }
+  },
+  "entRestore": "恢复购买",
+  "entReceiptLabel": "官网收据（base64 票据）",
+  "entRestored": "已恢复",
+  "entEditQuota": "调整配额",
+  "entEditQuotaHint": "设置自己的存储容量上限（整数 GB；留空取消）。密文、照片与云备份合并计量。",
+  "entQuotaGbLabel": "配额（GB）",
+  "entQuotaReset": "恢复默认",
+  "entPrivacyPromise": "导出、加密、删除永远免费——隐私本体不进任何付费墙。",
+  "bkSection": "云备份（E2EE）",
+  "bkAuto": "自动备份（每天一次，启动时检查）",
+  "bkNever": "从未备份",
+  "bkLast": "上次备份：{time}",
+  "@bkLast": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "bkBackupNow": "立即备份",
+  "bkRestore": "从备份恢复…",
+  "bkPrivacyNote": "备份以端到端加密上传，服务器只见密文；恢复永不限配额。",
+  "bkDone": "备份完成：{kb} KB（清理旧版本 {pruned} 份）",
+  "@bkDone": {
+    "placeholders": {
+      "kb": {},
+      "pruned": {}
+    }
+  },
+  "bkQuotaTitle": "存储容量已满",
+  "bkQuotaBody": "配额 {quota} GB，已用 {used} GB（密文/照片/备份合并计量）。升级档位或在会员中调整自设上限。",
+  "@bkQuotaBody": {
+    "placeholders": {
+      "quota": {},
+      "used": {}
+    }
+  },
+  "bkQuotaGoEnt": "去会员与配额",
+  "bkNoVersions": "服务器上还没有备份版本",
+  "bkPickVersion": "选择要恢复的版本",
+  "bkRestoreConfirmTitle": "恢复备份？",
+  "bkRestoreConfirmBody": "备份内容将合并进本地库（不删除现有数据；同名以更新时间新者胜）。",
+  "bkRestored": "恢复完成：新增/更新 {n} 行",
+  "@bkRestored": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "pvSection": "隐私防线",
+  "pvBreachTitle": "邮箱泄露查询（HIBP）",
+  "pvBreachDesc": "泄露查询直连 haveibeenpwned.com（BYOK：使用你自己的 API key），Abscondix服务器不经手。查询由你手动触发，无后台轮询。",
+  "pvKeyOn": "已配置 API key（查询直连 HIBP）",
+  "pvKeyOff": "未配置 HIBP API key——泄露查询不可用",
+  "pvKeyLabel": "HIBP API key",
+  "pvKeySave": "保存",
+  "pvKeyClear": "清除",
+  "pvKeyHint": "key 在 haveibeenpwned.com/API/Key 申请（订阅 $3.95/月起）；只存本机安全存储，查询从本设备直发 HIBP。",
+  "pvNoKey": "未配置 HIBP API key——请先在上方填入自有 key（申请指引见说明）",
+  "pvBreachMissingNoKey": "本分未含泄露面（未配置 HIBP key）——配置后查询即可计入。",
+  "pvNotChecked": "未检查——点击行开始",
+  "pvBreachCount": "出现于 {n} 次数据泄露",
+  "@pvBreachCount": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "pvAddEmailLabel": "添加邮箱",
+  "pvAdd": "添加",
+  "pvCheckAll": "检查全部邮箱",
+  "pvCheckFailed": "查询失败：{msg}",
+  "@pvCheckFailed": {
+    "placeholders": {
+      "msg": {}
+    }
+  },
+  "pvQuizTitle": "防护自评",
+  "pvQAuthCount": "活跃的第三方授权数量（App/网站/设备）",
+  "pvQDeviceLevel": "设备权限检查习惯",
+  "pvDevLevel0": "从不检查",
+  "pvDevLevel1": "偶尔检查",
+  "pvDevLevel2": "出问题才检查",
+  "pvDevLevel3": "定期检查权限",
+  "pvQEmail2fa": "主邮箱已开启两步验证",
+  "pvQPasswordManager": "使用密码管理器",
+  "pvQAutolock": "设备自动锁屏已开启",
+  "pvQBackupHabit": "有定期备份习惯",
+  "pvQPublicWifi": "公共 WiFi 上谨慎处理敏感操作",
+  "pvQBonus": "Abscondix之外还有数据备份副本（+5）",
+  "pvCompute": "计算隐私评分",
+  "pvGradeExcellent": "优秀",
+  "pvGradeGood": "良好",
+  "pvGradePass": "及格",
+  "pvGradeRisk": "风险",
+  "pvCompare": "上次 {last} 分 → 本次 {now} 分",
+  "@pvCompare": {
+    "placeholders": {
+      "last": {},
+      "now": {}
+    }
+  },
+  "pvMissing": "本次未含：{dims}（其余维度权重已归一化）",
+  "@pvMissing": {
+    "placeholders": {
+      "dims": {}
+    }
+  },
+  "pvDimBreach": "泄露面",
+  "pvDimAuth": "授权面",
+  "pvDimDevice": "设备面",
+  "pvDimBehavior": "行为面",
+  "pvRBreaches": "邮箱出现在泄露库",
+  "pvRHighRisk": "含高危平台泄露",
+  "pvRAuth": "活跃授权过多",
+  "pvRDevice": "权限检查习惯不足",
+  "pvShareHint": "截图分享你的隐私评分",
+  "importBill": "导入数据（账单/Abscondix数据库）",
+  "language": "语言",
+  "layoutLockedItem": "必选项",
+  "bellPreview": "试听",
+  "signOutTitle": "退出登录",
+  "signOutConfirm": "退出登录会先与服务器确认同步状态：已同步则删除本机全部数据（服务器副本保留）；未同步可选择先锁定或仍退出（丢失未同步数据）。",
+  "signOutSyncChecking": "正在与服务器确认同步状态…",
+  "signOutWipeConfirm": "数据已同步到服务器。退出将删除本机全部数据（服务器副本保留）。在此设备重新使用需登录并同步。确定退出？",
+  "signOutUnsyncedBody": "有数据尚未同步到服务器（同步失败或照片未传完）。现在退出将永久丢失这些数据。可以先锁定，待同步完成后再退出。",
+  "signOutNoServerBody": "未配置同步服务器，本机数据没有云端副本。现在退出将永久丢失全部数据。可以先锁定，配置同步后再退出。",
+  "signOutLockBtn": "先锁定（保留数据）",
+  "signOutLockedToast": "已锁定，数据保留；下次同步成功后可再退出",
+  "signOutExitAnywayBtn": "仍要退出（丢失未同步数据）",
+  "signOutLoseConfirm": "未同步的数据将永久丢失且无法恢复。确定仍要退出？",
+  "gateRecoverWithCode": "用恢复码解锁（忘记主口令时）",
+  "accRecoveryVerifyFailRetryTitle": "验证未通过",
+  "accRecoveryVerifyFailRetry": "恢复码不一致——可能是抄录有误。要再显示一次核对吗？",
+  "accRecoveryVerifyReshow": "重新显示",
+  "screenshotAllowTitle": "允许截屏",
+  "screenshotAllowSub": "默认关闭：Android 截屏录屏被屏蔽；iOS 录屏时显示遮罩。开启后内容可被截取/录制（保险库明文期间仍强制屏蔽）。",
+  "accSwitchUseRecovery": "忘记主口令？用恢复码恢复",
+  "accSwitchNeedUrlToken": "恢复码路径需先填写服务器地址与账号令牌",
+  "accSwitchRecovered": "已用恢复码恢复并设置新主口令",
+  "screenCaptureMask": "屏幕录制中——内容已隐藏保护，停止录屏后自动恢复",
+  "wipeLocalTitle": "恢复出厂",
+  "wipeLocalDone": "已恢复出厂状态",
+  "wipeInProgress": "正在清除本机数据，请稍候…",
+  "wipeFailed": "清除失败：{e}\n请重试（不会保留部分状态）",
+  "@wipeFailed": {
+    "placeholders": {
+      "e": {}
+    }
+  },
+  "wipeLocalFailed": "恢复出厂失败：{err}",
+  "regPartialTitle": "账号已创建，加密未启用",
+  "regPartialBody": "注册未完成：{err}\n\n你的账号已创建（令牌已保存），但端到端加密未启用。请在账号管理中点「设置主口令并启用」完成启用后再使用；在完成前，设备迁移二维码不可用。",
+  "@regPartialBody": {
+    "placeholders": {
+      "err": {}
+    }
+  },
+  "cfgQrNeedE2ee": "加密未启用，迁移二维码不可用——请先在「设置主口令并启用」完成启用",
+  "@wipeLocalFailed": {
+    "placeholders": {
+      "err": {}
+    }
+  },
+  "layoutUseDefault": "默认布局",
+  "catTabExamKinds": "检查种类",
+  "catTabMetricKinds": "指标种类",
+  "kindListAdd": "新建种类",
+  "kindRemoveTitle": "删除种类",
+  "kindDeleteAction": "删除",
+  "@multiAdminDisableConfirm": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "@multiAdminRowsQuota": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "@multiAdminBlobQuota": {
+    "placeholders": {
+      "mb": {}
+    }
+  },
+  "@multiAdminInviteMeta": {
+    "placeholders": {
+      "used": {},
+      "max": {},
+      "date": {}
+    }
+  },
+  "@multiAdminRevokeConfirm": {
+    "placeholders": {
+      "code": {}
+    }
+  },
+  "@multiAdminUsedUnlimited": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "@multiAdminUsedQuota": {
+    "placeholders": {
+      "used": {},
+      "max": {}
+    }
+  },
+  "kindRemoveConfirm": "删除后表单下拉不再出现该选项；历史记录仍显示原值。确定删除？",
+  "kindListHint": "种类字典（跨端同步）：新增后即可在对应表单下拉选择。",
+  "kindIdSubtitle": "标识 {id}（重命名不影响已存记录）",
+  "kindNewNameLabel": "新名称",
+  "catTabLocations": "位置",
+  "locAddRoom": "新建房间",
+  "locAddSpot": "新建收纳建议",
+  "locAddSpotOf": "在「{room}」下新建收纳",
+  "locRemoveRoom": "删除房间",
+  "locRemoveRoomConfirm": "删除房间「{room}」将同时移除其全部收纳建议（不影响已录入物品的位置值）。确定？",
+  "locRemoveSpot": "删除收纳建议",
+  "locRemoveSpotConfirm": "删除收纳建议「{spot}」？（不影响已录入物品的位置值）",
+  "locDictHint": "位置词典（两级建议）：仅用于表单建议与级联，删除不影响已录入物品。",
+  "@locAddSpotOf": {
+    "placeholders": {
+      "room": {}
+    }
+  },
+  "@locRemoveRoomConfirm": {
+    "placeholders": {
+      "room": {}
+    }
+  },
+  "@locRemoveSpotConfirm": {
+    "placeholders": {
+      "spot": {}
+    }
+  },
+  "@kindIdSubtitle": {
+    "placeholders": {
+      "id": {}
+    }
+  },
+  "appLockedHint": "已锁定——输入主口令解锁全部数据",
+  "appUnlock": "解锁",
+  "newCategoryInline": "新建类别",
+  "themeTitle": "主题",
+  "themeAuto": "跟随系统",
+  "themeClassic": "经典暗",
+  "themeLight": "明亮",
+  "themeInk": "墨韵",
+  "themeCeladon": "青瓷",
+  "bellSwitchTitle": "提醒铃声",
+  "bellSwitchSubtitle": "到点响铃，点通知或打开应用停止（走系统闹钟声音流）",
+  "followSystem": "跟随系统",
+  "notTranslated": "暂未翻译",
+  "@resetPresetsDone": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "sectionAccounts": "账户",
+  "accountNew": "新建账户",
+  "accountEdit": "编辑账户",
+  "accountName": "账户名称",
+  "kindSavings": "储蓄",
+  "kindCredit": "信用卡",
+  "kindVirtualWallet": "虚拟钱包",
+  "accountCurrency": "币种",
+  "accountInstitution": "机构（可选）",
+  "initialBalance": "期初余额（元，可为负）",
+  "targetBalance": "目标余额（差值将记为一条调整明细）",
+  "accBalanceInvalid": "余额格式不正确（可为负数，最多两位小数）",
+  "accountDeleteTitle": "删除账户",
+  "accountDeleteConfirm": "确定删除「{name}」？\n其历史交易保留（账户字段清空），期初流水一并移除。",
+  "@accountDeleteConfirm": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "toastAccountNameRequired": "账户名不能为空",
+  "setInitialBalance": "期初余额",
+  "accountPicker": "账户",
+  "uncategorizedFunds": "未分类资金",
+  "transferTab": "转账",
+  "transferFromAmount": "转出金额（{symbol}）*",
+  "initialBalanceRow": "期初余额",
+  "balanceAdjustRow": "余额调整",
+  "balanceInline": "余额 {amount}",
+  "@balanceInline": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "transferToLine": "转账至 {name}",
+  "@transferToLine": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "rateInvalid": "汇率无效（需为正数）",
+  "transferRateLabel": "汇率（1 {from} = {to}）",
+  "@transferRateLabel": {
+    "placeholders": {
+      "from": {},
+      "to": {}
+    }
+  },
+  "transferRateHint": "有当日汇率时自动填入，可手动调整",
+  "transferReceiveEstimate": "到账约 {symbol}{amount}",
+  "@transferReceiveEstimate": {
+    "placeholders": {
+      "symbol": {},
+      "amount": {}
+    }
+  },
+  "@transferFromAmount": {
+    "placeholders": {
+      "symbol": {}
+    }
+  },
+  "transferFrom": "转出账户",
+  "transferTo": "转入账户",
+  "@transferAmount": {
+    "placeholders": {
+      "symbol": {}
+    }
+  },
+  "transferSameAccount": "转出与转入不能是同一账户",
+  "transferDone": "已生成密文包：{filename}",
+  "emptyMonth": "本月还没有记录，点 + 记一笔",
+  "amountInvalid": "金额无效（最多两位小数）",
+  "pickCategoryFirst": "请选择分类",
+  "amountLabel": "金额（元）",
+  "noteOptional": "备注（可选）",
+  "today": "今天",
+  "save": "保存",
+  "yearLabel": "{year} 年",
+  "@yearLabel": {
+    "placeholders": {
+      "year": {}
+    }
+  },
+  "balance": "结余",
+  "ledgerSummaryIncome": "收入",
+  "ledgerSummaryExpense": "支出",
+  "ledgerHeroSub": "{month} · {book} · {count} 个账本",
+  "@ledgerHeroSub": {
+    "placeholders": {
+      "month": {},
+      "book": {},
+      "count": {}
+    }
+  },
+  "ledgerDomainSettings": "记账设置",
+  "ledgerBookAll": "全部",
+  "ledgerDomainBooks": "账本·账户·分类",
+  "ledgerDomainBooksSub": "管理账本、资金账户与分类",
+  "itemsSegVault": "保险库 {n}",
+  "@itemsSegVault": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "itemsDomainSettings": "物品设置",
+  "itemsDomainCats": "物品分类与位置",
+  "itemsDomainCatsSub": "管理物品分类与位置词典",
+  "todayHeroTitle": "今天",
+  "todayHeroSub": "{date} · {n} 件要务 · {m} 件待跟进",
+  "@todayHeroSub": {
+    "placeholders": {
+      "date": {},
+      "n": {},
+      "m": {}
+    }
+  },
+  "todayDigestExpense": "本月支出 {amount}",
+  "todayTodoSummary": "今日待办 {n} 件（逾期 {m}）",
+  "@todayTodoSummary": {
+    "placeholders": {
+      "n": {
+        "type": "num"
+      },
+      "m": {
+        "type": "num"
+      }
+    }
+  },
+  "todayViewAll": "看全部（日程）",
+  "@todayDigestExpense": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "todayDigestRemind": "{n} 件物品到期提醒",
+  "@todayDigestRemind": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "segChecklist": "清单",
+  "segForget": "健忘",
+  "paletteSearchBtn": "搜索",
+  "paletteRecordGroup": "数据",
+  "paletteRecordSub": "记录",
+  "setGroupAccountData": "账号与数据",
+  "setGroupMe": "账户",
+  "setGroupMyData": "数据",
+  "accDangerZone": "危险区",
+  "autoLockTitle": "自动锁定",
+  "autoLockEnable": "自动锁定",
+  "autoLockOnPause": "退出应用时锁定",
+  "autoLockOnSystemLock": "系统锁屏时锁定",
+  "autoLockIdleLabel": "闲置时自动锁定（应用在前台但长时间无操作）",
+  "autoLockIdleNever": "永不",
+  "autoLockIdleMinutes": "{n} 分钟",
+  "@autoLockIdleMinutes": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "autoLockIdleCustom": "自定义",
+  "autoLockIdleMinUnit": "分钟",
+  "bioUnlockTitle": "生物识别快速解锁",
+  "bioUnlockSub": "用指纹/面容代替主口令解锁（仅存解锁密钥，不存主口令）",
+  "bioUnlockNoLockHint": "当前未启用任何自动锁定（永不锁定），无需快速解锁",  "bioUnlockEnableTitle": "启用生物识别解锁",
+  "categoryPickerTitle": "选择分类",
+  "memberPicker": "成员",
+  "memberPickerNone": "不指定",
+  "memberNameLabel": "成员名",  "bioUnlockEnableBody": "启用前请先输入主口令核对——本机安全存储只保存解锁密钥（不是主口令本身），生物识别验证通过后即用它快速解锁。",
+  "seedResetTitle": "重建预置数据",
+  "seedResetSub": "按当前语言重建预置账本/分类/成员名（自建数据不受影响）",
+  "seedResetConfirm": "预置账本/分类/成员将重置为当前语言的名称（改过名的预置项与自建数据不动）。继续？",
+  "seedResetDone": "已重建 {n} 项预置数据",
+  "@seedResetDone": {
+    "placeholders": {
+      "n": {}
+    }
+  },  "bioUnlockAuthReason": "验证生物识别以启用快速解锁",
+  "bioUnlockOn": "生物识别解锁已启用",
+  "bioUnlockBtn": "用生物识别解锁",
+  "bioUnlockNotAvail": "本机不支持生物识别",
+  "itemsSegVaultPlain": "保险库",
+  "setGroupSafety": "应急与安全",
+  "setGroupLook": "个性化",
+  "setGroupAbout": "帮助中心",
+  "setGroupSecurity": "安全与行为",
+  "setGroupSmart": "智能",
+  "setGroupSub": "订阅",
+  "setFabPos": "新增按钮位置",
+  "setFabLeft": "左下",
+  "setFabLeftHint": "开启后\"新增\"按钮移到左下角（左利手）",
+  "privacySectionName": "隐私",
+  "healthDomainCats": "健康种类",
+  "itemStatusInPlace": "在库",
+  "itemStatusField": "状态",
+  "itemStatusLentOut": "借出中",
+  "itemStatusTransferred": "已转移",
+  "itemStatusConfiscated": "被没收",
+  "itemStatusLost": "丢失",
+  "itemStatusDiscarded": "已报废",
+  "itemStatusConsumed": "已消耗",
+  "itemStatusSold": "已售出",
+  "itemEventLend": "借出",
+  "itemEventReturn": "归还",
+  "itemEventTransfer": "转移",
+  "itemEventConfiscate": "没收",
+  "itemEventLose": "报失",
+  "itemEventDiscard": "报废",
+  "itemEventConsume": "消耗",
+  "itemEventSell": "出售",
+  "itemEventNote": "备注",
+  "reminderWarranty": "保修到期",
+  "reminderValid": "有效期",
+  "reminderReturnDue": "约定归还",
+  "reminderTrial": "退货试用",
+  "reminderPremium": "自动续费将至",
+  "reminderGrace": "已过期·请确认扣款",
+  "reminderClaim": "理赔报案时效",
+  "warrantyFilterLabel": "保修",
+  "warrantyAll": "全部物品",
+  "warrantyIn": "保修中",
+  "warrantyExpiring": "即将过保",
+  "warrantyExpired": "已过保",
+  "warrantyLeft": "保修剩 {n} 天",
+  "warrantyExpiredAgo": "已过保 {n} 天",
+  "subTitle": "订阅管理",
+  "subMonthlyTotal": "月均支出",
+  "subYearlyTotal": "年均支出",
+  "subCycleMonthly": "每月",
+  "subCycleQuarterly": "每季",
+  "subCycleYearly": "每年",
+  "subLastCharge": "上次 {date}",
+  "subNextExpected": "预计下次 {date}",
+  "subChargeCount": "{n} 笔",
+  "subEmpty": "未识别到周期扣款",
+  "subEmptyHint": "识别依据：同一备注+同一金额的支出出现至少 2 次且间隔稳定。记账时在备注写清收款方（如「某视频会员」），识别更准。",
+  "subToItem": "转为订阅物品",
+  "subIgnore": "忽略",
+  "subCreated": "已创建订阅物品（续费提醒已生效）",
+  "subEntryTooltip": "订阅管理",
+  "@subLastCharge": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "@subNextExpected": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "@subChargeCount": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "@warrantyLeft": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "@warrantyExpiredAgo": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "kindPhysical": "实物",
+  "kindVirtual": "虚拟",
+  "itemsTitle": "物品",
+  "filterAll": "全部",
+  "showTerminal": "显示已流转（转移/报废等）",
+  "hideTerminal": "隐藏已流转",
+  "itemsEmpty": "暂无物品，点 + 新增",
+  "filterCategory": "分类",
+  "filterAllCategories": "全部分类",
+  "filterStatus": "状态",
+  "filterAllStatuses": "全部状态",
+  "menuReturn": "归还",
+  "menuGiveAway": "转移（送人）",
+  "menuReportLost": "报失",
+  "menuDiscard": "报废",
+  "menuRestore": "恢复为在库",
+  "menuAddNote": "记备注",
+  "menuHistory": "事件历史",
+  "restoreConfirm": "「{name}」当前为{status}，恢复后回到主列表，原事件历史保留并自动记一条恢复备注。",
+  "@restoreConfirm": {
+    "placeholders": {
+      "name": {},
+      "status": {}
+    }
+  },
+  "restoreDone": "已恢复",
+  "daysOverdue": "已逾期 {n} 天",
+  "@daysOverdue": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "dueToday": "今天到期",
+  "daysLeft": "剩 {n} 天",
+  "@daysLeft": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "itemNew": "新增物品",
+  "itemEdit": "编辑物品",
+  "kindHint": "新种类先到 管理页→物品分类 建树",
+  "fieldName": "名称",
+  "fieldCategory": "分类",
+  "fieldQuantity": "数量",
+  "fieldPrice": "价格(元)",
+  "fieldReturnDays": "退货/试用(天)",
+  "fieldAcquiredDate": "购入日期",
+  "fieldLocationRoom": "位置·在哪",
+  "fieldLocationSpot": "位置·放哪",
+  "suggestionsHint": "点选填入 · 长按删除预置",
+  "noMatchHint": "无匹配预置，直接输入即可（保存后自动记住）",
+  "removeRoomConfirm": "删除「{name}」建议？",
+  "@removeRoomConfirm": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "removeRoomImpact": "其关联的「放哪」建议将一并删除。仅影响输入建议，不动已录入物品。",
+  "removeSpotConfirm": "删除「{name}」建议？",
+  "@removeSpotConfirm": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "removeSpotImpact": "仅影响「{room}」下的输入建议，不动已录入物品。",
+  "@removeSpotImpact": {
+    "placeholders": {
+      "room": {}
+    }
+  },
+  "pickRoomFirst": "先在左边选/填「在哪」，「放哪」建议按其给出",
+  "fieldWarranty": "保修到期",
+  "photoSectionTitle": "照片",
+  "photoAdd": "添加",
+  "photoMissing": "照片不在本机",
+  "photoMissingHint": "照片已加密同步；此照片尚未到达本机，可在添加它的设备上同步后再试",
+  "photoPreviewTitle": "照片",
+  "photoDelete": "删除照片",
+  "photoDeleteTitle": "删除照片",
+  "photoDeleteConfirm": "确定删除这张照片？删除后条目缩略图一并消失。",
+  "photoFileMissing": "照片不在本机，云端也未取到（已在云端密文通道尝试拉取；请在添加它的设备上同步后再试）",
+  "fieldIssuer": "发卡方",
+  "fieldValidUntil": "有效期至",
+  "unlimited": "无期限",
+  "unlimitedLabel": "无期限（长期）",
+  "unset": "未设置",
+  "fieldWebsite": "网址",
+  "websiteHint": "如 www.iqiyi.com",
+  "fieldAccountRef": "关联账号",
+  "accountRefHint": "用户名/绑定手机/邮箱（密码一律不存，用密码管理器）",
+  "fieldBalance": "面值/余额(元)",
+  "autoRenew": "自动续费",
+  "toastNameRequired": "名称不能为空",
+  "toastCategoryRequired": "请选择分类",
+  "toastPriceInvalid": "价格格式无效（最多两位小数）",
+  "toastBalanceInvalid": "余额格式无效",
+  "btnUpdate": "更新",
+  "deleteItem": "删除",
+  "deleteItemTitle": "删除物品",
+  "deleteItemConfirm": "确定删除「{name}」？\n删除后从列表消失（历史事件保留在库中）。",
+  "@deleteItemConfirm": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "recordEventTitle": "{name} · 记事件",
+  "@recordEventTitle": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "eventTypeLabel": "事件类型",
+  "eventOther": "其他（自定义）",
+  "customTypeLabel": "自定义类型",
+  "customTypeHint": "如 维修 / 送洗",
+  "eventDateLabel": "事件日期",
+  "counterpartyLabel": "相关人",
+  "counterpartyRequired": "相关人",
+  "counterpartyHint": "借给谁 / 转给谁 / 被谁没收",
+  "expectedReturnLabel": "约定归还日",
+  "toastTypeRequired": "请选择或填写事件类型",
+  "toastCounterpartyRequired": "请填写相关人（借给谁/转给谁/被谁没收）",
+  "toastReturnDateRequired": "请选择约定归还日",
+  "btnRecord": "记录",
+  "noteLabel": "备注",
+  "itemCategoriesTitle": "物品分类",
+  "newKind": "新种类",
+  "categoryWithCount": "{name}（{n}）",
+  "@categoryWithCount": {
+    "placeholders": {
+      "name": {},
+      "n": {}
+    }
+  },
+  "newTopCategoryKind": "新建一级分类（{kind}）",
+  "@newTopCategoryKind": {
+    "placeholders": {
+      "kind": {}
+    }
+  },
+  "newKindTitle": "新种类名称",
+  "disableKeepHistoryItems": "停用（历史物品保留）",
+  "defaultCategoryName": "其他",
+  "eventsHistoryTitle": "事件历史 · {name}",
+  "@eventsHistoryTitle": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "noEvents": "暂无事件",
+  "loadFailed": "读取失败：{e}",
+  "@loadFailed": {
+    "placeholders": {
+      "e": {}
+    }
+  },
+  "expectedReturnOn": "约定 {date} 归还",
+  "@expectedReturnOn": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "cfgShowQr": "设备迁移二维码",
+  "cfgQrNeedSaved": "请先填好服务器地址与访问令牌",
+  "cfgQrHint": "对方扫码（或手输下方 8 位配对码）后输入主口令即可登录；配对码 10 分钟内有效、一次性使用",
+  "cfgQrInvalid": "不是有效的配置码",
+  "cfgQrExpiry": "有效期至 {t}（一次性，过期重新生成）",
+  "@cfgQrExpiry": {
+    "placeholders": {
+      "t": {}
+    }
+  },
+  "cfgQrLegacyHint": "旧版配置码（携带凭据）已导入——建议改用新配对码迁移（可独立识别设备）",
+  "cfgQrImported": "已填入，核对无误后点「保存配置」",
+  "cfgQrScanHint": "对准另一台设备上显示的配置二维码",
+  "scanCameraFailed": "相机初始化失败：{detail}",
+  "@scanCameraFailed": {
+    "placeholders": {
+      "detail": {}
+    }
+  },
+  "syncSaved": "已保存",
+  "syncUnsaved": "未保存",
+  "syncNow": "立即同步",
+  "syncNever": "未同步",
+  "syncSyncing": "同步中…",
+  "syncNotConfigured": "未配置服务器",
+  "syncOk": "成功：上行 {pushed} / 下行 {pulled}",
+  "@syncOk": {
+    "placeholders": {
+      "pushed": {},
+      "pulled": {}
+    }
+  },
+  "syncFailed": "失败：{error}",
+  "@syncFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importTitle": "导入账单",
+  "csvFileLabel": "CSV 账单",
+  "pickCsv": "选择 CSV 账单文件",
+  "repick": "重新选择文件",
+  "importHint": "支持支付宝 / 微信 / 钱迹 / 随手记 / 京东金融导出的 CSV（GBK 与 UTF-8 编码均可）。\n退款、待确认、转账、不计收支等行会自动跳过；重复导入同文件提示 0 新增。",
+  "importUnrecognized": "无法识别账单格式：未找到已支持的来源表头特征。\n当前支持：支付宝 / 微信 / 钱迹 / 随手记 / 京东金融。\n请确认导出的是原始 CSV（不要用 Excel 另存）。",
+  "readFileFailed": "读取文件失败：{e}",
+  "@readFileFailed": {
+    "placeholders": {
+      "e": {}
+    }
+  },
+  "noBook": "没有可用账本，先在管理页新建账本",
+  "missingCategory": "还有 {n} 笔未选分类（未命中默认映射），请逐条选择或改用其他分类。",
+  "@missingCategory": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "confirmImport": "确认导入",
+  "importDone": "导入完成：新增 {added} 笔，重复跳过 {dup} 笔，无效跳过 {invalid} 笔",
+  "@importDone": {
+    "placeholders": {
+      "added": {},
+      "dup": {},
+      "invalid": {}
+    }
+  },
+  "summarySource": "来源：{src}",
+  "@summarySource": {
+    "placeholders": {
+      "src": {}
+    }
+  },
+  "summaryImportable": "可导入 {n} 笔",
+  "@summaryImportable": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "summaryDup": "重复 {n} 笔",
+  "@summaryDup": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "summaryNoMap": "待选分类 {n} 笔",
+  "@summaryNoMap": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "summarySkipped": "自动跳过 {n} 笔（退款/待确认/不计收支等）",
+  "@summarySkipped": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "noCategoryLabel": "未选分类",
+  "skipPrefix": "跳过：{reason}",
+  "@skipPrefix": {
+    "placeholders": {
+      "reason": {}
+    }
+  },
+  "dupRow": "重复（已存在同指纹记录）",
+  "suspectedDup": "疑似重复：时间金额与已有记录相同（备注不同）——若为同一笔请取消导入",
+  "txnDetailTitle": "流水详情",
+  "detailKind": "类型",
+  "detailCategory": "分类",
+  "detailAmount": "金额",
+  "detailAccount": "账户",
+  "detailBalanceAfter": "扣后余额",
+  "detailTransferTo": "转入账户",
+  "detailReceived": "到账",
+  "detailRate": "汇率",
+  "rateOneTo": "1 {from} = {rate} {to}",
+  "@rateOneTo": {
+    "placeholders": {
+      "from": {},
+      "rate": {},
+      "to": {}
+    }
+  },
+  "detailCurrency": "币种",
+  "detailNote": "备注",
+  "detailTags": "标签",
+  "detailOccurredAt": "发生时间",
+  "detailCreatedAt": "记录时间",
+  "detailUuid": "流水号",
+  "noNote": "无备注",
+  "kindTransferRow": "转账",
+  "detailDelete": "删除此笔流水",
+  "currentBalanceLabel": "当前余额",
+  "accountTxns": "逐笔流水",
+  "accountTxnsEmpty": "暂无流水",
+  "fromAccountLine": "来自 {name}",
+  "@fromAccountLine": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "trashTitle": "回收站",
+  "trashScopeLedger": "记账回收站",
+  "trashScopeItems": "物品回收站",
+  "trashScopeHealth": "健康回收站",
+  "trashScopeToday": "事务回收站",
+  "trashEmpty": "回收站是空的",
+  "addFirstTxn": "记第一笔",
+  "trashCount": "{n} 条已删记录",
+  "@trashCount": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "trashSub": "删除的记录都在这里，可随时恢复",
+  "restore": "恢复",
+  "movedToTrash": "已移入回收站",
+  "selectionCount": "已选 {n} 条",
+  "@selectionCount": {
+    "placeholders": {
+      "n": {
+        "type": "num"
+      }
+    }
+  },
+  "selectionAll": "全选",
+  "deletedAtLine": "删除于 {time}",
+  "@deletedAtLine": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "trashTabDeleted": "已删除",
+  "trashTabConflicts": "冲突历史",
+  "conflictEmpty": "暂无冲突记录",
+  "conflictSub": "同步冲突时被覆盖的旧版本在此保留 30 天，可找回",
+  "conflictLine": "{loser} 的版本 · 覆盖于 {winner}",
+  "@conflictLine": {
+    "placeholders": {
+      "loser": {},
+      "winner": {}
+    }
+  },
+  "healthEmpty": "还没有就诊记录",
+  "healthAdd": "新增就诊",
+  "healthEdit": "编辑就诊",
+  "healthDatePick": "就诊日期 {date}",
+  "@healthDatePick": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "healthOrg": "医疗机构",
+  "healthDepartment": "科室",
+  "healthDoctor": "医生",
+  "healthChiefComplaint": "主诉",
+  "healthDiagnosis": "诊断（医生原话，手动录入）",
+  "healthTreatment": "处置/用药摘要",
+  "healthFollowupPick": "复诊日期（可选）",
+  "healthFollowupOn": "复诊 {date}",
+  "@healthFollowupOn": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "healthFollowupClear": "清除复诊日期",
+  "healthNote": "备注",
+  "healthVisitFallback": "就诊",
+  "healthFollowupGen": "生成复诊日程",
+  "healthFollowupDone": "复诊日程已生成",
+  "healthFollowupSchTitle": "复诊：{where}",
+  "@healthFollowupSchTitle": {
+    "placeholders": {
+      "where": {}
+    }
+  },
+  "healthYearLabel": "{y} 年",
+  "@healthYearLabel": {
+    "placeholders": {
+      "y": {}
+    }
+  },
+  "healthConsentTitle": "开启健康档案",
+  "healthConsentAgree": "同意并开启",
+  "healthConsentLater": "暂不开启",
+  "healthConsentP1": "记录内容：就诊记录、用药计划、体检指标，均由您手动录入。",
+  "healthConsentP2": "存储位置：仅保存在本机（本地加密）；开启云同步后健康数据强制端到端加密。",
+  "healthConsentP3": "保存期限：由您全权管理，可随时删除单条记录或清空全部健康数据。",
+  "healthConsentP4": "Abscondix不提供医疗建议、诊断或治疗，本功能仅做记录与提醒。",
+  "healthTabVisits": "就诊",
+  "healthTabMetrics": "指标",
+  "metricEmpty": "还没有体检指标，录入后可按类型筛选",
+  "metricAdd": "新增指标",
+  "metricTrendTitle": "趋势速览",
+  "metricEdit": "编辑指标",
+  "metricDatePick": "测量日期 {date}",
+  "@metricDatePick": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "metricTypeLabel": "指标类型",
+  "metricTypeBp": "血压",
+  "metricTypeGlucose": "血糖",
+  "metricTypeWeight": "体重",
+  "metricTypeHeight": "身高",
+  "metricTypeHr": "心率",
+  "metricTypeTemp": "体温",
+  "metricUnitBp": "mmHg",
+  "metricUnitGlucose": "mmol/L",
+  "metricUnitWeight": "kg",
+  "metricUnitHeight": "cm",
+  "metricUnitHr": "次/分",
+  "metricUnitTemp": "℃",
+  "metricValueLabel": "数值",
+  "metricValueRequired": "数值不能为空",
+  "metricValueHint": "如 120/80 或 65.5",
+  "metricAll": "全部",
+  "metricLatest": "最新",
+  "metricEarliest": "最早",
+  "metricCount": "条数",
+  "metricCountN": "{n} 条",
+  "@metricCountN": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "syncWarnBadCipherSkip": "跳过 {n} 行旧数据（服务器上旧口令时期加密的行，本机当前口令不可读，已忽略）",
+  "@syncWarnBadCipherSkip": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "syncWarnGatedStalePush": "新路由（日程/保险库/健康）推送失败——服务器升级后自动恢复，无需操作",
+  "syncWarnGatedStalePull": "新路由（日程/保险库/健康）拉取失败——服务器升级后自动恢复，无需操作",
+  "syncWarnPhotoBlobFailed": "照片通道失败：{detail}",
+  "@syncWarnPhotoBlobFailed": {
+    "placeholders": {
+      "detail": {}
+    }
+  },
+  "syncWarnPhotoBlobDropped": "照片通道丢弃 {n} 个校验不符的数据块",
+  "@syncWarnPhotoBlobDropped": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "healthTabMeds": "用药",
+  "medEmpty": "还没有用药计划",
+  "medAdd": "新增用药",
+  "medEdit": "编辑用药",
+  "medName": "药名",
+  "medDosage": "剂量（如 1 片 250mg）",
+  "medTimes": "每日时刻",
+  "medAddTime": "加时刻",
+  "medStartPick": "起始 {date}",
+  "@medStartPick": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "medEndPick": "结束日期（可空=长期）",
+  "medEndsOn": "至 {date}",
+  "@medEndsOn": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "medEndClear": "清除结束日期",
+  "medOngoing": "长期",
+  "medRemind": "到点提醒",
+  "medRemindOn": "提醒开",
+  "healthTabExams": "检查",
+  "examEmpty": "还没有检查记录",
+  "examAdd": "新增检查",
+  "examEdit": "编辑检查",
+  "examDatePick": "检查日期 {date}",
+  "@examDatePick": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "examKind": "检查类型",
+  "examKindExam": "体检",
+  "examKindBlood": "血检",
+  "examKindImaging": "影像",
+  "examKindOther": "其他",
+  "examOrg": "检查机构",
+  "examItems": "项目与结果（每行一条，如：血常规 正常）",
+  "examConclusion": "结论/小结",
+  "examPhotoN": "{n} 张照片",
+  "@examPhotoN": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "exportRowsN": "{n} 行",
+  "@exportRowsN": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "photoImageFilter": "图片",
+  "photoSourceTakeCamera": "拍照",
+  "photoSourceFromGallery": "从相册选择",
+  "photoSourceTitle": "添加照片",
+  "kitTitle": "应急包",
+  "kitIntro": "把重要数据预先打包托付给指定联系人：当你遇到意外、长期无法使用账号时，对方可以领取。对方请求后有等待期，期间你随时可否决，你的正常使用也会自动顺延可领取时间。内容加密上传，服务器无法解密。",
+  "kitWaitDays": "等待期",
+  "kitWaitDaysCustom": "自定义天数",
+  "kitWaitDaysInvalid": "自定义等待期须为 {min}-{max} 天",
+  "@kitWaitDaysInvalid": {
+    "placeholders": {
+      "min": {},
+      "max": {}
+    }
+  },
+  "kitMaterialBody": "Abscondix应急包领取材料\n领取链接：{url}\n领取码：{code}\n打开链接输入领取码即可（等待期后）。",
+  "@kitMaterialBody": {
+    "placeholders": {
+      "url": {},
+      "code": {}
+    }
+  },
+  "kitWaitDaysHint": "联系人请求后需等待 N 天才能领取；期间你任何一次打开 App 都会自动顺延。",
+  "kitDaysUnit": "天",
+  "kitDomains": "装包范围",
+  "kitVaultPick": "保险库条目（默认不含；勾选后联系人将长期持有该凭据明文）",
+  "kitVaultEmpty": "保险库暂无条目",
+  "kitNote": "留言",
+  "kitNoteHint": "给联系人的交代事项（可选）",
+  "kitContacts": "联系人（1-3 位，各自独立档位）",
+  "kitAddContact": "添加联系人",
+  "kitClaimCode": "领取码",
+  "kitRegenerate": "重新生成",
+  "kitSave": "装包并保存",
+  "kitSavedTitle": "已装包——请立即交付领取材料",
+  "kitClaimMaterialHint": "领取材料（领取链接+领取码）请带外交给联系人；打开链接输入领取码即可（等待期后）。领取码可在编辑联系人时重新生成，转交后请妥善保存。",
+  "kitSlotLabel": "槽位",
+  "kitMaterialCopied": "已交付，关闭",
+  "kitErrNoContact": "请至少添加一位联系人",
+  "kitErrNoContent": "请至少选择一个装包范围或保险库条目",
+  "kitStatusTitle": "应急包状态",
+  "kitBlobSize": "包大小",
+  "kitUpdatedAt": "更新于",
+  "kitRequests": "访问请求",
+  "kitNoRequests": "暂无进行中的请求",
+  "kitRequestedAt": "请求于",
+  "kitReadyAt": "将于",
+  "kitVeto": "否决",
+  "kitVetoDone": "已否决该请求",
+  "kitVetoFail": "否决失败，请重试",
+  "kitClaimMaterialTitle": "领取材料",
+  "kitMaterialsLocked": "保险库未解锁，无法查看领取材料",
+  "kitLoadFail": "应急包数据加载失败（网络或服务器不可用）",
+  "kitRepack": "重新装包",
+  "kitDelete": "删除应急包",
+  "kitConfirmDelete": "删除后联系人将无法领取（已领取的内容无法撤回）。确定删除？",
+  "kitDeleted": "已删除应急包",
+  "kitDeleteFail": "删除失败，请重试",
+  "kitShareButton": "转发 / 保存图片",
+  "kitCopyButton": "复制文本",
+  "kitCopiedDone": "领取材料已复制",
+  "kitShareUnsupported": "此平台不支持系统分享——请用「复制文本」",
+  "kitContentTitle": "包内容",
+  "kitRowsUnit": "行",
+  "kitVaultPickShort": "保险库",
+  "kitFilesSection": "随包文件（所有应急包共用）",
+  "kitFilesEmpty": "遗嘱扫描件、合同等任意文件可随包交付——文件加密存储，领取人解包后在 files/ 内获得原件",
+  "kitFilesAdd": "添加文件",
+  "kitContentHint": "以上为当前库实时统计；数据变化后自动重打包同步进包（改名/增删/加照片均触发）。",
+  "kitAddNew": "新增应急包",
+  "visitEmptyLight": "暂无就诊记录（检查记录在下方）",
+  "kitEmptyHint": "还没有应急包——点右下角 + 创建你的第一份",
+  "kitLimitHint": "已达应急包数量上限",
+  "kitContactsUnit": "位联系人",
+  "kitPendingN": "{n} 个进行中的请求（最早可领 {date}）",
+  "@kitPendingN": {
+    "placeholders": {
+      "n": {},
+      "date": {}
+    }
+  },
+  "kitConfigure": "配置应急包",
+  "kitEdit": "编辑配置",
+  "kitRepacked": "已重新装包",
+  "kitUnlockToView": "解锁查看",
+  "kitUnlockPassphraseLabel": "主口令",
+  "kitUnlocked": "已解锁",
+  "kitUnlockFail": "口令不正确或解锁失败",
+  "kitClaimedOn": "已领取",
+  "kitVetoedOn": "已被否决",
+  "receiptScanTooltip": "扫描收据自动记账",
+  "receiptScanBtn": "扫收据",
+  "regNickLabel": "昵称",
+  "regAvatarLabel": "头像",
+  "accProfileEntry": "昵称与头像",
+  "accProfileRefreshServer": "从服务器刷新资料",
+  "accProfileRefreshConfirm": "将只删除本机资料缓存，并从服务器重新拉取昵称/头像；不影响账目、物品等其他数据。确定？",
+  "accProfileRefreshDone": "已从服务器刷新资料",
+  "accProfileRefreshMissing": "服务器没有可用资料，请先在其他设备保存昵称/头像",
+  "accProfileSaved": "资料已更新",
+  "accProfileNeedName": "昵称不能为空",
+  "layoutEditEntry": "编辑布局",
+  "avatarNotImage": "所选文件不是有效图片，请重选",
+  "storageUsageTitle": "存储用量（本机 / 云端）",
+  "storageLabelRecords": "密文记录",
+  "storageLabelFiles": "文件",
+  "storageLabelBackup": "备份",
+  "storageLabelSpace": "占用空间",
+  "storagePieTitle": "云端空间构成",
+  "storageCountHint": "计数含回收站待清行；云端为账号级（多设备合计）",
+  "noteTitle": "速记",
+  "noteFieldTitle": "标题（可选）",
+  "noteFieldContent": "内容",
+  "noteEmpty": "暂无速记——点右下角 + 写一条",
+  "dataAddMedia": "照片 / 视频 / 录音 / 文件",
+  "dataAddVault": "密码 / 证件 / 银行卡等",
+  "dataAddPlace": "地点",
+  "dataCatPhoto": "照片",
+  "dataCatVideo": "视频",
+  "dataCatAudio": "录音",
+  "dataCatFile": "文件",
+  "dataCatPlace": "地点",
+  "dataCatAdd": "添加",
+  "dataCatOrderEdit": "资料分类顺序",
+  "vaultBoxEmpty": "保险箱是空的——从各格挑选条目挪入，想加锁的都在这",
+  "vaultBoxMoveOut": "移出保险箱",
+  "vaultBoxPickTitle": "挑选条目挪入保险箱",
+  "dataEmptyTitle": "资料库还是空的",
+  "dataEmptyHint": "照片、密码、证件、银行卡、地点、速记……各类资料都存这里；想加锁保护的，挪进保险箱。",
+  "singleTabTitle": "应用已在其他标签页打开",
+  "singleTabBody": "为保护数据安全，同一浏览器只支持一个标签页。请回到已打开的标签页继续使用；关闭它后刷新本页即可在此打开。",
+  "storageTotalUsed": "总用量",
+  "storageUnlimited": "不限",
+  "storageCloudUnavailable": "云端用量需登录账号（旧服务器暂不支持）",
+  "receiptScanEmpty": "未识别到收据文字",
+  "receiptScanNoAmount": "未识别到金额，请手动填写",
+  "bellStyleTitle": "铃声音色",
+  "bellStyleMarimba": "马林巴（默认）",
+  "bellStyleAlarm": "渐强闹钟",
+  "bellStyleAscending": "明快上行",
+  "bellStyleBouncy": "欢快跳音",
+  "bellStyleDuet": "马林巴对答",
+  "bellStyleLullaby": "卡林巴温柔",
+  "ocrTurnToText": "转文字",
+  "ocrResultTitle": "识别结果",
+  "ocrWriteIn": "写入记录",
+  "ocrCopy": "复制",
+  "ocrEmpty": "未识别到文字",
+  "ocrFailed": "识别失败，重试或手动输入",
+  "ocrNotSupported": "当前设备不支持文字识别",
+  "ocrFbLink": "识别不准？反馈改进",
+  "ocrFbDialogTitle": "反馈改进识别",
+  "ocrFbDialogBody": "反馈邮件将由官方客服读取，附件单据照片仅用于改进识别算法，不作其他用途。发送前你可以在邮件客户端中查看或删除附件。识别内容不会自动上传——只有你主动发送的邮件才会离开设备。",
+  "ocrFbGo": "继续反馈",
+  "ocrFbMailSubject": "[OCR] 识别质量反馈",
+  "ocrFbMailBody": "请描述识别问题（单据类型、识别错了什么）：\n\n\n请附上原单据照片（在邮件中添加附件）——仅用于改进识别算法。\n\n——\nApp 版本：{version}\n平台：{platform}",
+  "groupSectionTitle": "家庭共享",
+  "groupPageTitle": "家庭共享",
+  "groupEmpty": "还没有家庭组",
+  "groupCreate": "创建家庭组",
+  "groupCreateHint": "组名（如：我们的家）",
+  "groupJoin": "加入家庭组",
+  "groupJoinHint": "输入邀请码",
+  "groupRoleReadwrite": "可读写",
+  "groupRoleReadonly": "只读",
+  "groupMembersTitle": "成员",
+  "groupInvite": "邀请成员",
+  "groupInviteTitle": "邀请成员",
+  "groupInviteHint": "把邀请码或二维码发给家人。一次性，默认 7 天有效。",
+  "groupInviteRoleLabel": "新成员权限",
+  "groupCopyCode": "复制邀请码",
+  "groupCopied": "已复制",
+  "groupCreated": "已创建家庭组",
+  "groupJoined": "已加入家庭组",
+  "groupLeave": "退出家庭组",
+  "groupLeaveConfirm": "退出后将无法看到该组的共享数据。",
+  "groupDissolve": "解散家庭组",
+  "groupDissolveConfirm": "解散后所有成员将失去该组的共享访问，且不可恢复。",
+  "groupRemoveMember": "移除成员",
+  "groupRemoveConfirm": "移除后该成员将无法再看到共享数据。",
+  "groupMakeReadwrite": "设为可读写",
+  "groupMakeReadonly": "设为只读",
+  "groupMeSuffix": "（我）",
+  "groupOwnerBadge": "创建者",
+  "bookShare": "共享到家庭组",
+  "bookSharedTooltip": "家庭共享中",
+  "ledgerPickBook": "选择账本",
+  "ledgerMyBooks": "我的账本",
+  "ledgerFamilyBooks": "家庭账本",
+  "groupInvitesManage": "邀请管理",
+  "groupInviteRevoke": "吊销",
+  "groupInviteRevokeConfirm": "吊销后该邀请码立即失效。",
+  "groupInviteNone": "没有有效邀请",
+  "groupInviteUsed": "已用 {used}/{max}",
+  "@groupInviteUsed": {
+    "placeholders": {
+      "used": {},
+      "max": {}
+    }
+  },
+  "groupRotating": "正在轮换共享密钥…",
+  "groupRotatedDone": "已轮换共享密钥",
+  "groupRotateFailed": "密钥轮换失败：{error}",
+  "@groupRotateFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "groupShareScope": "共享范围",
+  "shareTreeEmpty": "暂无内容",
+  "shareRowInheritedTooltip": "由上级共享范围（域/分类）覆盖——先取消上级才能调整单条",
+  "shareTreeRecentLimit": "仅显示最近 50 条，更早内容请先在对应页面查看",
+  "groupJoinOpenTitle": "允许新成员加入",
+  "groupJoinOpenSub": "关闭后所有邀请码暂停兑换，已加入成员不受影响",
+  "inviteStatusActive": "有效",
+  "inviteStatusUsed": "已用完",
+  "inviteStatusExpired": "已过期",
+  "inviteStatusRevoked": "已吊销",
+  "groupRoleReadwriteSub": "可记账、编辑并共享自己的内容",
+  "groupRoleReadonlySub": "仅查看共享内容",
+  "groupScanJoin": "扫码加入",
+  "inviteShowQr": "显示二维码",
+  "groupMembersLoadError": "成员加载失败——若你已被移出该组，本地旧数据仅作参考（可在数据管理清空）",
+  "@@admUserViaInvite": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "regModeInvite": "邀请码",
+  "regEmail": "邮箱",
+  "regSendCode": "发送验证码",
+  "regModeOpen": "开放注册",
+  "regVCodeLabel": "邮箱验证码",
+  "regOpenModeHint": "验证码已发送。请在注册页填入收到的验证码；注册失败会显示服务器返回的原因（如窗口未开/名额已满）。",
+  "accRegisterBody": "三步：服务器地址 + 邀请码（管理员生成的一次性开户码）+ 设置主口令。成功后自动配置同步并启用加密，一步到底。",
+  "regSubmit": "注册",
+  "regDoneTitle": "注册成功，已自动配置同步",
+  "regDoneUser": "用户 ID：{id}",
+  "@regDoneUser": {
+    "placeholders": {
+      "id": {}
+    }
+  },
+  "regDoneNext": "令牌已自动保存（无需手动复制）。加密已自动启用、首次同步已完成——无需其他操作。",
+  "regDoneNextV2": "口令已设置、加密已启用、首次同步已完成。\n\n如需在其他设备登录本账号，请在「我的设备」中生成配对码。",
+  "regSwitchTitle": "切换账号？本机还有旧账号的数据",
+  "regSwitchBody": "本机保存着当前账号的数据与加密信息。直接切换到新账号，下次同步会把旧数据推给新账号。建议「清空本机并切换」：清掉本机数据（服务器旧账号数据不受影响），然后用新账号重新设置主口令、首次同步。",
+  "regSwitchWipe": "清空本机并切换",
+  "accRegister": "注册新账号",
+  "accCodeHint": "由管理员在管理控制台生成的一次性邀请码，用于创建新账号（用完即废）",
+  "accNewPassHint": "至少 8 位；用于加密你的数据，遗忘可用恢复码重置",
+  "accFieldUrl": "服务器地址",
+  "accFieldInviteCode": "邀请码",
+  "accFieldToken": "账号令牌",
+  "accFieldMasterPass": "主口令",
+  "accScanLogin": "扫码登录",
+  "accPairGenerate": "在 Web 登录（配对码）",
+  "accPairLoginWeb": "配对码登录",
+  "accPairCodeLogin": "配对码登录",
+  "accPairCodeLabel": "配对码",
+  "accPairCodeHint": "在已登录的手机上生成 8 位配对码，10 分钟内有效，仅可使用一次。",
+  "accPairLoginBody": "输入手机生成的配对码和主口令；配对码只换取登录令牌，数据仍需主口令解锁。本机旧账号数据将被清空（服务器不受影响），随后恢复新账号。",
+  "accPairCodeTitle": "Web 配对码",
+  "accPairCodeExpires": "有效至 {time}",
+  "@accPairCodeExpires": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "accPairCodeCopy": "复制",
+  "accPairCodeCopied": "配对码已复制",
+  "accPairCodeRefresh": "刷新配对码",
+  "accPairCodeInvalid": "配对码无效，请重新生成",
+  "accPairCodeExpired": "配对码已过期，请刷新后重试",
+  "accPairLocked": "尝试次数过多，请 15 分钟后再试",
+  "accNeedFields": "请完整填写（口令至少 8 位）",
+  "accLoginTitle": "登录",
+  "accLoginNeedFields": "请填写完整",
+  "accLoginBody": "输入主口令完成登录（扫码已自动获取凭据）",
+  "accResendIn": "{s}秒后可重发",
+  "accCodeSent": "配对码已发送（{delivery}）",
+  "accSwitch": "更换账号",
+  "devicesPairCodeExpires": "有效期至",
+  "accAddDevice": "添加新设备",
+  "devicesTitle": "我的设备",
+  "devicesEmpty": "暂无配对设备（本机尚未通过配对码登录，或服务器版本过旧）",
+  "devicesLoadFail": "加载失败：{e}",
+  "@devicesLoadFail": {
+    "placeholders": {
+      "e": {}
+    }
+  },
+  "devicesUnsupported": "服务端版本过旧，不支持设备管理",
+  "deviceCurrent": "当前设备",
+  "deviceLastUsed": "最后活跃：{t}",
+  "@deviceLastUsed": {
+    "placeholders": {
+      "t": {}
+    }
+  },
+  "deviceRevoke": "吊销",
+  "deviceRevokeTitle": "吊销设备会话",
+  "deviceRevokeBody": "吊销后该设备同步立即停止；该设备下次联网同步时会自动清空全部本地数据（含照片与密钥，不可恢复）。设备需联网后才会执行清空。",
+  "deviceRevokeCurrentBody": "这是当前设备！吊销后本机同步立即停止，并在下次联网时自动清空本机全部数据（含照片与密钥，不可恢复）。请确认本地已无需要保留的数据。",
+  "deviceRevoked": "设备已吊销",
+  "deviceRevokeCurrentDone": "当前设备已吊销，本地数据将在下次联网时清空——请重新配对以恢复使用",
+  "syncLocked": "已锁定——输入主口令解锁后自动同步",
+  "syncSessionRevoked": "本设备已被远程吊销——本地数据已清空，请重新配对或登录",
+  "accRecoverTitle": "找回同步令牌",
+  "accRecoverBody": "通过绑定邮箱获取配对码，输入配对码和主口令登录（旧令牌将失效；数据需主口令解锁，不受影响）",
+  "accRecoverSendCode": "发送配对码",
+  "accRecoverCodeHint": "请查收绑定邮箱的 6 位验证码",
+  "accRecoverCodeSent": "验证码已发送（若该邮箱绑定过账号）",
+  "accRecoverSubmit": "验证并重发令牌",
+  "accRecoverDone": "新令牌已生成——请在下一步补主口令完成重配",
+  "accEmailLoginWrongPass": "口令不正确，请重试",
+  "accEmailLoginTitle": "通过邮箱登录",
+  "accEmailLoginSend": "发送配对码",
+  "accEmailLoginBody": "输入绑定邮箱，服务器将发送配对码（10 分钟内有效）",
+  "accEmailLoginCodeSent": "配对码已发送到邮箱，请查收",
+  "accEmailLoginCodeHint": "邮箱中收到的配对码（10 分钟内有效）",
+  "accEmailLoginStep2Body": "输入邮箱中收到的配对码和主口令",
+  "accLoginDone": "登录成功",
+  "accRecoverEntry": "找回令牌",
+  "accSwitchBody": "本机当前账号的数据将被清空（服务器不受影响），然后配置新账号、用其主口令恢复加密并同步拉回数据。",
+  "accSwitchTokenHint": "该账号的登录凭据（自动保存，无需手动输入）",
+  "accSwitchPassHint": "该账号设置时用的主口令",
+  "accSwitchDone": "已切换账号并恢复加密",
+  "accDelete": "注销账号",
+  "accDeletePassHint": "输入当前账号的主口令以验证身份",
+  "accDeleteWrongPass": "主口令不正确",
+  "accDeleteWarning": "注销后：①服务器上本账号的所有数据（同步数据/照片/备份/共享组）将被永久删除；②已购买的账号权益（档位/有效期等）一并清零且不可恢复；③本机数据与配置同时清空。确定注销？",
+  "accDeleteNoConfig": "本机未配置账号，无法注销",
+  "accDeleteDone": "账号已注销，本机已恢复初始状态",
+  "accLock": "锁定",
+  "accSignOutDone": "已退出登录：本机数据已清除",
+  "wipeLocalConfirmNew": "将清空本机全部数据与配置（记账/物品/健康/审计+服务器地址、令牌、口令），回到刚安装状态。服务器数据不受影响。确定恢复出厂？",
+  "gateSwitchRecover": "用账号令牌恢复（更换账号）",
+  "gateSwitchRecoverHint": "持有账号令牌与主口令？直接从服务器恢复本机数据（无需重置）。",
+  "gateNoRecoveryHint": "本机没有可解密的加密信息（本地与服务器均缺失），输口令无法解锁。",
+  "gateResetTitle": "重置本机",
+  "gateResetBody": "清除本机全部数据与配置，恢复到刚安装状态（服务器数据不受影响）。这是当前唯一出路。确定重置？",
+  "subCloudBackup": "云备份",
+  "accBadToken": "Token 无效或服务器不可达，请核对服务器地址与该账号的 Token",
+  "accAdminTokenRejected": "这是管理员 Token（SYNC_TOKEN），不能作为账号登录——请使用用户 token（控制台建号/注册时下发）",
+  "quickCaptureTxn": "记一笔",
+  "quickCaptureItem": "加物品",
+  "quickCaptureVault": "加保险库条目",
+  "placeFavAdd": "新增地点",
+  "clNew": "新建清单",
+  "shareTreeOwnerScoped": "已由组主共享",
+  "quickCaptureSchedule": "建日程",
+  "quickCaptureHealthVisit": "就诊记录",
+  "quickCaptureHealthMetric": "体检指标",
+  "quickCaptureHealthMed": "用药计划",
+  "quickCaptureHealthExam": "检查记录",
+  "segBasic": "基础信息",
+  "segDetail": "详细信息",
+  "segExtra": "补充信息",
+  "segLink": "关联与提醒",
+  "emptyTasksHint": "有了第一条记录，这张任务卡会自动消失",
+  "importBillTask": "导入账单",
+  "accStatusTitle": "账号状态",
+  "accAccountManage": "账号管理",
+  "errAccNameEmpty": "账户名不能为空",
+  "errAccKindUnknown": "未知账户类型",
+  "errAccCurrencyUnknown": "未知币种（常用集）",
+  "errAccNotFound": "账户不存在或已删除",
+  "errAccTransferSame": "转出转入不能是同一账户",
+  "errAccAmountPositive": "金额必须为正",
+  "errAccToAmountPositive": "到账金额必须为正",
+  "errTxnKindInvalid": "必须为 expense|income",
+  "errTxnAmountPositiveInt": "金额必须为正整数（分）",
+  "errTxnRefMissing": "账本/分类不能为空",
+  "errBookNameEmpty": "账本名不能为空",
+  "errCatNameEmpty": "分类名不能为空",
+  "errCatKindInvalid": "分类类型必须为 expense|income",
+  "errShareConflictAncestor": "该内容已由上级共享范围（域/分类）覆盖——请先在共享范围树取消上级，再调整单条",
+  "errHibpKeyInvalid": "HIBP API key 无效（检查订阅与 key）",
+  "errHibpRateLimited": "HIBP 限流，稍后再试",
+  "errHibpQueryFailed": "泄露查询失败（HTTP {status}）",
+  "@errHibpQueryFailed": {
+    "placeholders": {
+      "status": {}
+    }
+  },
+  "errHibpPasswordCheckFailed": "密码检查失败（HTTP {status}）",
+  "@errHibpPasswordCheckFailed": {
+    "placeholders": {
+      "status": {}
+    }
+  },
+  "errHibpEmailInvalid": "邮箱格式不正确",
+  "errKitContactsRange": "联系人须为 1-{max} 个",
+  "@errKitContactsRange": {
+    "placeholders": {
+      "max": {}
+    }
+  },
+  "errKitSlotDuplicate": "联系人槽位重复，请调整后重试",
+  "errKitConfigUnavailable": "本地配置不可用（保险库未解锁或未配置）",
+  "errFcDirectionUnknown": "方向必须为支出|收入",
+  "errFcAmountPositive": "金额必须为正整数（分）",
+  "errFcDateFormat": "日期须为 yyyy-MM-dd",
+  "errFcRepeatUnknown": "未知重复",
+  "errFcUntilFormat": "重复截止须为 yyyy-MM-dd",
+  "errFcUntilBeforeDate": "重复截止不能早于预期日期",
+  "errFcCertaintyUnknown": "未知确定性档位",
+  "trashDomainForecast": "预算",
+  "ledgerSegBudget": "预算",
+  "quickCaptureForecast": "加预期",
+  "fcHint": "预期仅为计划参考，实际收支可能有所出入；到期后不会自动记入明细。",
+  "fcPeriodTitle": "本期预期",
+  "fcExpectedNet": "预期净流",
+  "fcProjectionTitle": "余额推演",
+  "fcScenarioConservative": "保守",
+  "fcScenarioNeutral": "中性",
+  "fcScenarioOptimistic": "乐观",
+  "fcLowestAt": "最低点 {date} · {amount}",
+  "@fcLowestAt": {
+    "placeholders": {
+      "date": {},
+      "amount": {}
+    }
+  },
+  "fcShortfall": "预计 {date} 出现缺口 {amount}——刚性支出可能击穿余额，请提前安排",
+  "@fcShortfall": {
+    "placeholders": {
+      "date": {},
+      "amount": {}
+    }
+  },
+  "fcHorizonDays": "未来 {n} 天",
+  "@fcHorizonDays": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "fcGroupExpired": "已过期",
+  "fcGroupSoonDays": "{n} 天内",
+  "@fcGroupSoonDays": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "fcGroupPeriod": "本期间",
+  "fcGroupLater": "更远",
+  "fcCertaintyCommitted": "已确定",
+  "fcCertaintyLikely": "大概率",
+  "fcCertaintyPossible": "不确定",
+  "fcRepeatNone": "不重复",
+  "fcRepeatWeekly": "每周",
+  "fcRepeatMonthly": "每月",
+  "fcRepeatQuarterly": "每季",
+  "fcRepeatYearly": "每年",
+  "fcFormNew": "新增预期",
+  "fcFormEdit": "编辑预期",
+  "fcFieldAmount": "金额（元）",
+  "fcFieldCategory": "分类",
+  "fcCategoryUnset": "未分类",
+  "fcFieldExpectedDate": "预期日期",
+  "fcFieldRepeat": "重复",
+  "fcFieldRepeatUntil": "重复至",
+  "fcRepeatUntilUnset": "无期限",
+  "fcFieldCertainty": "确定性",
+  "fcFieldAccount": "账户",
+  "fcAccountUnset": "未指定",
+  "fcFieldNote": "备注",
+  "fcAmountInvalid": "金额必须为正数",
+  "fcFixedHint": "固定支出通常按月发生，建议设为每月重复",
+  "fcDeleteTitle": "删除预期",
+  "fcDeleteConfirm": "删除后进入回收站，可随时恢复。",
+  "fcDetailTitle": "预期详情",
+  "fcNextOccurrence": "下一期",
+  "fcRecordNow": "记一笔",
+  "fcRecordHint": "按此预期预填记账表单，确认后才会入账。",
+  "fcEmpty": "还没有预期收支。点 + 添加房租、工资或奖金等预期。",
+  "fcPurge": "清理已过期",
+  "fcPurgeDone": "已清理 {n} 条",
+  "@fcPurgeDone": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "fcPurgeNone": "没有已过期的预期",
+  "fcExpiredTag": "已过期（未落账）",
+  "errVisitDateFormat": "就诊日期须为 yyyy-MM-dd",
+  "errVisitFollowupDateFormat": "复诊日期须为 yyyy-MM-dd",
+  "errMetricDateFormat": "测量日期须为 yyyy-MM-dd",
+  "errMetricTypeEmpty": "指标类型不能为空",
+  "errMetricValueEmpty": "数值不能为空",
+  "errMedTimesCount": "每日时刻须 1~{max} 个",
+  "errMedTimeFormat": "时刻须为 HH:mm",
+  "errMedStartDateFormat": "起始日期须为 yyyy-MM-dd",
+  "errMedEndDateFormat": "结束日期须为 yyyy-MM-dd",
+  "errMedEndBeforeStart": "结束日期不能早于起始日期",
+  "errExamDateFormat": "检查日期须为 yyyy-MM-dd",
+  "errExamKindEmpty": "检查种类不能为空",
+  "errItemKindEmpty": "种类不能为空",
+  "errItemRefEmpty": "物品不能为空",
+  "errItemNameEmpty": "物品名不能为空",
+  "errItemCategoryEmpty": "分类不能为空",
+  "errItemQuantityMin": "数量必须 ≥ 1",
+  "errItemReturnDaysMin": "退货/试用期天数必须 ≥ 1",
+  "errItemStatusEmpty": "状态不能为空",
+  "errItemNotFound": "物品不存在或已删除",
+  "errEventTypeEmpty": "事件类型不能为空",
+  "errEventDateFormat": "日期须为 yyyy-MM-dd",
+  "errEventReturnDateFormat": "约定归还日须为 yyyy-MM-dd",
+  "errIcatNameEmpty": "分类名不能为空",
+  "errIcatKindEmpty": "种类不能为空",
+  "errSchTitleEmpty": "标题不能为空",
+  "errSchDateFormat": "日期须为 yyyy-MM-dd",
+  "errSchTimeFormat": "时间须为 HH:mm",
+  "errSchKindUnknown": "未知类型",
+  "errSchRepeatUnknown": "未知重复",
+  "errVltSiteEmpty": "名称不能为空",
+  "errVltUserEmpty": "账号不能为空",
+  "errVltSecretEmpty": "密钥/号码不能为空",
+  "errVltTypeUnknown": "未知条目类型",
+  "errVltTotpBase32": "TOTP 密钥须为 Base32 格式",
+  "errMkPassSet": "主口令已设置（改口令请用「修改口令」）",
+  "errMkPassUnset": "尚未设置主口令",
+  "errMkUnavailable": "密钥不可用，请恢复密钥",
+  "errGkInviteBad": "邀请码不正确或信封已损坏",
+  "errGkEnvelopeBad": "组信封解包失败（本机密钥不匹配或非收件人）",
+  "errGkContentBad": "组信封内容不合法",
+  "errCbKeyUnavailable": "密钥不可用（需口令恢复密钥后再试）",
+  "errCbFormatBad": "备份内容格式不符",
+  "errNetUnreachable": "无法连接服务器。请检查网络连接与服务器地址；若刚安装本应用后仍失败，请到系统设置中允许本应用访问网络（无线数据/本地网络）后重试。",  "errMedNameEmpty": "药品名不能为空",
+  "errMemberNameEmpty": "成员名不能为空",  "errGkPhotoFekFail": "照片密钥解包失败（本机密钥不匹配）——请先恢复密钥再共享该内容",
+  "errSyncNotConfigured": "请先配置服务器地址与 Token",
+  "errE2eeAlreadyEnabled": "服务器已启用过 E2EE——直接点「输入主口令解锁」输入原口令即可，重新启用会生成新密钥导致旧数据无法解密",
+  "errE2eeLocalDataNoEnvelope": "本机存在旧密钥加密的数据，而服务器上没有对应的密钥信封：重新启用会让这些数据永久无法解密。请先连接原服务器恢复密钥（更换账号并输入原主口令），或确认放弃后「清空本机数据」",
+  "errE2eeOtherDeviceEnabled": "另一台设备已先启用 E2EE。请点「输入主口令解锁」并用原主口令恢复，重新启用会导致旧数据无法解密",
+  "errE2eeEnvelopeMissing": "服务器上没有密钥信封（先在原设备启用）",
+  "errE2eeEnvelopeIncomplete": "服务器密钥信封不完整（缺 wrapped_dek）",
+  "errE2eeRecoveryUnsupported": "服务器版本不支持恢复码，请先升级 server",
+  "errE2eeRecoveryEnvelopeMissing": "服务器上没有恢复码信封（先在原设备生成恢复码）",
+  "errE2eeRecoveryEnvelopeIncomplete": "服务器恢复码信封不完整（缺 wrapped_dek）",
+  "errE2eeNoLocalRecoveryEnvelope": "本机没有恢复码信封",
+  "errE2eeKeyMismatchServer": "本机密钥与服务器信封不一致，且该口令无法解开服务器信封。本机旧钥匙已停用；请用服务器当前主口令解锁或走恢复码",
+  "errE2eePassWrong": "口令不正确（已同时尝试服务器信封）。若最近在其他设备改过口令，请输入最新口令；仍失败请检查网络后重试",
+  "errE2eeLockedHint": "已锁定，输入主口令解锁后自动同步",
+  "errE2eeDecryptMismatch": "解密失败：本机密钥与服务器密文不匹配——若在新设备/重装后，请用「输入主口令解锁」恢复密钥",
+  "errGroupKeyEnvelopeMissing": "本机缺少该组密钥信封，请用邀请码重新加入",
+  "errGroupMemberKeysMissing": "成员身份公钥缺失（{count} 人），轮换中止",
+  "errGroupMemberKeysUnavailable": "无法获取成员身份公钥，暂不能轮换",
+  "errGroupInviteEnvelopeMissing": "邀请缺少密钥信封",
+  "errGroupKeyNotReady": "已加入组，但组密钥未就绪",
+  "errGroupKeyUnavailable": "组密钥不可用，请重新进入该组",
+  "errSubCategoryCreateFailed": "分类创建失败",
+  "@errGroupMemberKeysMissing": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "errGkInviteNoEnvelope": "邀请缺少密钥信封，请联系组主重新生成邀请码",
+  "errGkJoinKeysPending": "已加入组，但组密钥未就绪：请重试同步，或联系组主轮换后重新邀请",
+  "errGkRotateMembersMissing": "有成员身份公钥缺失，轮换已中止：请其先完成密钥初始化",
+  "forgetTitle": "健忘速记",
+  "forgetLocalOnly": "仅本机",
+  "forgetHint": "写一句，到期自动焚…",
+  "forgetAdd": "记下（默认有效期）",
+  "forgetOptions": "速记选项",
+  "forgetDirectionLabel": "方向",
+  "forgetDirNone": "无",
+  "forgetDirOut": "借出",
+  "forgetDirIn": "借入",
+  "forgetAmountLabel": "金额（可选）",
+  "forgetAmountInvalid": "金额格式不对",
+  "forgetNeedContent": "写点什么再保存",
+  "forgetSave": "保存",
+  "forgetTtlLabel": "有效期",
+  "forgetTtlDays": "{days} 天",
+  "@forgetTtlDays": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "forgetTtlCustom": "自定义",
+  "forgetTtlCustomLabel": "天数（1-{max}）",
+  "@forgetTtlCustomLabel": {
+    "placeholders": {
+      "max": {}
+    }
+  },
+  "forgetTtlInvalid": "天数需在 1-{max} 之间",
+  "@forgetTtlInvalid": {
+    "placeholders": {
+      "max": {}
+    }
+  },
+  "forgetSaveOptions": "保存选项",
+  "forgetEmpty": "暂无速记——写一句，到期自动焚毁",
+  "forgetBurnToday": "今天焚",
+  "forgetBurnTomorrow": "明天焚",
+  "forgetBurnInDays": "剩 {days} 天",
+  "@forgetBurnInDays": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "forgetBurnNow": "焚毁中",
+  "forgetSettleTooltip": "了结（立即焚）",
+  "forgetBurned": "已焚毁",
+  "forgetAdded": "已记下，{days} 天后焚",
+  "@forgetAdded": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "vltTypePasskey": "通行密钥",
+  "vltSitePasskey": "网站或服务",
+  "vltFieldRecovery": "恢复代码（可选）",
+  "vltAuthenticator": "密钥存于",
+  "vltAuthIcloud": "iCloud 钥匙串",
+  "vltAuthBrowser": "浏览器或手机",
+  "vltAuthHardware": "硬件安全钥匙",
+  "vltAuthManager": "密码管理器",
+  "vltAuthOther": "其他",
+  "accE2eeIgnoreBtn": "忽略旧数据（不再提示）",
+  "placeKindName": "地点",
+  "placeAddAction": "添加地点",
+  "placeEmpty": "暂无收藏地点——饭馆、秘密去处、常去的地方，收藏起来",
+  "placeGroupUngrouped": "未分组",
+  "placeFormAdd": "添加地点",
+  "placeFormEdit": "编辑地点",
+  "placeFieldName": "地点名称",
+  "placeFieldNote": "备注（可选）",
+  "placeFieldGroup": "分组（可选）",
+  "placeAdded": "已收藏",
+  "placeUpdated": "已更新",
+  "placeDeleted": "已删除",
+  "placeDeleteConfirm": "删除收藏「{name}」？",
+  "@placeDeleteConfirm": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "placeDeleteImpact": "仅删除这条收藏，不影响其他数据。",
+  "clPageTitle": "事务清单",
+  "clCreate": "新建清单",
+  "clPresetSection": "预置清单",
+  "clMySection": "我的清单",
+  "clMyEmpty": "还没有自建清单——旅行准备、项目核查…点右下角新建",
+  "clSubtitle": "{n} 项",
+  "@clSubtitle": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "clSubtitleRich": "{n} 项 · 含操作说明",
+  "@clSubtitleRich": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "clCreateTitle": "新建清单",
+  "clEditTitle": "编辑「{t}」",
+  "@clEditTitle": {
+    "placeholders": {
+      "t": {}
+    }
+  },
+  "clFieldTitle": "清单标题",
+  "clFieldItem": "条目",
+  "clFieldDetail": "说明（可选——怎么做/注意什么）",
+  "clAddItem": "添加条目",
+  "clEdit": "编辑清单",
+  "clResetChecks": "重置勾选",
+  "clResetDone": "已重置——可以重新核对",
+  "clCreated": "清单已创建",
+  "clSaved": "清单已保存",
+  "clGone": "清单不存在（可能已删除）",
+  "clErrTitleEmpty": "清单标题不能为空",
+  "clErrNoItems": "至少要有一条条目",
+  "placeFieldAddress": "地址（可选）",
+  "placeFieldAddressHint": "如：中山路 88 号（点击后可导航）",
+  "placeFieldCoord": "坐标（可选）",
+  "placeFieldCoordHint": "粘贴地图分享链接或坐标，如 39.9042, 116.4074",
+  "albumTitle": "资料",
+  "albumEmpty": "还没有内容——点右下角 + 添加（照片/视频/录音/文件，端到端加密）",
+  "albumAddPhoto": "添加珍藏",
+  "albumRecStart": "开始录音",
+  "albumRecRunning": "录音中……点「停止」保存到珍藏",
+  "albumRecHint": "录音将加密保存在珍藏库（仅本机与同步设备可见）",
+  "albumFormatsHint": "文件支持：PDF/Word/Excel/PPT/TXT/Markdown/CSV/JSON/ZIP，音视频支持 MP3/M4A/WAV/MP4/MOV 等；单件上限 128MB，端到端加密",
+  "attachSectionTitle": "附件（端到端加密）",
+  "attachOcrHint": "点按照片可预览，预览中支持「转文字」识别",
+  "attachAddPhoto": "照片",
+  "attachAddVideo": "视频",
+  "attachAddRec": "录音",
+  "attachAddFile": "文件",
+  "attachAdd": "添加附件",
+  "attachOpen": "打开",
+  "attachBadType": "不支持的类型 .{ext}（支持 PDF/Office/TXT/ZIP 等）",
+  "attachRec": "录音",
+  "attachRecStop": "停止",
+  "attachMicDenied": "麦克风权限被拒（系统设置里允许后重试）",
+  "attachVideo": "视频",
+  "attachTooLarge": "文件超过 128MB 上限（选更短的片段或压缩后重试）",
+  "videoSourceTitle": "选择视频来源",
+  "videoSourceRecord": "录像",
+  "videoSourceFromGallery": "从相册选择",
+  "videoSourceFilter": "视频文件",
+  "mapOpenIn": "「{a}」在地图中打开",
+  "@mapOpenIn": {
+    "placeholders": {
+      "a": {}
+    }
+  },
+  "mapOpenFailed": "打开地图失败（未安装对应地图 App？）",
+  "mapAmap": "高德地图",
+  "mapBaidu": "百度地图",
+  "mapApple": "Apple 地图",
+  "mapGoogle": "Google 地图",
+  "notifyTapStopBell": "点按本通知可停止铃声",
+  "@notifyTapStopBell": {},
+  "rebootHintTitle": "关于重启后提醒的说明",
+  "rebootHintBody": "部分手机系统（如小米/红米）默认限制应用开机自动运行，手机重启后，已设置的提醒可能不再有通知或铃声。如果遇到这种情况，在系统设置中允许本应用自启动即可恢复。不开启也不影响日常使用——手机未重启时，提醒一切正常。是否开启由你决定。",
+  "clCopy": "复制清单",
+  "clCopied": "已复制到「我的清单」，可编辑改名",
+  "clCopySuffix": "（副本）",
+  "clExpandAll": "全部展开",
+  "clCollapseAll": "全部收起",
+  "clResetPreset": "重置为预置",
+  "clResetPresetConfirm": "仅重置这一张清单：标题与条目恢复出厂预置，当前勾选与你的修改将丢弃。",
+  "overviewIncomeStructure": "收入结构",
+  "overviewExpenseLayers": "支出分层",
+  "overviewFixedExpense": "固定支出",
+  "overviewVariableExpense": "变动支出",
+  "overviewFixedTag": "固定",
+  "overviewTrend": "趋势",
+  "overviewCashFlow": "现金流",
+  "overviewNetWorth": "净资产",
+  "accountsAssets": "资产",
+  "accountsLiabilities": "负债",
+  "kindCounterparty": "往来",
+  "ledgerSegOverview": "概览",
+  "ledgerSegDetail": "明细",
+  "ledgerSegAccounts": "账户",
+  "filterBooks": "账本",
+  "filterAccounts": "账户",
+  "filterPeriodWeek": "周",
+  "filterPeriodMonth": "月",
+  "filterPeriodQuarter": "季",
+  "filterPeriodYear": "年",
+  "bookHidden": "已隐藏",
+  "bookShow": "显示",
+  "bookHide": "隐藏",
+  "accHidden": "已隐藏",
+  "accShow": "显示",
+  "accHide": "隐藏",
+  "bookClosed": "已关闭",
+  "prefWeekStart": "周起点",
+  "prefWeekStartMon": "周一",
+  "prefWeekStartSun": "周日",
+  "admCancel": "取消",
+  "admCopy": "复制",
+  "admOk": "确定",
+  "admUserEmail": "邮箱",
+  "formDiscardChangesHint": "当前表单内容尚未保存，关闭后将丢失。确定放弃这些修改吗？",
+  "formDiscardChangesConfirm": "放弃修改",
+  "@formDiscardChangesHint": {
+    "type": "text"
+  },
+  "@formDiscardChangesConfirm": {
+    "type": "text"
+  },
+  "categoryTier1": "分类",
+  "hierarchyCardTitle": "需求层次分布",  "categoryTier2": "二级分类（可选）",
+  "categoryTier2None": "只用一级",
+  "@categoryTier1": {
+    "type": "text"
+  },
+  "@categoryTier2": {
+    "type": "text"
+  },
+  "@categoryTier2None": {
+    "type": "text"
+  },
+  "regConfiguring": "正在配置端到端加密…",
+  "accStatusTierExpiry": "有效期",
+  "entTierNoExpiry": "长期",
+  "loginProgress": "正在登录…",
+  "syncProgressBanner": "正在同步数据…（已拉取 {count} 行）",
+  "@syncProgressBanner": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "helpDataCollectionTitle": "个人信息收集清单",
+  "helpDataSharingTitle": "第三方信息共享清单",
+  "helpPermissionsTitle": "系统权限说明",
+  "helpDisclaimerTitle": "免责声明",
+  "helpDcCollectGroup": "我们收集的信息",
+  "helpDcNotCollectGroup": "我们不收集的信息",
+  "helpDcLogsGroup": "日志（滚动保留 30 天）",
+  "helpDcRowEmail": "邮箱地址",
+  "helpDcRowEmailP": "注册、登录验证、账户恢复、服务通知",
+  "helpDcRowUsage": "使用量（存储字节 / 行数）",
+  "helpDcRowUsageP": "配额管理与用量展示",
+  "helpDcRowActive": "最后活跃时间",
+  "helpDcRowActiveP": "服务运行、应急包等待期计算",
+  "helpDcRowDevice": "设备平台与名称",
+  "helpDcRowDeviceP": "设备管理（「我的设备」列表显示）",
+  "helpDcRowProfile": "昵称与头像",
+  "helpDcRowProfileP": "家庭共享中成员互认（端到端加密存储）",
+  "helpDcRowOcr": "识别质量反馈",
+  "helpDcRowOcrP": "仅在你主动发送反馈邮件时——附件单据仅用于改进识别算法",
+  "helpDcNoContent": "数据内容",
+  "helpDcNoContentP": "端到端加密——服务器技术上无法读取",
+  "helpDcNoContacts": "通讯录 / 定位 / 照片信息",
+  "helpDcNoContactsP": "不采集、不上传",
+  "helpDcNoTrackers": "广告标识符 / 设备 ID",
+  "helpDcNoTrackersP": "不采集",
+  "helpDcNoBehavior": "行为轨迹 / 点击流",
+  "helpDcNoBehaviorP": "不采集、无第三方分析",
+  "helpDcRowLog": "IP 地址与请求路径",
+  "helpDcRowLogP": "仅用于安全排障，30 天后自动删除",
+  "helpDcRequired": "必要",
+  "helpDcOptional": "可选",
+  "helpDcFooter": "本清单依据《中华人民共和国个人信息保护法》第十七条编制，详细信息见「隐私政策」。",
+  "helpDsIntro": "除以下情形外，我们不会向任何第三方提供你的个人信息。",
+  "helpDsMail": "邮件推送服务（阿里云）",
+  "helpDsMailP": "用途：发送注册验证码、登录配对码与应急包通知；共享内容：收件人邮箱地址。我们选择阿里云 DirectMail 作为邮件发送通道。",
+  "helpDsPay": "支付服务商（Apple / Google / Paddle）",
+  "helpDsPayP": "用途：处理订阅付款；共享内容：订单信息（不含数据内容）。付款由支付服务商直接处理，我们不存储支付凭证。",
+  "helpDsNoSell": "不卖给第三方",
+  "helpDsNoSellP": "我们不将你的个人信息出售或交易给任何第三方。",
+  "helpDsNoAds": "不用于广告",
+  "helpDsNoAdsP": "无广告、无第三方分析 SDK、无行为追踪。",
+  "helpDsNoTrain": "不用于 AI 训练",
+  "helpDsNoTrainP": "数据内容端到端加密，我们技术上无法访问，更不可能用于模型训练。",
+  "helpPermCamera": "相机（拍照）",
+  "helpPermCameraP": "添加照片附件时主动拍照使用，不会后台访问。",
+  "helpPermPhotos": "照片库（选择照片）",
+  "helpPermPhotosP": "添加照片附件时使用，只访问你选择的照片，不批量扫描。",
+  "helpPermNotif": "通知（日程 / 用药提醒）",
+  "helpPermNotifP": "本机触发的本地提醒，不涉及网络通信。",
+  "helpPermNetwork": "网络（数据同步）",
+  "helpPermNetworkP": "与云端同步服务器通信，用于端到端加密同步与备份。",
+  "helpPermBiometric": "生物识别（Face ID / 指纹）",
+  "helpPermBiometricP": "仅调用系统生物识别完成验证（应用不采集、不存储任何指纹或面部数据，只收到「通过/未通过」结果）；解锁凭据保存于系统安全存储。",
+  "helpPermFooter": "以上为本应用请求的全部系统权限。我们不请求：通讯录、后台定位、后台读取剪贴板。",
+  "helpDiscHealth": "健康记录",
+  "helpDiscHealthP": "健康记录功能仅用于记录、提醒与归档个人就诊、用药和检查信息，不提供任何医疗建议、诊断或治疗意见。健康问题请咨询执业医师。",
+  "helpDiscSecurity": "数据安全",
+  "helpDiscSecurityP": "数据采用端到端加密保护。请妥善保管主口令与恢复码——丢失后服务器侧数据将无法恢复。建议定期导出备份到本地安全存储。",
+  "helpDiscAvail": "服务可用性",
+  "helpDiscAvailP": "数据默认保存在本机，云端服务故障不影响本机数据的记录与查看。因服务不可用造成的损失，赔偿上限为该用户前 12 个月支付的服务费用。",
+  "helpDiscUser": "用户责任",
+  "helpDiscUserP": "你对自己录入数据的准确性负责；不得利用本应用存储违法内容。",
+  "helpDiscScope": "免责范围",
+  "helpDiscScopeP": "在法律允许的最大范围内，本应用对间接损失与利润损失不承担责任；口令丢失导致数据无法恢复属于端到端加密的设计特性，不在赔偿范围。",
+  "helpDocBackupTitle": "数据备份与导出",
+  "helpDocBackupBody": "所有数据可随时导出为 JSON / CSV 文件留存本地。云端数据经端到端加密，服务器无法读取；导出文件本身未加密，请存放在安全位置。",
+  "helpDocSubTitle": "订阅与配额",
+  "helpDocSubBody": "所有数据默认保存在本机，开箱即用；云端同步与备份由托管订阅提供，不同档位对应不同存储容量。可在「管理 → 订阅」查看当前档位与用量。",
+  "storageRowsCountN": "{n} 条",
+  "consentGateTitle": "欢迎使用妥匣",
+  "consentGatePrivacy": "隐私政策要点",
+  "consentGateP1": "我们只收集邮箱（注册用）和用量元数据——你的数据内容在你的设备上加密，服务器无法读取",
+  "consentGateP2": "无广告、无追踪、无第三方分析、不卖数据",
+  "consentGateP3": "本应用包含健康记录功能（敏感个人信息，首次使用时需单独同意）",
+  "consentGateWarn": "重要提示",
+  "consentGateWarnBody": "主口令与 12 词恢复码只在你手上——丢失后云端数据不可恢复（端到端加密的设计特性）。请务必备份恢复码。",
+  "consentGatePrivacyLink": "完整隐私政策",
+  "consentGateTermsLink": "用户协议",
+  "consentGateAgree": "同意并继续",
+  "consentGateDisagree": "不同意",
+  "consentGateDisagreeTitle": "需要同意才能使用",
+  "consentGateDisagreeBody": "妥匣需要你了解并同意隐私政策与用户协议后才能使用。你可以随时在「帮助中心」查看这些文件。",
+  "consentGateDisagreeRetry": "重新查看",
+  "consentGateExit": "退出应用",
+  "regConsentLabel": "我已阅读并同意《用户协议》和《隐私政策》，并理解端到端加密意味着丢失主口令后云端数据将无法恢复",
+  "healthConsentBarHint": "健康数据为敏感个人信息，经端到端加密仅存于你的设备与加密云端。你可随时删除全部健康记录。",
+  "healthConsentBarExpand": "查看完整说明",
+  "regConsentRequired": "请先勾选同意《用户协议》和《隐私政策》",
+  "fbEmailIntro": "遇到问题或有建议？发邮件告诉我们。邮件不依赖我们的服务器，服务器故障期间也能送达。",
+  "@fbEmailIntro": {
+    "type": "text"
+  },
+  "fbOpenMail": "打开邮件客户端",
+  "@fbOpenMail": {
+    "type": "text"
+  },
+  "fbCopyAddress": "复制邮箱地址",
+  "@fbCopyAddress": {
+    "type": "text"
+  },
+  "fbCopied": "已复制，请粘贴到你的邮件应用",
+  "@fbCopied": {
+    "type": "text"
+  },
+  "fbEmailNote": "邮件内容不经我们的服务器。如需附截图，请在邮件中直接添加。",
+  "@fbEmailNote": {
+    "type": "text"
+  },
+  "fbMailSubject": "Abscondix 反馈",
+  "@fbMailSubject": {
+    "type": "text"
+  },
+  "diagLogTile": "导出诊断日志",
+  "@diagLogTile": {
+    "type": "text"
+  },
+  "diagLogIntro": "诊断日志仅含技术信息（错误、异常堆栈、模块名与时间），不含你的任何数据；本地滚动保留 30 天。导出的文件可随反馈邮件发送，帮助定位问题。",
+  "@diagLogIntro": {
+    "type": "text"
+  },
+  "diagLogConfirm": "导出",
+  "@diagLogConfirm": {
+    "type": "text"
+  },
+  "diagLogEmpty": "暂无日志可导出",
+  "@diagLogEmpty": {
+    "type": "text"
+  },
+  "diagLogDone": "已导出诊断日志：{where}",
+  "diagLogWhereShared": "分享面板导出（iOS「存储到文件」时你选择的位置）",
+  "diagLogWhereDownload": "浏览器下载（默认下载文件夹）",
+  "@diagLogDone": {
+    "placeholders": {
+      "where": {
+        "type": "String"
+      }
+    }
+  },
+  "diagLogFailed": "导出失败：{error}",
+  "@diagLogFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "fbMailBody": "请描述你遇到的问题或建议：\n\n\n——\nApp 版本：{version}\n平台：{platform}\n语言：{language}",
+  "@fbMailBody": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      },
+      "platform": {
+        "type": "String"
+      },
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "entValidityLabel": "有效期：{value}",
+  "@entValidityLabel": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "entValidityPermanent": "长期",
+  "@entValidityPermanent": {
+    "type": "text"
+  },
+  "entValidityUntil": "至 {date}",
+  "@entValidityUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  }
+}

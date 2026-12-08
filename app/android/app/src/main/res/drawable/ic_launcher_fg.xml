@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Abscondix 品牌标（2026-11-08 墨青款·窄双菱）：双「凹」钳口夹持上下
+     两颗窄菱（宽 21.8/颗高 6.74）。108dp 画布，主体 64dp（安全区 66dp
+     内）。配色：墨青 #16333C（透底）+ 白线（双色终稿，菱内透底）。
+     坐标脚本生成（p108 = 54+(p-100)*64/109.43544，反算 <0.002）。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 上凹（纯白描边，填充透底） -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.7612"
+        android:pathData="M31.9878 22 L76.0122 22 L76.0122 48.1522 L64.3167 48.1522 L64.3167 33.6955 L43.6833 33.6955 L43.6833 48.1522 L31.9878 48.1522 Z" />
+    <!-- 下凹 -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.7612"
+        android:pathData="M31.9878 86 L31.9878 59.8478 L43.6833 59.8478 L43.6833 74.3045 L64.3167 74.3045 L64.3167 59.8478 L76.0122 59.8478 L76.0122 86 Z" />
+    <!-- 窄双菱（透底+白描边——双色终稿：菱内=底色；共用 y=54 中线） -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.7612"
+        android:pathData="M54 50.0598 L60.3757 52.0299 L54 54 L47.6243 52.0299 Z M54 54 L60.3757 55.9701 L54 57.9402 L47.6243 55.9701 Z" />
+</vector>

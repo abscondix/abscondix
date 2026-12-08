@@ -1,0 +1,626 @@
+{
+ "book": {
+  "uuid": "seed-book-daily-0001",
+  "zh": "个人",
+  "en": "Personal"
+ },
+ "categories": [
+  {
+   "uuid": "sc2-e-survival",
+   "parent": "",
+   "zh": "生存刚需",
+   "en": "Essentials",
+   "kind": "expense",
+   "sort": 0,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-survival-food",
+   "parent": "sc2-e-survival",
+   "zh": "餐饮食品",
+   "en": "Food & Dining",
+   "kind": "expense",
+   "sort": 0,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-survival-housing",
+   "parent": "sc2-e-survival",
+   "zh": "住房物业",
+   "en": "Housing",
+   "kind": "expense",
+   "sort": 1,
+   "fixed": true
+  },
+  {
+   "uuid": "sc2-e-survival-utility",
+   "parent": "sc2-e-survival",
+   "zh": "水电燃气",
+   "en": "Utilities",
+   "kind": "expense",
+   "sort": 2,
+   "fixed": true
+  },
+  {
+   "uuid": "sc2-e-survival-telecom",
+   "parent": "sc2-e-survival",
+   "zh": "通讯网络",
+   "en": "Phone & Internet",
+   "kind": "expense",
+   "sort": 3,
+   "fixed": true
+  },
+  {
+   "uuid": "sc2-e-survival-commute",
+   "parent": "sc2-e-survival",
+   "zh": "交通通勤",
+   "en": "Commuting",
+   "kind": "expense",
+   "sort": 4,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-survival-daily",
+   "parent": "sc2-e-survival",
+   "zh": "日用消耗",
+   "en": "Daily Supplies",
+   "kind": "expense",
+   "sort": 5,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-survival-support",
+   "parent": "sc2-e-survival",
+   "zh": "赡养父母",
+   "en": "Supporting Parents",
+   "kind": "expense",
+   "sort": 6,
+   "fixed": true
+  },
+  {
+   "uuid": "sc2-e-health",
+   "parent": "",
+   "zh": "健康保障",
+   "en": "Health",
+   "kind": "expense",
+   "sort": 1,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-health-clinic",
+   "parent": "sc2-e-health",
+   "zh": "医疗门诊",
+   "en": "Clinic Visits",
+   "kind": "expense",
+   "sort": 0,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-health-medicine",
+   "parent": "sc2-e-health",
+   "zh": "药品保健",
+   "en": "Medicine & Supplements",
+   "kind": "expense",
+   "sort": 1,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-health-checkup",
+   "parent": "sc2-e-health",
+   "zh": "体检疫苗",
+   "en": "Checkups & Vaccines",
+   "kind": "expense",
+   "sort": 2,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-health-insurance",
+   "parent": "sc2-e-health",
+   "zh": "商业保险",
+   "en": "Insurance",
+   "kind": "expense",
+   "sort": 3,
+   "fixed": true
+  },
+  {
+   "uuid": "sc2-e-health-fitness",
+   "parent": "sc2-e-health",
+   "zh": "运动健身",
+   "en": "Fitness",
+   "kind": "expense",
+   "sort": 4,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-growth",
+   "parent": "",
+   "zh": "成长发展",
+   "en": "Growth",
+   "kind": "expense",
+   "sort": 2,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-growth-degree",
+   "parent": "sc2-e-growth",
+   "zh": "学历教育",
+   "en": "Degree Education",
+   "kind": "expense",
+   "sort": 0,
+   "fixed": true
+  },
+  {
+   "uuid": "sc2-e-growth-skill",
+   "parent": "sc2-e-growth",
+   "zh": "技能培训",
+   "en": "Skill Training",
+   "kind": "expense",
+   "sort": 1,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-growth-book",
+   "parent": "sc2-e-growth",
+   "zh": "书籍知识",
+   "en": "Books & Knowledge",
+   "kind": "expense",
+   "sort": 2,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-growth-cert",
+   "parent": "sc2-e-growth",
+   "zh": "职业认证",
+   "en": "Professional Certs",
+   "kind": "expense",
+   "sort": 3,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-social",
+   "parent": "",
+   "zh": "社交人情",
+   "en": "Social",
+   "kind": "expense",
+   "sort": 3,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-social-treat",
+   "parent": "sc2-e-social",
+   "zh": "聚餐请客",
+   "en": "Treating & Dining Out",
+   "kind": "expense",
+   "sort": 0,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-social-gift",
+   "parent": "sc2-e-social",
+   "zh": "礼品礼金",
+   "en": "Gifts",
+   "kind": "expense",
+   "sort": 1,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-social-ceremony",
+   "parent": "sc2-e-social",
+   "zh": "婚丧往来",
+   "en": "Weddings & Funerals",
+   "kind": "expense",
+   "sort": 2,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-social-pet",
+   "parent": "sc2-e-social",
+   "zh": "宠物陪伴",
+   "en": "Pets",
+   "kind": "expense",
+   "sort": 3,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-quality",
+   "parent": "",
+   "zh": "品质享受",
+   "en": "Lifestyle",
+   "kind": "expense",
+   "sort": 4,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-quality-travel",
+   "parent": "sc2-e-quality",
+   "zh": "旅行出游",
+   "en": "Travel",
+   "kind": "expense",
+   "sort": 0,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-quality-entertainment",
+   "parent": "sc2-e-quality",
+   "zh": "文娱影音",
+   "en": "Entertainment",
+   "kind": "expense",
+   "sort": 1,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-quality-fashion",
+   "parent": "sc2-e-quality",
+   "zh": "服饰美妆",
+   "en": "Fashion & Beauty",
+   "kind": "expense",
+   "sort": 2,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-quality-digital",
+   "parent": "sc2-e-quality",
+   "zh": "数码爱好",
+   "en": "Gadgets & Hobbies",
+   "kind": "expense",
+   "sort": 3,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-unexpected",
+   "parent": "",
+   "zh": "意外损失",
+   "en": "Unexpected",
+   "kind": "expense",
+   "sort": 5,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-unexpected-fine",
+   "parent": "sc2-e-unexpected",
+   "zh": "罚款赔偿",
+   "en": "Fines & Penalties",
+   "kind": "expense",
+   "sort": 0,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-unexpected-donation",
+   "parent": "sc2-e-unexpected",
+   "zh": "捐赠",
+   "en": "Donations",
+   "kind": "expense",
+   "sort": 1,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-unexpected-loss",
+   "parent": "sc2-e-unexpected",
+   "zh": "遗失损坏",
+   "en": "Loss & Damage",
+   "kind": "expense",
+   "sort": 2,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-unexpected-fee",
+   "parent": "sc2-e-unexpected",
+   "zh": "利息手续费",
+   "en": "Interest & Fees",
+   "kind": "expense",
+   "sort": 3,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-i-labor",
+   "parent": "",
+   "zh": "劳动收入",
+   "en": "Labor Income",
+   "kind": "income",
+   "sort": 100,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-i-labor-salary",
+   "parent": "sc2-i-labor",
+   "zh": "工资薪金",
+   "en": "Salary",
+   "kind": "income",
+   "sort": 0,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-i-labor-service",
+   "parent": "sc2-i-labor",
+   "zh": "劳务报酬",
+   "en": "Service Fees",
+   "kind": "income",
+   "sort": 1,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-i-labor-business",
+   "parent": "sc2-i-labor",
+   "zh": "个体经营",
+   "en": "Self-Employment",
+   "kind": "income",
+   "sort": 2,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-i-capital",
+   "parent": "",
+   "zh": "资本收入",
+   "en": "Capital Income",
+   "kind": "income",
+   "sort": 101,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-i-capital-interest",
+   "parent": "sc2-i-capital",
+   "zh": "利息",
+   "en": "Interest",
+   "kind": "income",
+   "sort": 0,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-i-capital-dividend",
+   "parent": "sc2-i-capital",
+   "zh": "股息红利",
+   "en": "Dividends",
+   "kind": "income",
+   "sort": 1,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-i-capital-rent",
+   "parent": "sc2-i-capital",
+   "zh": "租金",
+   "en": "Rent",
+   "kind": "income",
+   "sort": 2,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-i-capital-investment",
+   "parent": "sc2-i-capital",
+   "zh": "投资收益",
+   "en": "Investment Gains",
+   "kind": "income",
+   "sort": 3,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-i-rebate",
+   "parent": "",
+   "zh": "返还收入",
+   "en": "Rebates",
+   "kind": "income",
+   "sort": 102,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-i-rebate-refund",
+   "parent": "sc2-i-rebate",
+   "zh": "退税退款",
+   "en": "Refunds",
+   "kind": "income",
+   "sort": 0,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-i-rebate-reimburse",
+   "parent": "sc2-i-rebate",
+   "zh": "报销",
+   "en": "Reimbursements",
+   "kind": "income",
+   "sort": 1,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-i-rebate-gift",
+   "parent": "sc2-i-rebate",
+   "zh": "礼金收受",
+   "en": "Gifts Received",
+   "kind": "income",
+   "sort": 2,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-i-other",
+   "parent": "",
+   "zh": "其他收入",
+   "en": "Other Income",
+   "kind": "income",
+   "sort": 103,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-i-other-asset",
+   "parent": "sc2-i-other",
+   "zh": "处置资产",
+   "en": "Asset Sales",
+   "kind": "income",
+   "sort": 0,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-i-other-windfall",
+   "parent": "sc2-i-other",
+   "zh": "意外所得",
+   "en": "Windfalls",
+   "kind": "income",
+   "sort": 1,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-survival-grocery",
+   "parent": "sc2-e-survival",
+   "zh": "买菜做饭",
+   "en": "Groceries",
+   "kind": "expense",
+   "sort": 6,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-survival-mortgage",
+   "parent": "sc2-e-survival",
+   "zh": "房贷房租",
+   "en": "Mortgage & Rent",
+   "kind": "expense",
+   "sort": 7,
+   "fixed": true
+  },
+  {
+   "uuid": "sc2-e-survival-car",
+   "parent": "sc2-e-survival",
+   "zh": "汽车养车",
+   "en": "Car Upkeep",
+   "kind": "expense",
+   "sort": 7,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-survival-childcare",
+   "parent": "sc2-e-survival",
+   "zh": "婴幼照护",
+   "en": "Childcare",
+   "kind": "expense",
+   "sort": 8,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-health-vision",
+   "parent": "sc2-e-health",
+   "zh": "眼镜口腔",
+   "en": "Vision & Dental",
+   "kind": "expense",
+   "sort": 5,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-growth-hobby",
+   "parent": "sc2-e-growth",
+   "zh": "兴趣学习",
+   "en": "Hobby Learning",
+   "kind": "expense",
+   "sort": 4,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-social-date",
+   "parent": "sc2-e-social",
+   "zh": "恋爱约会",
+   "en": "Dating",
+   "kind": "expense",
+   "sort": 4,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-quality-deco",
+   "parent": "sc2-e-quality",
+   "zh": "家居装饰",
+   "en": "Home Décor",
+   "kind": "expense",
+   "sort": 4,
+   "fixed": false
+  },
+  {
+   "uuid": "sc2-e-unexpected-repair",
+   "parent": "sc2-e-unexpected",
+   "zh": "维修抢修",
+   "en": "Repairs",
+   "kind": "expense",
+   "sort": 4,
+   "fixed": false
+  }
+ ],
+ "itemCategories": [
+  {
+   "uuid": "seed-icat-p-01",
+   "kind": "physical",
+   "zh": "电子设备",
+   "en": "Electronics",
+   "sort": 0
+  },
+  {
+   "uuid": "seed-icat-p-02",
+   "kind": "physical",
+   "zh": "家具家电",
+   "en": "Furniture & Appliances",
+   "sort": 1
+  },
+  {
+   "uuid": "seed-icat-p-03",
+   "kind": "physical",
+   "zh": "衣物鞋帽",
+   "en": "Clothing & Shoes",
+   "sort": 2
+  },
+  {
+   "uuid": "seed-icat-p-04",
+   "kind": "physical",
+   "zh": "厨房用品",
+   "en": "Kitchen Items",
+   "sort": 3
+  },
+  {
+   "uuid": "seed-icat-p-05",
+   "kind": "physical",
+   "zh": "工具耗材",
+   "en": "Tools & Supplies",
+   "sort": 4
+  },
+  {
+   "uuid": "seed-icat-p-06",
+   "kind": "physical",
+   "zh": "书籍文具",
+   "en": "Books & Stationery",
+   "sort": 5
+  },
+  {
+   "uuid": "seed-icat-p-99",
+   "kind": "physical",
+   "zh": "其他",
+   "en": "Other",
+   "sort": 99
+  },
+  {
+   "uuid": "seed-icat-v-01",
+   "kind": "virtual",
+   "zh": "会员",
+   "en": "Membership",
+   "sort": 0
+  },
+  {
+   "uuid": "seed-icat-v-02",
+   "kind": "virtual",
+   "zh": "卡券礼品",
+   "en": "Cards & Gifts",
+   "sort": 1
+  },
+  {
+   "uuid": "seed-icat-v-03",
+   "kind": "virtual",
+   "zh": "积分",
+   "en": "Points",
+   "sort": 2
+  },
+  {
+   "uuid": "seed-icat-v-04",
+   "kind": "virtual",
+   "zh": "软件服务",
+   "en": "Software & Services",
+   "sort": 3
+  },
+  {
+   "uuid": "seed-icat-v-99",
+   "kind": "virtual",
+   "zh": "其他",
+   "en": "Other",
+   "sort": 99
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="35.84 35.84 128.32 128.32" width="600" height="600">
+  <!-- maskable 变体（墨青款·窄双菱）：主体 0.75 缩入 maskable 安全区。 -->
+  <rect x="35.84" y="35.84" width="128.32" height="128.32" fill="#16333C"/>
+  <g transform="translate(100 100) scale(0.75) translate(-100 -100)">
+    <path d="M62.36076 45.28228 L137.63924 45.28228 L137.63924 90.00076 L117.64076 90.00076 L117.64076 65.28076 L82.35924 65.28076 L82.35924 90.00076 L62.36076 90.00076 Z" fill="#16333C" stroke="#FFFFFF" stroke-width="4.72152" stroke-linejoin="miter"/>
+    <path d="M62.36076 154.71772 L62.36076 109.99924 L82.35924 109.99924 L82.35924 134.71924 L117.64076 134.71924 L117.64076 109.99924 L137.63924 109.99924 L137.63924 154.71772 Z" fill="#16333C" stroke="#FFFFFF" stroke-width="4.72152" stroke-linejoin="miter"/>
+    <path d="M 100 93.26257 L 110.90199 96.631285 L 100 100 L 89.09801 96.631285 Z M 100 100 L 110.90199 103.368715 L 100 106.73743 L 89.09801 103.368715 Z" fill="#16333C" stroke="#FFFFFF" stroke-width="4.72152" stroke-linejoin="miter"/>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+# macOS 系统垃圾（Finder/Spotlight 生成，永不入库）
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+# Flutter/drift 生成物（CI 与本地构建前跑 build_runner 生成——不入库防过时生成物静默错误；
+# 拦截收敛在本根 .gitignore 单一防线（app/ 下不再重复声明）
+*.g.dart
+*.g.sqlite
